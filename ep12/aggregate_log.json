@@ -1,0 +1,6896 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed 210 not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 16,
+  "grit": 36,
+  "risk": 0,
+  "honesty": 41,
+  "luck": 7
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 17,
+  "schemer": 1,
+  "grinder": 77,
+  "scholar": 5,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_extra_style": {
+  "learn": 67,
+  "work": 20,
+  "sleep": 1,
+  "hustle": 12,
+  "leisure": 0
+ },
+ "style_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "learn": 67,
+   "work": 20,
+   "sleep": 1,
+   "hustle": 12,
+   "leisure": 0
+  },
+  "median_best_finisher_money": {
+   "learn": 2176,
+   "work": 1912,
+   "sleep": 1781,
+   "hustle": 1863,
+   "leisure": 1032
+  },
+  "median_best_finisher_rank": {
+   "learn": 1.0,
+   "work": 4.0,
+   "sleep": 7.0,
+   "hustle": 5.0,
+   "leisure": 41.0
+  }
+ },
+ "extra_hour": {
+  "biggest_hustler_won_runs": 0,
+  "median_biggest_hustler_income": 584,
+  "median_top_overtime_income": 452,
+  "median_winner_days_led_money": 19.0
+ },
+ "winner_learn": {
+  "median_winner_learn_per_day": 4.0,
+  "median_town_avg_learn_per_day": 1.27,
+  "winner_learned_more_than_town_avg_runs": 82
+ },
+ "winner_waste": {
+  "median_winner_waste_per_day": 0.0,
+  "median_town_avg_waste_per_day": 1.08,
+  "winner_wasted_less_than_town_avg_runs": 82
+ },
+ "winner_skill_gain": {
+  "median_winner_skill_gain": 0.192
+ },
+ "winner_reputation": {
+  "median_winner_rep": 1.0,
+  "distribution_buckets": {
+   ">=0.9": 97,
+   "0.7-0.9": 1,
+   "0.5-0.7": 1,
+   "<0.5": 1
+  }
+ },
+ "median_winning_margin": 110,
+ "median_winning_margin_pct": 4.99,
+ "winner_is_final_leader_runs": 14,
+ "median_lead_changes": 25.0,
+ "median_money_lead_changes": 3.0,
+ "median_winner_followers_peak": 22.5,
+ "median_bankrupt_per_town": 1.0,
+ "mean_lies_per_town": 1639,
+ "mean_caught_per_town": 1049,
+ "mean_flops_per_town": 5.4,
+ "mean_final_mean_rep": 0.29,
+ "mean_final_mean_skill": 0.687,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Betty",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2895,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.982,
+   "winner_skill_end": 0.982,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 30,
+   "winning_margin": 736,
+   "winning_margin_pct": 25.41,
+   "lead_changes": 26,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1511,
+   "total_caught": 970,
+   "total_flops": 6,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Michelle",
+   "biggest_hustler_income": 542,
+   "biggest_hustler_rank": 18,
+   "top_overtime_income": 456,
+   "style_counts": {
+    "learn": 20,
+    "work": 14,
+    "sleep": 17,
+    "hustle": 26,
+    "leisure": 23
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Teresa",
+     "money": 2159,
+     "rank": 2
+    },
+    "work": {
+     "name": "Scott",
+     "money": 2048,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Amanda",
+     "money": 1690,
+     "rank": 10
+    },
+    "hustle": {
+     "name": "Betty",
+     "money": 2895,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Gregory",
+     "money": 1080,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2112,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.37,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.107,
+   "winner_skill_start": 0.893,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 9,
+   "winning_margin": 108,
+   "winning_margin_pct": 5.1,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1839,
+   "total_caught": 1214,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "John",
+   "biggest_hustler_income": 540,
+   "biggest_hustler_rank": 46,
+   "top_overtime_income": 407,
+   "style_counts": {
+    "learn": 25,
+    "work": 16,
+    "sleep": 20,
+    "hustle": 25,
+    "leisure": 14
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Mark",
+     "money": 2112,
+     "rank": 1
+    },
+    "work": {
+     "name": "Carolyn",
+     "money": 1707,
+     "rank": 9
+    },
+    "sleep": {
+     "name": "Charles",
+     "money": 1480,
+     "rank": 15
+    },
+    "hustle": {
+     "name": "Aaron",
+     "money": 2004,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Samuel",
+     "money": 1301,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Jonathan",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2221,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.347,
+   "winner_skill_start": 0.653,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 19,
+   "winning_margin": 65,
+   "winning_margin_pct": 2.91,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1696,
+   "total_caught": 1096,
+   "total_flops": 5,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Tyler",
+   "biggest_hustler_income": 628,
+   "biggest_hustler_rank": 23,
+   "top_overtime_income": 467,
+   "style_counts": {
+    "learn": 16,
+    "work": 15,
+    "sleep": 20,
+    "hustle": 23,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jonathan",
+     "money": 2221,
+     "rank": 1
+    },
+    "work": {
+     "name": "Daniel",
+     "money": 2157,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Jennifer",
+     "money": 1906,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Charles",
+     "money": 1864,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Sandra",
+     "money": 1011,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1987,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.611,
+   "winner_skill_start": 0.389,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 4,
+   "winning_margin": 69,
+   "winning_margin_pct": 3.49,
+   "lead_changes": 23,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 5,
+   "total_lies": 1646,
+   "total_caught": 1122,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Jacob",
+   "biggest_hustler_income": 549,
+   "biggest_hustler_rank": 37,
+   "top_overtime_income": 435,
+   "style_counts": {
+    "learn": 18,
+    "work": 14,
+    "sleep": 12,
+    "hustle": 23,
+    "leisure": 33
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Daniel",
+     "money": 1916,
+     "rank": 4
+    },
+    "work": {
+     "name": "Nancy",
+     "money": 1987,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Jennifer",
+     "money": 1916,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Brandon",
+     "money": 1413,
+     "rank": 18
+    },
+    "leisure": {
+     "name": "Jessica",
+     "money": 1129,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Emily",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2152,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.43,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.264,
+   "winner_skill_start": 0.736,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 11,
+   "winning_margin": 5,
+   "winning_margin_pct": 0.24,
+   "lead_changes": 24,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 6,
+   "total_lies": 1536,
+   "total_caught": 956,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Joshua",
+   "biggest_hustler_income": 594,
+   "biggest_hustler_rank": 53,
+   "top_overtime_income": 383,
+   "style_counts": {
+    "learn": 24,
+    "work": 11,
+    "sleep": 22,
+    "hustle": 25,
+    "leisure": 18
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Emily",
+     "money": 2152,
+     "rank": 1
+    },
+    "work": {
+     "name": "Scott",
+     "money": 1522,
+     "rank": 19
+    },
+    "sleep": {
+     "name": "Julie",
+     "money": 1786,
+     "rank": 8
+    },
+    "hustle": {
+     "name": "Jerry",
+     "money": 1977,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Robert",
+     "money": 761,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "David",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2218,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.31,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.005,
+   "winner_skill_start": 0.995,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 31,
+   "winner_days_led_money": 20,
+   "winning_margin": 125,
+   "winning_margin_pct": 5.65,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1623,
+   "total_caught": 1019,
+   "total_flops": 10,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Debra",
+   "biggest_hustler_income": 578,
+   "biggest_hustler_rank": 57,
+   "top_overtime_income": 444,
+   "style_counts": {
+    "learn": 22,
+    "work": 15,
+    "sleep": 21,
+    "hustle": 22,
+    "leisure": 20
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "David",
+     "money": 2218,
+     "rank": 1
+    },
+    "work": {
+     "name": "Lisa",
+     "money": 1900,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Thomas",
+     "money": 1388,
+     "rank": 24
+    },
+    "hustle": {
+     "name": "Kimberly",
+     "money": 1625,
+     "rank": 10
+    },
+    "leisure": {
+     "name": "Martha",
+     "money": 1039,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2225,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.212,
+   "winner_skill_start": 0.788,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 23,
+   "winning_margin": 67,
+   "winning_margin_pct": 3.0,
+   "lead_changes": 28,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1701,
+   "total_caught": 1091,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Thomas",
+   "biggest_hustler_income": 595,
+   "biggest_hustler_rank": 63,
+   "top_overtime_income": 403,
+   "style_counts": {
+    "learn": 19,
+    "work": 13,
+    "sleep": 21,
+    "hustle": 23,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Dorothy",
+     "money": 2225,
+     "rank": 1
+    },
+    "work": {
+     "name": "David",
+     "money": 2149,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Stephanie",
+     "money": 1822,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Brandon",
+     "money": 1839,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Janice",
+     "money": 970,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "Teresa",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2409,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.53,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.204,
+   "winner_skill_start": 0.796,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 33,
+   "winner_days_led_money": 15,
+   "winning_margin": 242,
+   "winning_margin_pct": 10.04,
+   "lead_changes": 19,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1691,
+   "total_caught": 1170,
+   "total_flops": 5,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Samuel",
+   "biggest_hustler_income": 512,
+   "biggest_hustler_rank": 18,
+   "top_overtime_income": 475,
+   "style_counts": {
+    "learn": 22,
+    "work": 20,
+    "sleep": 11,
+    "hustle": 21,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Teresa",
+     "money": 2409,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jeffrey",
+     "money": 1811,
+     "rank": 8
+    },
+    "sleep": {
+     "name": "Nancy",
+     "money": 1798,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Ashley",
+     "money": 1938,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Anthony",
+     "money": 1086,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2300,
+   "winner_rep": 0.96,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.303,
+   "winner_skill_start": 0.697,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 19,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.41,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1656,
+   "total_caught": 1103,
+   "total_flops": 8,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Jacob",
+   "biggest_hustler_income": 614,
+   "biggest_hustler_rank": 3,
+   "top_overtime_income": 446,
+   "style_counts": {
+    "learn": 15,
+    "work": 16,
+    "sleep": 10,
+    "hustle": 29,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Tyler",
+     "money": 2300,
+     "rank": 1
+    },
+    "work": {
+     "name": "Lisa",
+     "money": 2290,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Heather",
+     "money": 1363,
+     "rank": 21
+    },
+    "hustle": {
+     "name": "Jacob",
+     "money": 2020,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Aaron",
+     "money": 940,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2228,
+   "winner_rep": 0.953,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.245,
+   "winner_skill_start": 0.755,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 24,
+   "winning_margin": 218,
+   "winning_margin_pct": 9.77,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1553,
+   "total_caught": 1011,
+   "total_flops": 9,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Stephen",
+   "biggest_hustler_income": 562,
+   "biggest_hustler_rank": 4,
+   "top_overtime_income": 453,
+   "style_counts": {
+    "learn": 14,
+    "work": 14,
+    "sleep": 23,
+    "hustle": 20,
+    "leisure": 29
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Scott",
+     "money": 2228,
+     "rank": 1
+    },
+    "work": {
+     "name": "Frank",
+     "money": 1828,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Debra",
+     "money": 1726,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Stephen",
+     "money": 1897,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Jack",
+     "money": 885,
+     "rank": 42
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Jennifer",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2565,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.91,
+   "winner_skill_end": 0.91,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 29,
+   "winning_margin": 404,
+   "winning_margin_pct": 15.76,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1878,
+   "total_caught": 1112,
+   "total_flops": 3,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Gary",
+   "biggest_hustler_income": 607,
+   "biggest_hustler_rank": 20,
+   "top_overtime_income": 442,
+   "style_counts": {
+    "learn": 15,
+    "work": 13,
+    "sleep": 14,
+    "hustle": 34,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Raymond",
+     "money": 2161,
+     "rank": 2
+    },
+    "work": {
+     "name": "Gloria",
+     "money": 2040,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Matthew",
+     "money": 1772,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Jennifer",
+     "money": 2565,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Dennis",
+     "money": 1060,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Victoria",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2310,
+   "winner_rep": 0.961,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.582,
+   "winner_skill_start": 0.418,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 10,
+   "winning_margin": 201,
+   "winning_margin_pct": 8.72,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1877,
+   "total_caught": 1214,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Benjamin",
+   "biggest_hustler_income": 574,
+   "biggest_hustler_rank": 5,
+   "top_overtime_income": 479,
+   "style_counts": {
+    "learn": 11,
+    "work": 13,
+    "sleep": 14,
+    "hustle": 25,
+    "leisure": 37
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jack",
+     "money": 2018,
+     "rank": 3
+    },
+    "work": {
+     "name": "Victoria",
+     "money": 2310,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Steven",
+     "money": 1370,
+     "rank": 15
+    },
+    "hustle": {
+     "name": "Benjamin",
+     "money": 1883,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Samuel",
+     "money": 991,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "John",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2205,
+   "winner_rep": 0.936,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.27,
+   "winner_skill_gain": 0.601,
+   "winner_skill_start": 0.399,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 6,
+   "winning_margin": 72,
+   "winning_margin_pct": 3.26,
+   "lead_changes": 27,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1822,
+   "total_caught": 1165,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Mark",
+   "biggest_hustler_income": 624,
+   "biggest_hustler_rank": 66,
+   "top_overtime_income": 455,
+   "style_counts": {
+    "learn": 20,
+    "work": 10,
+    "sleep": 13,
+    "hustle": 29,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Richard",
+     "money": 2134,
+     "rank": 2
+    },
+    "work": {
+     "name": "John",
+     "money": 2205,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Kathryn",
+     "money": 1804,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Jennifer",
+     "money": 1800,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Mary",
+     "money": 1098,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2053,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.9,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.31,
+   "winner_skill_gain": 0.692,
+   "winner_skill_start": 0.308,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 10,
+   "winning_margin": 59,
+   "winning_margin_pct": 2.87,
+   "lead_changes": 25,
+   "money_lead_changes": 11,
+   "distinct_money_leaders": 6,
+   "total_lies": 1622,
+   "total_caught": 1003,
+   "total_flops": 8,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Carolyn",
+   "biggest_hustler_income": 611,
+   "biggest_hustler_rank": 47,
+   "top_overtime_income": 446,
+   "style_counts": {
+    "learn": 11,
+    "work": 11,
+    "sleep": 20,
+    "hustle": 30,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Nancy",
+     "money": 1815,
+     "rank": 5
+    },
+    "work": {
+     "name": "Christine",
+     "money": 2053,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Mary",
+     "money": 1908,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Sarah",
+     "money": 1876,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Andrew",
+     "money": 671,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2329,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 34,
+   "winner_days_led_money": 25,
+   "winning_margin": 230,
+   "winning_margin_pct": 9.87,
+   "lead_changes": 18,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1808,
+   "total_caught": 1164,
+   "total_flops": 10,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Nancy",
+   "biggest_hustler_income": 585,
+   "biggest_hustler_rank": 35,
+   "top_overtime_income": 463,
+   "style_counts": {
+    "learn": 13,
+    "work": 14,
+    "sleep": 19,
+    "hustle": 24,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Benjamin",
+     "money": 2329,
+     "rank": 1
+    },
+    "work": {
+     "name": "Elizabeth",
+     "money": 2047,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Ryan",
+     "money": 1707,
+     "rank": 10
+    },
+    "hustle": {
+     "name": "Brian",
+     "money": 1924,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Eric",
+     "money": 966,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "Frank",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2207,
+   "winner_rep": 0.925,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.3,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 8,
+   "winning_margin": 37,
+   "winning_margin_pct": 1.66,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1752,
+   "total_caught": 1126,
+   "total_flops": 11,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Kelly",
+   "biggest_hustler_income": 548,
+   "biggest_hustler_rank": 55,
+   "top_overtime_income": 443,
+   "style_counts": {
+    "learn": 13,
+    "work": 10,
+    "sleep": 21,
+    "hustle": 27,
+    "leisure": 29
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Frank",
+     "money": 2207,
+     "rank": 1
+    },
+    "work": {
+     "name": "Nicholas",
+     "money": 1697,
+     "rank": 8
+    },
+    "sleep": {
+     "name": "Gary",
+     "money": 1878,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Olivia",
+     "money": 2170,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Martha",
+     "money": 918,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Ann",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2401,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.16,
+   "winner_skill_gain": 0.647,
+   "winner_skill_start": 0.353,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 10,
+   "winning_margin": 250,
+   "winning_margin_pct": 10.4,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1987,
+   "total_caught": 1257,
+   "total_flops": 9,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Edward",
+   "biggest_hustler_income": 600,
+   "biggest_hustler_rank": 10,
+   "top_overtime_income": 458,
+   "style_counts": {
+    "learn": 17,
+    "work": 15,
+    "sleep": 12,
+    "hustle": 25,
+    "leisure": 31
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Diane",
+     "money": 2151,
+     "rank": 2
+    },
+    "work": {
+     "name": "Ann",
+     "money": 2401,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Jacqueline",
+     "money": 1313,
+     "rank": 18
+    },
+    "hustle": {
+     "name": "Edward",
+     "money": 1472,
+     "rank": 10
+    },
+    "leisure": {
+     "name": "Joseph",
+     "money": 950,
+     "rank": 42
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2265,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.4,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 28,
+   "winning_margin": 303,
+   "winning_margin_pct": 13.4,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1743,
+   "total_caught": 1064,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Maria",
+   "biggest_hustler_income": 574,
+   "biggest_hustler_rank": 34,
+   "top_overtime_income": 450,
+   "style_counts": {
+    "learn": 23,
+    "work": 12,
+    "sleep": 12,
+    "hustle": 29,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Raymond",
+     "money": 2265,
+     "rank": 1
+    },
+    "work": {
+     "name": "Catherine",
+     "money": 1689,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Larry",
+     "money": 1502,
+     "rank": 16
+    },
+    "hustle": {
+     "name": "Anthony",
+     "money": 1653,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Jacob",
+     "money": 856,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "Ann",
+   "winner_strategy": "scholar",
+   "winner_extra_style": "sleep",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2177,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.006,
+   "winner_skill_start": 0.994,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 25,
+   "winning_margin": 86,
+   "winning_margin_pct": 3.96,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1425,
+   "total_caught": 921,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Gloria",
+   "biggest_hustler_income": 557,
+   "biggest_hustler_rank": 23,
+   "top_overtime_income": 458,
+   "style_counts": {
+    "learn": 13,
+    "work": 17,
+    "sleep": 16,
+    "hustle": 28,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Frank",
+     "money": 2047,
+     "rank": 3
+    },
+    "work": {
+     "name": "William",
+     "money": 2090,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Ann",
+     "money": 2177,
+     "rank": 1
+    },
+    "hustle": {
+     "name": "Rachel",
+     "money": 1646,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Teresa",
+     "money": 926,
+     "rank": 40
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2076,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.014,
+   "winner_skill_start": 0.986,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 28,
+   "winning_margin": 46,
+   "winning_margin_pct": 2.23,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1574,
+   "total_caught": 976,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Michelle",
+   "biggest_hustler_income": 606,
+   "biggest_hustler_rank": 64,
+   "top_overtime_income": 446,
+   "style_counts": {
+    "learn": 20,
+    "work": 8,
+    "sleep": 18,
+    "hustle": 29,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Karen",
+     "money": 2076,
+     "rank": 1
+    },
+    "work": {
+     "name": "Joshua",
+     "money": 1738,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Melissa",
+     "money": 1690,
+     "rank": 8
+    },
+    "hustle": {
+     "name": "Benjamin",
+     "money": 1718,
+     "rank": 7
+    },
+    "leisure": {
+     "name": "Jacqueline",
+     "money": 1015,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2258,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.618,
+   "winner_skill_start": 0.382,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 30,
+   "winner_days_led_money": 6,
+   "winning_margin": 146,
+   "winning_margin_pct": 6.47,
+   "lead_changes": 19,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1878,
+   "total_caught": 1261,
+   "total_flops": 22,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_hustler": "Matthew",
+   "biggest_hustler_income": 585,
+   "biggest_hustler_rank": 31,
+   "top_overtime_income": 442,
+   "style_counts": {
+    "learn": 17,
+    "work": 11,
+    "sleep": 17,
+    "hustle": 26,
+    "leisure": 29
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jerry",
+     "money": 2112,
+     "rank": 2
+    },
+    "work": {
+     "name": "Nancy",
+     "money": 2258,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Joyce",
+     "money": 1426,
+     "rank": 12
+    },
+    "hustle": {
+     "name": "Catherine",
+     "money": 1676,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "William",
+     "money": 1118,
+     "rank": 27
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2213,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.033,
+   "winner_skill_start": 0.967,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 1,
+   "winning_margin": 3,
+   "winning_margin_pct": 0.12,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1558,
+   "total_caught": 1000,
+   "total_flops": 9,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Victoria",
+   "biggest_hustler_income": 540,
+   "biggest_hustler_rank": 11,
+   "top_overtime_income": 487,
+   "style_counts": {
+    "learn": 15,
+    "work": 19,
+    "sleep": 20,
+    "hustle": 21,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Nancy",
+     "money": 2213,
+     "rank": 1
+    },
+    "work": {
+     "name": "Daniel",
+     "money": 2055,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Michelle",
+     "money": 1402,
+     "rank": 19
+    },
+    "hustle": {
+     "name": "Kimberly",
+     "money": 1675,
+     "rank": 8
+    },
+    "leisure": {
+     "name": "Ronald",
+     "money": 922,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Joseph",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2185,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.954,
+   "winner_skill_end": 0.954,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 29,
+   "winning_margin": 98,
+   "winning_margin_pct": 4.48,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1714,
+   "total_caught": 1034,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Jonathan",
+   "biggest_hustler_income": 617,
+   "biggest_hustler_rank": 15,
+   "top_overtime_income": 489,
+   "style_counts": {
+    "learn": 10,
+    "work": 18,
+    "sleep": 13,
+    "hustle": 31,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Donald",
+     "money": 2057,
+     "rank": 3
+    },
+    "work": {
+     "name": "Kevin",
+     "money": 1980,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Alexander",
+     "money": 1758,
+     "rank": 10
+    },
+    "hustle": {
+     "name": "Joseph",
+     "money": 2185,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Nicholas",
+     "money": 1412,
+     "rank": 20
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2300,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.27,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 15,
+   "winning_margin": 45,
+   "winning_margin_pct": 1.95,
+   "lead_changes": 20,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 4,
+   "total_lies": 1849,
+   "total_caught": 1175,
+   "total_flops": 8,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Edward",
+   "biggest_hustler_income": 628,
+   "biggest_hustler_rank": 33,
+   "top_overtime_income": 441,
+   "style_counts": {
+    "learn": 17,
+    "work": 12,
+    "sleep": 16,
+    "hustle": 33,
+    "leisure": 22
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Christine",
+     "money": 2300,
+     "rank": 1
+    },
+    "work": {
+     "name": "John",
+     "money": 1733,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Catherine",
+     "money": 1478,
+     "rank": 13
+    },
+    "hustle": {
+     "name": "Jerry",
+     "money": 1735,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Thomas",
+     "money": 1021,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2406,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 21,
+   "winning_margin": 165,
+   "winning_margin_pct": 6.86,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1726,
+   "total_caught": 1071,
+   "total_flops": 9,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Kelly",
+   "biggest_hustler_income": 582,
+   "biggest_hustler_rank": 25,
+   "top_overtime_income": 429,
+   "style_counts": {
+    "learn": 16,
+    "work": 15,
+    "sleep": 15,
+    "hustle": 24,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Stephen",
+     "money": 2406,
+     "rank": 1
+    },
+    "work": {
+     "name": "Kimberly",
+     "money": 1897,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "James",
+     "money": 1724,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Lawrence",
+     "money": 2028,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Deborah",
+     "money": 921,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2005,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.18,
+   "winner_skill_gain": 0.454,
+   "winner_skill_start": 0.546,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 11,
+   "winning_margin": 137,
+   "winning_margin_pct": 6.83,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1623,
+   "total_caught": 1027,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Dorothy",
+   "biggest_hustler_income": 562,
+   "biggest_hustler_rank": 16,
+   "top_overtime_income": 405,
+   "style_counts": {
+    "learn": 12,
+    "work": 14,
+    "sleep": 20,
+    "hustle": 28,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Nancy",
+     "money": 2005,
+     "rank": 1
+    },
+    "work": {
+     "name": "Nicholas",
+     "money": 1521,
+     "rank": 10
+    },
+    "sleep": {
+     "name": "Susan",
+     "money": 1868,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Heather",
+     "money": 1856,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Elizabeth",
+     "money": 1157,
+     "rank": 32
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Ashley",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2162,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.041,
+   "winner_skill_start": 0.959,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 23,
+   "winning_margin": 230,
+   "winning_margin_pct": 10.64,
+   "lead_changes": 19,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1643,
+   "total_caught": 1056,
+   "total_flops": 4,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Eric",
+   "biggest_hustler_income": 647,
+   "biggest_hustler_rank": 67,
+   "top_overtime_income": 451,
+   "style_counts": {
+    "learn": 11,
+    "work": 23,
+    "sleep": 13,
+    "hustle": 25,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Ashley",
+     "money": 2162,
+     "rank": 1
+    },
+    "work": {
+     "name": "Frank",
+     "money": 1932,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Raymond",
+     "money": 1831,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Kenneth",
+     "money": 1900,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Dennis",
+     "money": 940,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Brandon",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2148,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.867,
+   "winner_skill_end": 0.867,
+   "winner_followers_peak": 11,
+   "winner_days_led_money": 23,
+   "winning_margin": 133,
+   "winning_margin_pct": 6.18,
+   "lead_changes": 29,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1553,
+   "total_caught": 971,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_hustler": "Sarah",
+   "biggest_hustler_income": 604,
+   "biggest_hustler_rank": 44,
+   "top_overtime_income": 465,
+   "style_counts": {
+    "learn": 19,
+    "work": 13,
+    "sleep": 24,
+    "hustle": 20,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Martha",
+     "money": 2015,
+     "rank": 2
+    },
+    "work": {
+     "name": "Debra",
+     "money": 1837,
+     "rank": 7
+    },
+    "sleep": {
+     "name": "Maria",
+     "money": 1887,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Brandon",
+     "money": 2148,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Betty",
+     "money": 975,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Olivia",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2277,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.213,
+   "winner_skill_start": 0.787,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 25,
+   "winning_margin": 228,
+   "winning_margin_pct": 10.01,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1688,
+   "total_caught": 1067,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_hustler": "John",
+   "biggest_hustler_income": 600,
+   "biggest_hustler_rank": 9,
+   "top_overtime_income": 439,
+   "style_counts": {
+    "learn": 17,
+    "work": 9,
+    "sleep": 20,
+    "hustle": 27,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Olivia",
+     "money": 2277,
+     "rank": 1
+    },
+    "work": {
+     "name": "Cheryl",
+     "money": 1688,
+     "rank": 10
+    },
+    "sleep": {
+     "name": "Alexander",
+     "money": 2049,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Jack",
+     "money": 1932,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Donald",
+     "money": 956,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Steven",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2208,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.23,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.846,
+   "winner_skill_end": 0.846,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 28,
+   "winning_margin": 64,
+   "winning_margin_pct": 2.92,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1597,
+   "total_caught": 1015,
+   "total_flops": 7,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Jonathan",
+   "biggest_hustler_income": 646,
+   "biggest_hustler_rank": 8,
+   "top_overtime_income": 428,
+   "style_counts": {
+    "learn": 16,
+    "work": 14,
+    "sleep": 18,
+    "hustle": 29,
+    "leisure": 23
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kimberly",
+     "money": 2090,
+     "rank": 3
+    },
+    "work": {
+     "name": "Susan",
+     "money": 1884,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Scott",
+     "money": 1334,
+     "rank": 25
+    },
+    "hustle": {
+     "name": "Steven",
+     "money": 2208,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Sarah",
+     "money": 899,
+     "rank": 49
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2481,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.559,
+   "winner_skill_start": 0.441,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 13,
+   "winning_margin": 467,
+   "winning_margin_pct": 18.82,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1829,
+   "total_caught": 1138,
+   "total_flops": 4,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Timothy",
+   "biggest_hustler_income": 647,
+   "biggest_hustler_rank": 47,
+   "top_overtime_income": 481,
+   "style_counts": {
+    "learn": 12,
+    "work": 19,
+    "sleep": 16,
+    "hustle": 27,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Christine",
+     "money": 2014,
+     "rank": 2
+    },
+    "work": {
+     "name": "Sarah",
+     "money": 2481,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Nancy",
+     "money": 1776,
+     "rank": 8
+    },
+    "hustle": {
+     "name": "Rebecca",
+     "money": 1583,
+     "rank": 12
+    },
+    "leisure": {
+     "name": "Gary",
+     "money": 1116,
+     "rank": 40
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Andrew",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2306,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.59,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.887,
+   "winner_skill_end": 0.887,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 29,
+   "winning_margin": 260,
+   "winning_margin_pct": 11.28,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1673,
+   "total_caught": 1087,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Kenneth",
+   "biggest_hustler_income": 667,
+   "biggest_hustler_rank": 16,
+   "top_overtime_income": 447,
+   "style_counts": {
+    "learn": 21,
+    "work": 16,
+    "sleep": 19,
+    "hustle": 22,
+    "leisure": 22
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Justin",
+     "money": 2046,
+     "rank": 2
+    },
+    "work": {
+     "name": "Thomas",
+     "money": 1929,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Jacqueline",
+     "money": 1538,
+     "rank": 18
+    },
+    "hustle": {
+     "name": "Andrew",
+     "money": 2306,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Gary",
+     "money": 1160,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "Timothy",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2079,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.193,
+   "winner_skill_start": 0.807,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 17,
+   "winning_margin": 187,
+   "winning_margin_pct": 9.0,
+   "lead_changes": 16,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1802,
+   "total_caught": 1146,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Barbara",
+   "biggest_hustler_income": 572,
+   "biggest_hustler_rank": 59,
+   "top_overtime_income": 456,
+   "style_counts": {
+    "learn": 17,
+    "work": 19,
+    "sleep": 20,
+    "hustle": 17,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Timothy",
+     "money": 2079,
+     "rank": 1
+    },
+    "work": {
+     "name": "Brian",
+     "money": 1892,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Jonathan",
+     "money": 1790,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Janet",
+     "money": 1756,
+     "rank": 7
+    },
+    "leisure": {
+     "name": "Catherine",
+     "money": 1074,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Samuel",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2093,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.31,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.214,
+   "winner_skill_start": 0.786,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 15,
+   "winning_margin": 155,
+   "winning_margin_pct": 7.4,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1432,
+   "total_caught": 914,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Benjamin",
+   "biggest_hustler_income": 566,
+   "biggest_hustler_rank": 56,
+   "top_overtime_income": 459,
+   "style_counts": {
+    "learn": 12,
+    "work": 18,
+    "sleep": 25,
+    "hustle": 21,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Samuel",
+     "money": 2093,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jerry",
+     "money": 1938,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Melissa",
+     "money": 1703,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Stephanie",
+     "money": 1761,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Anthony",
+     "money": 1111,
+     "rank": 32
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Victoria",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2299,
+   "winner_rep": 0.586,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.984,
+   "winner_skill_end": 0.984,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 30,
+   "winning_margin": 170,
+   "winning_margin_pct": 7.38,
+   "lead_changes": 25,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1732,
+   "total_caught": 1147,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Kenneth",
+   "biggest_hustler_income": 564,
+   "biggest_hustler_rank": 52,
+   "top_overtime_income": 467,
+   "style_counts": {
+    "learn": 16,
+    "work": 11,
+    "sleep": 24,
+    "hustle": 22,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kimberly",
+     "money": 2039,
+     "rank": 3
+    },
+    "work": {
+     "name": "Eric",
+     "money": 1885,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Scott",
+     "money": 2130,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Victoria",
+     "money": 2299,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Thomas",
+     "money": 1242,
+     "rank": 24
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "George",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2180,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.018,
+   "winner_skill_start": 0.982,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 30,
+   "winning_margin": 111,
+   "winning_margin_pct": 5.08,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1636,
+   "total_caught": 1019,
+   "total_flops": 8,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Brian",
+   "biggest_hustler_income": 559,
+   "biggest_hustler_rank": 70,
+   "top_overtime_income": 416,
+   "style_counts": {
+    "learn": 16,
+    "work": 16,
+    "sleep": 16,
+    "hustle": 18,
+    "leisure": 34
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "George",
+     "money": 2180,
+     "rank": 1
+    },
+    "work": {
+     "name": "Patricia",
+     "money": 1807,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Ryan",
+     "money": 1553,
+     "rank": 10
+    },
+    "hustle": {
+     "name": "Steven",
+     "money": 1844,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Jacob",
+     "money": 998,
+     "rank": 30
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "George",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2354,
+   "winner_rep": 0.976,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.599,
+   "winner_skill_start": 0.401,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 12,
+   "winning_margin": 307,
+   "winning_margin_pct": 13.06,
+   "lead_changes": 21,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1595,
+   "total_caught": 1047,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Patrick",
+   "biggest_hustler_income": 580,
+   "biggest_hustler_rank": 15,
+   "top_overtime_income": 488,
+   "style_counts": {
+    "learn": 15,
+    "work": 17,
+    "sleep": 18,
+    "hustle": 21,
+    "leisure": 29
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Margaret",
+     "money": 2005,
+     "rank": 3
+    },
+    "work": {
+     "name": "George",
+     "money": 2354,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Gary",
+     "money": 1878,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Michael",
+     "money": 2046,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Matthew",
+     "money": 1017,
+     "rank": 39
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Michael",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 1957,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.54,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.539,
+   "winner_skill_start": 0.461,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 1,
+   "winning_margin": 0,
+   "winning_margin_pct": 0.01,
+   "lead_changes": 27,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 4,
+   "total_lies": 1508,
+   "total_caught": 960,
+   "total_flops": 4,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Linda",
+   "biggest_hustler_income": 523,
+   "biggest_hustler_rank": 43,
+   "top_overtime_income": 417,
+   "style_counts": {
+    "learn": 24,
+    "work": 16,
+    "sleep": 21,
+    "hustle": 14,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Michael",
+     "money": 1957,
+     "rank": 1
+    },
+    "work": {
+     "name": "Sarah",
+     "money": 1920,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Barbara",
+     "money": 1956,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Jacqueline",
+     "money": 1651,
+     "rank": 11
+    },
+    "leisure": {
+     "name": "Deborah",
+     "money": 1022,
+     "rank": 47
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Kathryn",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2300,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 17,
+   "winning_margin": 165,
+   "winning_margin_pct": 7.17,
+   "lead_changes": 20,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1650,
+   "total_caught": 1092,
+   "total_flops": 6,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Jessica",
+   "biggest_hustler_income": 594,
+   "biggest_hustler_rank": 8,
+   "top_overtime_income": 421,
+   "style_counts": {
+    "learn": 9,
+    "work": 9,
+    "sleep": 23,
+    "hustle": 23,
+    "leisure": 36
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kathryn",
+     "money": 2300,
+     "rank": 1
+    },
+    "work": {
+     "name": "Anthony",
+     "money": 2115,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Stephen",
+     "money": 2135,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Victoria",
+     "money": 1835,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Lawrence",
+     "money": 925,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Charles",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2800,
+   "winner_rep": 0.934,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.991,
+   "winner_skill_end": 0.991,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 30,
+   "winning_margin": 472,
+   "winning_margin_pct": 16.84,
+   "lead_changes": 28,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1902,
+   "total_caught": 1199,
+   "total_flops": 7,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Patrick",
+   "biggest_hustler_income": 596,
+   "biggest_hustler_rank": 13,
+   "top_overtime_income": 448,
+   "style_counts": {
+    "learn": 17,
+    "work": 14,
+    "sleep": 15,
+    "hustle": 24,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Joyce",
+     "money": 2329,
+     "rank": 2
+    },
+    "work": {
+     "name": "Raymond",
+     "money": 1760,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Steven",
+     "money": 1948,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Charles",
+     "money": 2800,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Jeffrey",
+     "money": 981,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Joyce",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2026,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.116,
+   "winner_skill_start": 0.884,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 26,
+   "winning_margin": 65,
+   "winning_margin_pct": 3.19,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1574,
+   "total_caught": 985,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Raymond",
+   "biggest_hustler_income": 564,
+   "biggest_hustler_rank": 68,
+   "top_overtime_income": 456,
+   "style_counts": {
+    "learn": 14,
+    "work": 13,
+    "sleep": 27,
+    "hustle": 24,
+    "leisure": 22
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Joyce",
+     "money": 2026,
+     "rank": 1
+    },
+    "work": {
+     "name": "Stephen",
+     "money": 1783,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Cheryl",
+     "money": 1683,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Jessica",
+     "money": 1865,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Gregory",
+     "money": 1114,
+     "rank": 39
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Patrick",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2191,
+   "winner_rep": 0.753,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.277,
+   "winner_skill_start": 0.723,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 12,
+   "winning_margin": 28,
+   "winning_margin_pct": 1.27,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1494,
+   "total_caught": 955,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Raymond",
+   "biggest_hustler_income": 562,
+   "biggest_hustler_rank": 18,
+   "top_overtime_income": 471,
+   "style_counts": {
+    "learn": 13,
+    "work": 17,
+    "sleep": 18,
+    "hustle": 23,
+    "leisure": 29
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Patrick",
+     "money": 2191,
+     "rank": 1
+    },
+    "work": {
+     "name": "Janet",
+     "money": 1872,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Hannah",
+     "money": 1809,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Anthony",
+     "money": 2163,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Lauren",
+     "money": 840,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "John",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2058,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.48,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.262,
+   "winner_skill_start": 0.738,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 19,
+   "winning_margin": 74,
+   "winning_margin_pct": 3.58,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1499,
+   "total_caught": 987,
+   "total_flops": 7,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Susan",
+   "biggest_hustler_income": 641,
+   "biggest_hustler_rank": 49,
+   "top_overtime_income": 462,
+   "style_counts": {
+    "learn": 24,
+    "work": 13,
+    "sleep": 22,
+    "hustle": 22,
+    "leisure": 19
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "John",
+     "money": 2058,
+     "rank": 1
+    },
+    "work": {
+     "name": "Benjamin",
+     "money": 1781,
+     "rank": 8
+    },
+    "sleep": {
+     "name": "Jerry",
+     "money": 1674,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Debra",
+     "money": 1900,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Dennis",
+     "money": 690,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2290,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.094,
+   "winner_skill_start": 0.906,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 29,
+   "winning_margin": 362,
+   "winning_margin_pct": 15.82,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1506,
+   "total_caught": 975,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Samuel",
+   "biggest_hustler_income": 580,
+   "biggest_hustler_rank": 32,
+   "top_overtime_income": 452,
+   "style_counts": {
+    "learn": 10,
+    "work": 12,
+    "sleep": 27,
+    "hustle": 20,
+    "leisure": 31
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jennifer",
+     "money": 2290,
+     "rank": 1
+    },
+    "work": {
+     "name": "Dorothy",
+     "money": 1791,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Emily",
+     "money": 1928,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Thomas",
+     "money": 1543,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Sandra",
+     "money": 1127,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Joseph",
+   "winner_strategy": "scholar",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2260,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.17,
+   "winner_skill_gain": 0.168,
+   "winner_skill_start": 0.832,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 8,
+   "winning_margin": 87,
+   "winning_margin_pct": 3.85,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1850,
+   "total_caught": 1164,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Martha",
+   "biggest_hustler_income": 588,
+   "biggest_hustler_rank": 20,
+   "top_overtime_income": 462,
+   "style_counts": {
+    "learn": 14,
+    "work": 15,
+    "sleep": 16,
+    "hustle": 29,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Dorothy",
+     "money": 2077,
+     "rank": 3
+    },
+    "work": {
+     "name": "Joseph",
+     "money": 2260,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Paul",
+     "money": 1959,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Mary",
+     "money": 2173,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Ryan",
+     "money": 1192,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "Samuel",
+   "winner_strategy": "schemer",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2146,
+   "winner_rep": 0.06,
+   "winner_lies_told": 32,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.904,
+   "winner_skill_end": 0.904,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 29,
+   "winning_margin": 103,
+   "winning_margin_pct": 4.81,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1911,
+   "total_caught": 1213,
+   "total_flops": 11,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Christine",
+   "biggest_hustler_income": 592,
+   "biggest_hustler_rank": 53,
+   "top_overtime_income": 455,
+   "style_counts": {
+    "learn": 13,
+    "work": 21,
+    "sleep": 11,
+    "hustle": 26,
+    "leisure": 29
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Joseph",
+     "money": 2036,
+     "rank": 3
+    },
+    "work": {
+     "name": "Jerry",
+     "money": 2043,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Anthony",
+     "money": 2029,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Samuel",
+     "money": 2146,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Joshua",
+     "money": 955,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Nicholas",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2138,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.62,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.321,
+   "winner_skill_start": 0.679,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 30,
+   "winner_days_led_money": 3,
+   "winning_margin": 0,
+   "winning_margin_pct": 0.01,
+   "lead_changes": 28,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1467,
+   "total_caught": 1017,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Stephen",
+   "biggest_hustler_income": 590,
+   "biggest_hustler_rank": 54,
+   "top_overtime_income": 468,
+   "style_counts": {
+    "learn": 22,
+    "work": 21,
+    "sleep": 19,
+    "hustle": 17,
+    "leisure": 21
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jennifer",
+     "money": 2138,
+     "rank": 2
+    },
+    "work": {
+     "name": "Alexander",
+     "money": 1847,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Brian",
+     "money": 1935,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Cheryl",
+     "money": 1495,
+     "rank": 14
+    },
+    "leisure": {
+     "name": "Joyce",
+     "money": 1077,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Olivia",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2404,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.888,
+   "winner_skill_end": 0.888,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 25,
+   "winning_margin": 91,
+   "winning_margin_pct": 3.8,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1381,
+   "total_caught": 894,
+   "total_flops": 7,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "George",
+   "biggest_hustler_income": 629,
+   "biggest_hustler_rank": 7,
+   "top_overtime_income": 442,
+   "style_counts": {
+    "learn": 14,
+    "work": 19,
+    "sleep": 19,
+    "hustle": 23,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Benjamin",
+     "money": 2313,
+     "rank": 2
+    },
+    "work": {
+     "name": "Amanda",
+     "money": 1805,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Deborah",
+     "money": 1805,
+     "rank": 6
+    },
+    "hustle": {
+     "name": "Olivia",
+     "money": 2404,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Nancy",
+     "money": 1082,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2226,
+   "winner_rep": 0.915,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.033,
+   "winner_skill_start": 0.967,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 27,
+   "winning_margin": 275,
+   "winning_margin_pct": 12.36,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1675,
+   "total_caught": 1046,
+   "total_flops": 3,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Tyler",
+   "biggest_hustler_income": 557,
+   "biggest_hustler_rank": 19,
+   "top_overtime_income": 452,
+   "style_counts": {
+    "learn": 14,
+    "work": 18,
+    "sleep": 13,
+    "hustle": 25,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jennifer",
+     "money": 2226,
+     "rank": 1
+    },
+    "work": {
+     "name": "Elizabeth",
+     "money": 1790,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "George",
+     "money": 1627,
+     "rank": 11
+    },
+    "hustle": {
+     "name": "Jeffrey",
+     "money": 1516,
+     "rank": 17
+    },
+    "leisure": {
+     "name": "Carolyn",
+     "money": 1030,
+     "rank": 42
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Rachel",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2397,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 29,
+   "winning_margin": 60,
+   "winning_margin_pct": 2.52,
+   "lead_changes": 29,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1706,
+   "total_caught": 1102,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Sandra",
+   "biggest_hustler_income": 639,
+   "biggest_hustler_rank": 25,
+   "top_overtime_income": 424,
+   "style_counts": {
+    "learn": 22,
+    "work": 14,
+    "sleep": 15,
+    "hustle": 23,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Rachel",
+     "money": 2397,
+     "rank": 1
+    },
+    "work": {
+     "name": "Samuel",
+     "money": 1752,
+     "rank": 7
+    },
+    "sleep": {
+     "name": "Scott",
+     "money": 1499,
+     "rank": 17
+    },
+    "hustle": {
+     "name": "Jacqueline",
+     "money": 1814,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Stephen",
+     "money": 822,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2177,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.242,
+   "winner_skill_start": 0.758,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 5,
+   "winning_margin": 36,
+   "winning_margin_pct": 1.65,
+   "lead_changes": 22,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1446,
+   "total_caught": 949,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Janice",
+   "biggest_hustler_income": 575,
+   "biggest_hustler_rank": 53,
+   "top_overtime_income": 404,
+   "style_counts": {
+    "learn": 19,
+    "work": 12,
+    "sleep": 16,
+    "hustle": 26,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Linda",
+     "money": 2177,
+     "rank": 1
+    },
+    "work": {
+     "name": "Frank",
+     "money": 1508,
+     "rank": 12
+    },
+    "sleep": {
+     "name": "Julie",
+     "money": 1397,
+     "rank": 19
+    },
+    "hustle": {
+     "name": "Jennifer",
+     "money": 1997,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Joyce",
+     "money": 1053,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Aaron",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2473,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.231,
+   "winner_skill_start": 0.769,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 24,
+   "winning_margin": 264,
+   "winning_margin_pct": 10.66,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1710,
+   "total_caught": 1071,
+   "total_flops": 8,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Amanda",
+   "biggest_hustler_income": 570,
+   "biggest_hustler_rank": 56,
+   "top_overtime_income": 436,
+   "style_counts": {
+    "learn": 15,
+    "work": 17,
+    "sleep": 15,
+    "hustle": 23,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Aaron",
+     "money": 2473,
+     "rank": 1
+    },
+    "work": {
+     "name": "Anthony",
+     "money": 1644,
+     "rank": 10
+    },
+    "sleep": {
+     "name": "George",
+     "money": 1855,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Patrick",
+     "money": 2210,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Gloria",
+     "money": 1027,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Matthew",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2068,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.55,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.642,
+   "winner_skill_start": 0.358,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 2,
+   "winning_margin": 38,
+   "winning_margin_pct": 1.83,
+   "lead_changes": 25,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1482,
+   "total_caught": 983,
+   "total_flops": 3,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Donald",
+   "biggest_hustler_income": 513,
+   "biggest_hustler_rank": 50,
+   "top_overtime_income": 453,
+   "style_counts": {
+    "learn": 25,
+    "work": 9,
+    "sleep": 23,
+    "hustle": 13,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Brandon",
+     "money": 2031,
+     "rank": 2
+    },
+    "work": {
+     "name": "Matthew",
+     "money": 2068,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Diane",
+     "money": 1544,
+     "rank": 12
+    },
+    "hustle": {
+     "name": "Ashley",
+     "money": 1827,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Timothy",
+     "money": 1094,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Susan",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2117,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.079,
+   "winner_skill_start": 0.921,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 23,
+   "winning_margin": 234,
+   "winning_margin_pct": 11.06,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1612,
+   "total_caught": 1018,
+   "total_flops": 7,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Sandra",
+   "biggest_hustler_income": 648,
+   "biggest_hustler_rank": 12,
+   "top_overtime_income": 426,
+   "style_counts": {
+    "learn": 17,
+    "work": 12,
+    "sleep": 13,
+    "hustle": 26,
+    "leisure": 32
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Susan",
+     "money": 2117,
+     "rank": 1
+    },
+    "work": {
+     "name": "Matthew",
+     "money": 1653,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Lawrence",
+     "money": 1709,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Nancy",
+     "money": 1609,
+     "rank": 8
+    },
+    "leisure": {
+     "name": "Debra",
+     "money": 993,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "Debra",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2144,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.571,
+   "winner_skill_start": 0.429,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 6,
+   "winning_margin": 12,
+   "winning_margin_pct": 0.56,
+   "lead_changes": 29,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1808,
+   "total_caught": 1116,
+   "total_flops": 7,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Eric",
+   "biggest_hustler_income": 621,
+   "biggest_hustler_rank": 58,
+   "top_overtime_income": 483,
+   "style_counts": {
+    "learn": 18,
+    "work": 19,
+    "sleep": 16,
+    "hustle": 25,
+    "leisure": 22
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "William",
+     "money": 2132,
+     "rank": 2
+    },
+    "work": {
+     "name": "Debra",
+     "money": 2144,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Jerry",
+     "money": 1674,
+     "rank": 12
+    },
+    "hustle": {
+     "name": "Raymond",
+     "money": 1842,
+     "rank": 8
+    },
+    "leisure": {
+     "name": "Julie",
+     "money": 1076,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2473,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.42,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.058,
+   "winner_skill_start": 0.942,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 28,
+   "winning_margin": 395,
+   "winning_margin_pct": 15.99,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1536,
+   "total_caught": 991,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Sandra",
+   "biggest_hustler_income": 677,
+   "biggest_hustler_rank": 32,
+   "top_overtime_income": 448,
+   "style_counts": {
+    "learn": 19,
+    "work": 18,
+    "sleep": 20,
+    "hustle": 22,
+    "leisure": 21
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kenneth",
+     "money": 2473,
+     "rank": 1
+    },
+    "work": {
+     "name": "Gary",
+     "money": 1769,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Anthony",
+     "money": 2078,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "Debra",
+     "money": 1735,
+     "rank": 7
+    },
+    "leisure": {
+     "name": "Gloria",
+     "money": 1042,
+     "rank": 49
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2087,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.29,
+   "winner_skill_gain": 0.008,
+   "winner_skill_start": 0.992,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 25,
+   "winning_margin": 23,
+   "winning_margin_pct": 1.12,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1947,
+   "total_caught": 1228,
+   "total_flops": 7,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Kevin",
+   "biggest_hustler_income": 548,
+   "biggest_hustler_rank": 65,
+   "top_overtime_income": 439,
+   "style_counts": {
+    "learn": 14,
+    "work": 12,
+    "sleep": 22,
+    "hustle": 34,
+    "leisure": 18
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Sarah",
+     "money": 2087,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jonathan",
+     "money": 2064,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Ryan",
+     "money": 1938,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Brandon",
+     "money": 1869,
+     "rank": 8
+    },
+    "leisure": {
+     "name": "Anthony",
+     "money": 829,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2287,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.17,
+   "winner_skill_gain": 0.418,
+   "winner_skill_start": 0.582,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 7,
+   "winning_margin": 2,
+   "winning_margin_pct": 0.07,
+   "lead_changes": 23,
+   "money_lead_changes": 12,
+   "distinct_money_leaders": 6,
+   "total_lies": 1596,
+   "total_caught": 992,
+   "total_flops": 8,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Emily",
+   "biggest_hustler_income": 637,
+   "biggest_hustler_rank": 30,
+   "top_overtime_income": 463,
+   "style_counts": {
+    "learn": 15,
+    "work": 14,
+    "sleep": 21,
+    "hustle": 20,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Justin",
+     "money": 2287,
+     "rank": 1
+    },
+    "work": {
+     "name": "Maria",
+     "money": 1777,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "David",
+     "money": 1662,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Samuel",
+     "money": 1864,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "James",
+     "money": 1299,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Raymond",
+   "winner_strategy": "scholar",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2361,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.238,
+   "winner_skill_start": 0.762,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 23,
+   "winning_margin": 341,
+   "winning_margin_pct": 14.43,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1458,
+   "total_caught": 947,
+   "total_flops": 1,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "George",
+   "biggest_hustler_income": 545,
+   "biggest_hustler_rank": 16,
+   "top_overtime_income": 407,
+   "style_counts": {
+    "learn": 16,
+    "work": 13,
+    "sleep": 19,
+    "hustle": 37,
+    "leisure": 15
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Andrew",
+     "money": 1981,
+     "rank": 4
+    },
+    "work": {
+     "name": "Raymond",
+     "money": 2361,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Cheryl",
+     "money": 1846,
+     "rank": 8
+    },
+    "hustle": {
+     "name": "Ashley",
+     "money": 2021,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Dennis",
+     "money": 1000,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Ronald",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2204,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.43,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.654,
+   "winner_skill_start": 0.346,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 5,
+   "winning_margin": 63,
+   "winning_margin_pct": 2.85,
+   "lead_changes": 26,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 6,
+   "total_lies": 1834,
+   "total_caught": 1179,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Melissa",
+   "biggest_hustler_income": 576,
+   "biggest_hustler_rank": 40,
+   "top_overtime_income": 472,
+   "style_counts": {
+    "learn": 21,
+    "work": 16,
+    "sleep": 12,
+    "hustle": 23,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Karen",
+     "money": 2141,
+     "rank": 2
+    },
+    "work": {
+     "name": "Ronald",
+     "money": 2204,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Barbara",
+     "money": 1954,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Jack",
+     "money": 1792,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Sandra",
+     "money": 1033,
+     "rank": 48
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Timothy",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2452,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.165,
+   "winner_skill_start": 0.835,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 12,
+   "winning_margin": 96,
+   "winning_margin_pct": 3.93,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1453,
+   "total_caught": 972,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Ann",
+   "biggest_hustler_income": 605,
+   "biggest_hustler_rank": 7,
+   "top_overtime_income": 421,
+   "style_counts": {
+    "learn": 13,
+    "work": 16,
+    "sleep": 19,
+    "hustle": 27,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Timothy",
+     "money": 2452,
+     "rank": 1
+    },
+    "work": {
+     "name": "Thomas",
+     "money": 1861,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Melissa",
+     "money": 1380,
+     "rank": 23
+    },
+    "hustle": {
+     "name": "Nancy",
+     "money": 2356,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Joshua",
+     "money": 1041,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Janet",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2281,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.153,
+   "winner_skill_start": 0.847,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 5,
+   "winning_margin": 71,
+   "winning_margin_pct": 3.12,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1419,
+   "total_caught": 887,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Gregory",
+   "biggest_hustler_income": 609,
+   "biggest_hustler_rank": 69,
+   "top_overtime_income": 489,
+   "style_counts": {
+    "learn": 18,
+    "work": 15,
+    "sleep": 28,
+    "hustle": 22,
+    "leisure": 17
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Janet",
+     "money": 2281,
+     "rank": 1
+    },
+    "work": {
+     "name": "Gary",
+     "money": 2196,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Joseph",
+     "money": 1948,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Kevin",
+     "money": 1759,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Jessica",
+     "money": 902,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Kathryn",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2290,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.241,
+   "winner_skill_start": 0.759,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 19,
+   "winning_margin": 328,
+   "winning_margin_pct": 14.32,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1609,
+   "total_caught": 1033,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Jerry",
+   "biggest_hustler_income": 636,
+   "biggest_hustler_rank": 39,
+   "top_overtime_income": 448,
+   "style_counts": {
+    "learn": 14,
+    "work": 13,
+    "sleep": 22,
+    "hustle": 14,
+    "leisure": 37
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kathryn",
+     "money": 2290,
+     "rank": 1
+    },
+    "work": {
+     "name": "Joshua",
+     "money": 1768,
+     "rank": 9
+    },
+    "sleep": {
+     "name": "Teresa",
+     "money": 1787,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Margaret",
+     "money": 1962,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Martha",
+     "money": 1076,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2080,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.278,
+   "winner_skill_start": 0.722,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 7,
+   "winning_margin": 32,
+   "winning_margin_pct": 1.54,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1733,
+   "total_caught": 1156,
+   "total_flops": 2,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_hustler": "Kimberly",
+   "biggest_hustler_income": 565,
+   "biggest_hustler_rank": 46,
+   "top_overtime_income": 465,
+   "style_counts": {
+    "learn": 13,
+    "work": 15,
+    "sleep": 12,
+    "hustle": 27,
+    "leisure": 33
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Karen",
+     "money": 2080,
+     "rank": 1
+    },
+    "work": {
+     "name": "James",
+     "money": 1870,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Dennis",
+     "money": 1932,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Edward",
+     "money": 1588,
+     "rank": 13
+    },
+    "leisure": {
+     "name": "Thomas",
+     "money": 1059,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Kathryn",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2345,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.35,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.03,
+   "winner_skill_start": 0.97,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 30,
+   "winning_margin": 265,
+   "winning_margin_pct": 11.31,
+   "lead_changes": 22,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1588,
+   "total_caught": 1023,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Rachel",
+   "biggest_hustler_income": 565,
+   "biggest_hustler_rank": 37,
+   "top_overtime_income": 471,
+   "style_counts": {
+    "learn": 17,
+    "work": 17,
+    "sleep": 22,
+    "hustle": 22,
+    "leisure": 22
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kathryn",
+     "money": 2345,
+     "rank": 1
+    },
+    "work": {
+     "name": "Larry",
+     "money": 1988,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Diane",
+     "money": 1865,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Martha",
+     "money": 1727,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Ann",
+     "money": 1038,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2327,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.802,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 21,
+   "winning_margin": 92,
+   "winning_margin_pct": 3.96,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1803,
+   "total_caught": 1108,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Kelly",
+   "biggest_hustler_income": 577,
+   "biggest_hustler_rank": 47,
+   "top_overtime_income": 426,
+   "style_counts": {
+    "learn": 14,
+    "work": 23,
+    "sleep": 16,
+    "hustle": 22,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Stephanie",
+     "money": 2327,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jennifer",
+     "money": 2049,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Margaret",
+     "money": 1498,
+     "rank": 12
+    },
+    "hustle": {
+     "name": "Ronald",
+     "money": 1909,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Andrew",
+     "money": 1077,
+     "rank": 40
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2049,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.55,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.252,
+   "winner_skill_start": 0.748,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 20,
+   "winning_margin": 45,
+   "winning_margin_pct": 2.22,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1297,
+   "total_caught": 851,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Ryan",
+   "biggest_hustler_income": 613,
+   "biggest_hustler_rank": 68,
+   "top_overtime_income": 482,
+   "style_counts": {
+    "learn": 16,
+    "work": 19,
+    "sleep": 19,
+    "hustle": 23,
+    "leisure": 23
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kenneth",
+     "money": 2049,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jessica",
+     "money": 2003,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Michael",
+     "money": 1418,
+     "rank": 19
+    },
+    "hustle": {
+     "name": "Stephen",
+     "money": 1558,
+     "rank": 11
+    },
+    "leisure": {
+     "name": "James",
+     "money": 1044,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2285,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.039,
+   "winner_skill_start": 0.961,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 27,
+   "winning_margin": 199,
+   "winning_margin_pct": 8.71,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1910,
+   "total_caught": 1148,
+   "total_flops": 4,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Jacqueline",
+   "biggest_hustler_income": 610,
+   "biggest_hustler_rank": 5,
+   "top_overtime_income": 462,
+   "style_counts": {
+    "learn": 14,
+    "work": 11,
+    "sleep": 15,
+    "hustle": 28,
+    "leisure": 32
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Dorothy",
+     "money": 2285,
+     "rank": 1
+    },
+    "work": {
+     "name": "Sandra",
+     "money": 2086,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Richard",
+     "money": 1409,
+     "rank": 19
+    },
+    "hustle": {
+     "name": "Jacqueline",
+     "money": 1803,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Larry",
+     "money": 1022,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "Aaron",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2133,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.57,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.457,
+   "winner_skill_start": 0.543,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 9,
+   "winning_margin": 151,
+   "winning_margin_pct": 7.09,
+   "lead_changes": 27,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1474,
+   "total_caught": 961,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Emily",
+   "biggest_hustler_income": 600,
+   "biggest_hustler_rank": 25,
+   "top_overtime_income": 447,
+   "style_counts": {
+    "learn": 18,
+    "work": 17,
+    "sleep": 21,
+    "hustle": 18,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Aaron",
+     "money": 2133,
+     "rank": 1
+    },
+    "work": {
+     "name": "Timothy",
+     "money": 1744,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Tyler",
+     "money": 1976,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Andrew",
+     "money": 1911,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Gloria",
+     "money": 1093,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Diane",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2276,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.43,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.12,
+   "winner_skill_start": 0.88,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 27,
+   "winning_margin": 157,
+   "winning_margin_pct": 6.89,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1511,
+   "total_caught": 987,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Ryan",
+   "biggest_hustler_income": 623,
+   "biggest_hustler_rank": 40,
+   "top_overtime_income": 452,
+   "style_counts": {
+    "learn": 17,
+    "work": 15,
+    "sleep": 21,
+    "hustle": 19,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Diane",
+     "money": 2276,
+     "rank": 1
+    },
+    "work": {
+     "name": "William",
+     "money": 1896,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Elizabeth",
+     "money": 1524,
+     "rank": 13
+    },
+    "hustle": {
+     "name": "Catherine",
+     "money": 1653,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Nancy",
+     "money": 970,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2266,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.21,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.396,
+   "winner_skill_start": 0.604,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 18,
+   "winning_margin": 72,
+   "winning_margin_pct": 3.16,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1502,
+   "total_caught": 973,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Patrick",
+   "biggest_hustler_income": 543,
+   "biggest_hustler_rank": 27,
+   "top_overtime_income": 470,
+   "style_counts": {
+    "learn": 13,
+    "work": 13,
+    "sleep": 20,
+    "hustle": 31,
+    "leisure": 23
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Christine",
+     "money": 2266,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jeffrey",
+     "money": 2194,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Janet",
+     "money": 1914,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Sarah",
+     "money": 1805,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Frank",
+     "money": 1083,
+     "rank": 32
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2308,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.25,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.346,
+   "winner_skill_start": 0.654,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 4,
+   "winning_margin": 76,
+   "winning_margin_pct": 3.3,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1826,
+   "total_caught": 1171,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Dennis",
+   "biggest_hustler_income": 642,
+   "biggest_hustler_rank": 40,
+   "top_overtime_income": 442,
+   "style_counts": {
+    "learn": 18,
+    "work": 18,
+    "sleep": 12,
+    "hustle": 25,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Brian",
+     "money": 2308,
+     "rank": 1
+    },
+    "work": {
+     "name": "Victoria",
+     "money": 1703,
+     "rank": 7
+    },
+    "sleep": {
+     "name": "Gary",
+     "money": 1962,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Scott",
+     "money": 1733,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Heather",
+     "money": 1122,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2366,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.35,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.074,
+   "winner_skill_start": 0.926,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 30,
+   "winning_margin": 60,
+   "winning_margin_pct": 2.55,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1488,
+   "total_caught": 985,
+   "total_flops": 5,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Lauren",
+   "biggest_hustler_income": 539,
+   "biggest_hustler_rank": 3,
+   "top_overtime_income": 450,
+   "style_counts": {
+    "learn": 17,
+    "work": 12,
+    "sleep": 16,
+    "hustle": 21,
+    "leisure": 34
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Raymond",
+     "money": 2366,
+     "rank": 1
+    },
+    "work": {
+     "name": "Cheryl",
+     "money": 1942,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Michelle",
+     "money": 1902,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Lauren",
+     "money": 1988,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Teresa",
+     "money": 1178,
+     "rank": 30
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Mary",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2699,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.89,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.36,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.962,
+   "winner_skill_end": 0.962,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 30,
+   "winning_margin": 427,
+   "winning_margin_pct": 15.81,
+   "lead_changes": 19,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1831,
+   "total_caught": 1051,
+   "total_flops": 14,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Lisa",
+   "biggest_hustler_income": 604,
+   "biggest_hustler_rank": 4,
+   "top_overtime_income": 411,
+   "style_counts": {
+    "learn": 13,
+    "work": 12,
+    "sleep": 19,
+    "hustle": 30,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kenneth",
+     "money": 2272,
+     "rank": 2
+    },
+    "work": {
+     "name": "Kathryn",
+     "money": 1717,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Raymond",
+     "money": 1526,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Mary",
+     "money": 2699,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Joyce",
+     "money": 818,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2098,
+   "winner_rep": 0.966,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.282,
+   "winner_skill_start": 0.718,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 23,
+   "winning_margin": 274,
+   "winning_margin_pct": 13.06,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1715,
+   "total_caught": 1083,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Hannah",
+   "biggest_hustler_income": 571,
+   "biggest_hustler_rank": 29,
+   "top_overtime_income": 437,
+   "style_counts": {
+    "learn": 16,
+    "work": 7,
+    "sleep": 16,
+    "hustle": 31,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Benjamin",
+     "money": 2098,
+     "rank": 1
+    },
+    "work": {
+     "name": "Eric",
+     "money": 1678,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Thomas",
+     "money": 1716,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Stephen",
+     "money": 1671,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Sarah",
+     "money": 1007,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Dennis",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2320,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.165,
+   "winner_skill_start": 0.835,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 19,
+   "winning_margin": 127,
+   "winning_margin_pct": 5.45,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1497,
+   "total_caught": 954,
+   "total_flops": 6,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Daniel",
+   "biggest_hustler_income": 527,
+   "biggest_hustler_rank": 39,
+   "top_overtime_income": 497,
+   "style_counts": {
+    "learn": 17,
+    "work": 15,
+    "sleep": 22,
+    "hustle": 22,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Dennis",
+     "money": 2320,
+     "rank": 1
+    },
+    "work": {
+     "name": "James",
+     "money": 2110,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Maria",
+     "money": 1563,
+     "rank": 11
+    },
+    "hustle": {
+     "name": "Stephanie",
+     "money": 2154,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Jeffrey",
+     "money": 996,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "Alexander",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 1987,
+   "winner_rep": 0.952,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.644,
+   "winner_skill_start": 0.356,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 12,
+   "winner_days_led_money": 1,
+   "winning_margin": 31,
+   "winning_margin_pct": 1.56,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1383,
+   "total_caught": 887,
+   "total_flops": 9,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Dorothy",
+   "biggest_hustler_income": 529,
+   "biggest_hustler_rank": 61,
+   "top_overtime_income": 459,
+   "style_counts": {
+    "learn": 18,
+    "work": 17,
+    "sleep": 17,
+    "hustle": 29,
+    "leisure": 19
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Kathryn",
+     "money": 1956,
+     "rank": 2
+    },
+    "work": {
+     "name": "Alexander",
+     "money": 1987,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Michelle",
+     "money": 1687,
+     "rank": 12
+    },
+    "hustle": {
+     "name": "Victoria",
+     "money": 1765,
+     "rank": 7
+    },
+    "leisure": {
+     "name": "Teresa",
+     "money": 1103,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Lisa",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2247,
+   "winner_rep": 0.969,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.363,
+   "winner_skill_start": 0.637,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 17,
+   "winning_margin": 219,
+   "winning_margin_pct": 9.73,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1634,
+   "total_caught": 1025,
+   "total_flops": 3,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Paul",
+   "biggest_hustler_income": 538,
+   "biggest_hustler_rank": 47,
+   "top_overtime_income": 467,
+   "style_counts": {
+    "learn": 19,
+    "work": 11,
+    "sleep": 18,
+    "hustle": 19,
+    "leisure": 33
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Lisa",
+     "money": 2247,
+     "rank": 1
+    },
+    "work": {
+     "name": "Aaron",
+     "money": 1682,
+     "rank": 8
+    },
+    "sleep": {
+     "name": "Christine",
+     "money": 1832,
+     "rank": 4
+    },
+    "hustle": {
+     "name": "Kenneth",
+     "money": 1358,
+     "rank": 19
+    },
+    "leisure": {
+     "name": "Susan",
+     "money": 1061,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Gary",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2261,
+   "winner_rep": 0.944,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.53,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.186,
+   "winner_skill_start": 0.814,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 14,
+   "winning_margin": 53,
+   "winning_margin_pct": 2.36,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1763,
+   "total_caught": 1154,
+   "total_flops": 1,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_hustler": "Barbara",
+   "biggest_hustler_income": 524,
+   "biggest_hustler_rank": 27,
+   "top_overtime_income": 463,
+   "style_counts": {
+    "learn": 24,
+    "work": 19,
+    "sleep": 16,
+    "hustle": 18,
+    "leisure": 23
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Gary",
+     "money": 2261,
+     "rank": 1
+    },
+    "work": {
+     "name": "Jonathan",
+     "money": 1761,
+     "rank": 7
+    },
+    "sleep": {
+     "name": "Steven",
+     "money": 1904,
+     "rank": 6
+    },
+    "hustle": {
+     "name": "Jack",
+     "money": 2067,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Ronald",
+     "money": 743,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2251,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.25,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.015,
+   "winner_skill_start": 0.985,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 33,
+   "winner_days_led_money": 25,
+   "winning_margin": 149,
+   "winning_margin_pct": 6.61,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1847,
+   "total_caught": 1243,
+   "total_flops": 3,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Michael",
+   "biggest_hustler_income": 515,
+   "biggest_hustler_rank": 16,
+   "top_overtime_income": 468,
+   "style_counts": {
+    "learn": 22,
+    "work": 9,
+    "sleep": 21,
+    "hustle": 21,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Cheryl",
+     "money": 2251,
+     "rank": 1
+    },
+    "work": {
+     "name": "Stephanie",
+     "money": 1809,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Jessica",
+     "money": 1977,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Edward",
+     "money": 1610,
+     "rank": 9
+    },
+    "leisure": {
+     "name": "Heather",
+     "money": 1107,
+     "rank": 47
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Donald",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2182,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.148,
+   "winner_skill_start": 0.852,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 29,
+   "winning_margin": 87,
+   "winning_margin_pct": 4.0,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1725,
+   "total_caught": 1130,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Eric",
+   "biggest_hustler_income": 603,
+   "biggest_hustler_rank": 8,
+   "top_overtime_income": 413,
+   "style_counts": {
+    "learn": 18,
+    "work": 14,
+    "sleep": 18,
+    "hustle": 24,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Donald",
+     "money": 2182,
+     "rank": 1
+    },
+    "work": {
+     "name": "Christine",
+     "money": 2095,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Kenneth",
+     "money": 1327,
+     "rank": 14
+    },
+    "hustle": {
+     "name": "Eric",
+     "money": 1770,
+     "rank": 8
+    },
+    "leisure": {
+     "name": "Tyler",
+     "money": 1053,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Julie",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2179,
+   "winner_rep": 0.944,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.628,
+   "winner_skill_start": 0.372,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 5,
+   "winning_margin": 82,
+   "winning_margin_pct": 3.76,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1611,
+   "total_caught": 1033,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Richard",
+   "biggest_hustler_income": 617,
+   "biggest_hustler_rank": 33,
+   "top_overtime_income": 482,
+   "style_counts": {
+    "learn": 15,
+    "work": 11,
+    "sleep": 18,
+    "hustle": 22,
+    "leisure": 34
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Ann",
+     "money": 2098,
+     "rank": 2
+    },
+    "work": {
+     "name": "Julie",
+     "money": 2179,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Kimberly",
+     "money": 1600,
+     "rank": 11
+    },
+    "hustle": {
+     "name": "Alexander",
+     "money": 1770,
+     "rank": 7
+    },
+    "leisure": {
+     "name": "Ashley",
+     "money": 1038,
+     "rank": 31
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2139,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.274,
+   "winner_skill_start": 0.726,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 20,
+   "winning_margin": 62,
+   "winning_margin_pct": 2.91,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1346,
+   "total_caught": 924,
+   "total_flops": 10,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Rebecca",
+   "biggest_hustler_income": 512,
+   "biggest_hustler_rank": 43,
+   "top_overtime_income": 394,
+   "style_counts": {
+    "learn": 19,
+    "work": 16,
+    "sleep": 19,
+    "hustle": 16,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Brian",
+     "money": 2139,
+     "rank": 1
+    },
+    "work": {
+     "name": "Anthony",
+     "money": 1734,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Deborah",
+     "money": 1930,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Karen",
+     "money": 1520,
+     "rank": 10
+    },
+    "leisure": {
+     "name": "Timothy",
+     "money": 1100,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2023,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.99,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.26,
+   "winner_skill_gain": 0.566,
+   "winner_skill_start": 0.434,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 5,
+   "winning_margin": 68,
+   "winning_margin_pct": 3.36,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1865,
+   "total_caught": 1173,
+   "total_flops": 5,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Janice",
+   "biggest_hustler_income": 586,
+   "biggest_hustler_rank": 31,
+   "top_overtime_income": 443,
+   "style_counts": {
+    "learn": 11,
+    "work": 22,
+    "sleep": 17,
+    "hustle": 24,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Gregory",
+     "money": 1548,
+     "rank": 9
+    },
+    "work": {
+     "name": "Robert",
+     "money": 2023,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Donald",
+     "money": 1858,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Lawrence",
+     "money": 1534,
+     "rank": 11
+    },
+    "leisure": {
+     "name": "Deborah",
+     "money": 1100,
+     "rank": 32
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2209,
+   "winner_rep": 0.972,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.45,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.04,
+   "winner_skill_start": 0.96,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 28,
+   "winning_margin": 54,
+   "winning_margin_pct": 2.43,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1431,
+   "total_caught": 946,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Karen",
+   "biggest_hustler_income": 560,
+   "biggest_hustler_rank": 59,
+   "top_overtime_income": 467,
+   "style_counts": {
+    "learn": 21,
+    "work": 20,
+    "sleep": 10,
+    "hustle": 25,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Raymond",
+     "money": 2209,
+     "rank": 1
+    },
+    "work": {
+     "name": "Lawrence",
+     "money": 2055,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Tyler",
+     "money": 1739,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Susan",
+     "money": 1803,
+     "rank": 7
+    },
+    "leisure": {
+     "name": "Gregory",
+     "money": 994,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Michael",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1943,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.341,
+   "winner_skill_start": 0.659,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 10,
+   "winning_margin": 115,
+   "winning_margin_pct": 5.94,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1335,
+   "total_caught": 891,
+   "total_flops": 3,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "William",
+   "biggest_hustler_income": 577,
+   "biggest_hustler_rank": 4,
+   "top_overtime_income": 466,
+   "style_counts": {
+    "learn": 12,
+    "work": 13,
+    "sleep": 20,
+    "hustle": 27,
+    "leisure": 28
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Michael",
+     "money": 1943,
+     "rank": 1
+    },
+    "work": {
+     "name": "Victoria",
+     "money": 1750,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Donald",
+     "money": 1828,
+     "rank": 2
+    },
+    "hustle": {
+     "name": "William",
+     "money": 1757,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Mary",
+     "money": 1174,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2236,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.02,
+   "winner_skill_start": 0.98,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 11,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.41,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1472,
+   "total_caught": 922,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Timothy",
+   "biggest_hustler_income": 516,
+   "biggest_hustler_rank": 13,
+   "top_overtime_income": 468,
+   "style_counts": {
+    "learn": 13,
+    "work": 19,
+    "sleep": 21,
+    "hustle": 17,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Stephanie",
+     "money": 2236,
+     "rank": 1
+    },
+    "work": {
+     "name": "Teresa",
+     "money": 1997,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Ann",
+     "money": 1703,
+     "rank": 10
+    },
+    "hustle": {
+     "name": "Tyler",
+     "money": 1994,
+     "rank": 4
+    },
+    "leisure": {
+     "name": "Rebecca",
+     "money": 1219,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2461,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.063,
+   "winner_skill_start": 0.937,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 28,
+   "winning_margin": 356,
+   "winning_margin_pct": 14.47,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1657,
+   "total_caught": 1083,
+   "total_flops": 4,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Janice",
+   "biggest_hustler_income": 551,
+   "biggest_hustler_rank": 53,
+   "top_overtime_income": 482,
+   "style_counts": {
+    "learn": 19,
+    "work": 15,
+    "sleep": 16,
+    "hustle": 30,
+    "leisure": 20
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Elizabeth",
+     "money": 2461,
+     "rank": 1
+    },
+    "work": {
+     "name": "Linda",
+     "money": 1826,
+     "rank": 5
+    },
+    "sleep": {
+     "name": "Karen",
+     "money": 1765,
+     "rank": 8
+    },
+    "hustle": {
+     "name": "Jacob",
+     "money": 2105,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Matthew",
+     "money": 1053,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Joshua",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2283,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.36,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.277,
+   "winner_skill_start": 0.723,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 21,
+   "winning_margin": 149,
+   "winning_margin_pct": 6.53,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1548,
+   "total_caught": 1024,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_hustler": "Nancy",
+   "biggest_hustler_income": 575,
+   "biggest_hustler_rank": 36,
+   "top_overtime_income": 469,
+   "style_counts": {
+    "learn": 16,
+    "work": 16,
+    "sleep": 17,
+    "hustle": 27,
+    "leisure": 24
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Joshua",
+     "money": 2283,
+     "rank": 1
+    },
+    "work": {
+     "name": "Mark",
+     "money": 2134,
+     "rank": 2
+    },
+    "sleep": {
+     "name": "Ryan",
+     "money": 1862,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Lawrence",
+     "money": 1862,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Samuel",
+     "money": 1051,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Lawrence",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2289,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.17,
+   "winner_skill_gain": 0.655,
+   "winner_skill_start": 0.345,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 6,
+   "winning_margin": 112,
+   "winning_margin_pct": 4.9,
+   "lead_changes": 28,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1768,
+   "total_caught": 1087,
+   "total_flops": 5,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Mary",
+   "biggest_hustler_income": 528,
+   "biggest_hustler_rank": 57,
+   "top_overtime_income": 456,
+   "style_counts": {
+    "learn": 12,
+    "work": 15,
+    "sleep": 23,
+    "hustle": 29,
+    "leisure": 21
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jeffrey",
+     "money": 2176,
+     "rank": 2
+    },
+    "work": {
+     "name": "Lawrence",
+     "money": 2289,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Andrew",
+     "money": 1672,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Nancy",
+     "money": 1854,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Diane",
+     "money": 1078,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Nancy",
+   "winner_strategy": "gambler",
+   "winner_extra_style": "hustle",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2890,
+   "winner_rep": 0.934,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.28,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.978,
+   "winner_skill_end": 0.978,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 30,
+   "winning_margin": 574,
+   "winning_margin_pct": 19.85,
+   "lead_changes": 22,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1700,
+   "total_caught": 1075,
+   "total_flops": 3,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Jack",
+   "biggest_hustler_income": 586,
+   "biggest_hustler_rank": 27,
+   "top_overtime_income": 412,
+   "style_counts": {
+    "learn": 12,
+    "work": 13,
+    "sleep": 20,
+    "hustle": 30,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Lisa",
+     "money": 2317,
+     "rank": 2
+    },
+    "work": {
+     "name": "Scott",
+     "money": 1773,
+     "rank": 8
+    },
+    "sleep": {
+     "name": "Brian",
+     "money": 1815,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Nancy",
+     "money": 2890,
+     "rank": 1
+    },
+    "leisure": {
+     "name": "Jerry",
+     "money": 969,
+     "rank": 40
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2215,
+   "winner_rep": 0.947,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.082,
+   "winner_skill_start": 0.918,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 25,
+   "winning_margin": 77,
+   "winning_margin_pct": 3.47,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1439,
+   "total_caught": 944,
+   "total_flops": 9,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Deborah",
+   "biggest_hustler_income": 594,
+   "biggest_hustler_rank": 33,
+   "top_overtime_income": 436,
+   "style_counts": {
+    "learn": 16,
+    "work": 10,
+    "sleep": 19,
+    "hustle": 28,
+    "leisure": 27
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Benjamin",
+     "money": 2215,
+     "rank": 1
+    },
+    "work": {
+     "name": "David",
+     "money": 1670,
+     "rank": 7
+    },
+    "sleep": {
+     "name": "Mark",
+     "money": 1818,
+     "rank": 6
+    },
+    "hustle": {
+     "name": "Rebecca",
+     "money": 1584,
+     "rank": 11
+    },
+    "leisure": {
+     "name": "Elizabeth",
+     "money": 1003,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "Margaret",
+   "winner_strategy": "scholar",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2230,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.239,
+   "winner_skill_start": 0.761,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 13,
+   "winning_margin": 129,
+   "winning_margin_pct": 5.79,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1625,
+   "total_caught": 1042,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Mary",
+   "biggest_hustler_income": 607,
+   "biggest_hustler_rank": 12,
+   "top_overtime_income": 436,
+   "style_counts": {
+    "learn": 19,
+    "work": 15,
+    "sleep": 13,
+    "hustle": 27,
+    "leisure": 26
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "David",
+     "money": 2101,
+     "rank": 2
+    },
+    "work": {
+     "name": "Margaret",
+     "money": 2230,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Raymond",
+     "money": 1846,
+     "rank": 7
+    },
+    "hustle": {
+     "name": "Mary",
+     "money": 1552,
+     "rank": 12
+    },
+    "leisure": {
+     "name": "Paul",
+     "money": 963,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2501,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.067,
+   "winner_skill_start": 0.933,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 26,
+   "winning_margin": 223,
+   "winning_margin_pct": 8.9,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1675,
+   "total_caught": 1060,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Lawrence",
+   "biggest_hustler_income": 547,
+   "biggest_hustler_rank": 55,
+   "top_overtime_income": 443,
+   "style_counts": {
+    "learn": 13,
+    "work": 15,
+    "sleep": 20,
+    "hustle": 22,
+    "leisure": 30
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Janet",
+     "money": 2501,
+     "rank": 1
+    },
+    "work": {
+     "name": "Sarah",
+     "money": 1797,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Richard",
+     "money": 1713,
+     "rank": 5
+    },
+    "hustle": {
+     "name": "Margaret",
+     "money": 1856,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Ashley",
+     "money": 962,
+     "rank": 39
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Victoria",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2033,
+   "winner_rep": 0.997,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.296,
+   "winner_skill_start": 0.704,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 2,
+   "winning_margin": 2,
+   "winning_margin_pct": 0.08,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1626,
+   "total_caught": 1097,
+   "total_flops": 5,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Olivia",
+   "biggest_hustler_income": 595,
+   "biggest_hustler_rank": 3,
+   "top_overtime_income": 467,
+   "style_counts": {
+    "learn": 13,
+    "work": 13,
+    "sleep": 18,
+    "hustle": 25,
+    "leisure": 31
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Victoria",
+     "money": 2033,
+     "rank": 1
+    },
+    "work": {
+     "name": "Nancy",
+     "money": 1780,
+     "rank": 6
+    },
+    "sleep": {
+     "name": "Rebecca",
+     "money": 1387,
+     "rank": 19
+    },
+    "hustle": {
+     "name": "Olivia",
+     "money": 1965,
+     "rank": 3
+    },
+    "leisure": {
+     "name": "Samuel",
+     "money": 921,
+     "rank": 42
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Brandon",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2187,
+   "winner_rep": 0.908,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.595,
+   "winner_skill_start": 0.405,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 6,
+   "winning_margin": 132,
+   "winning_margin_pct": 6.05,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1629,
+   "total_caught": 989,
+   "total_flops": 8,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Scott",
+   "biggest_hustler_income": 603,
+   "biggest_hustler_rank": 7,
+   "top_overtime_income": 488,
+   "style_counts": {
+    "learn": 11,
+    "work": 16,
+    "sleep": 18,
+    "hustle": 30,
+    "leisure": 25
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Larry",
+     "money": 1934,
+     "rank": 4
+    },
+    "work": {
+     "name": "Brandon",
+     "money": 2187,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "Janet",
+     "money": 2003,
+     "rank": 3
+    },
+    "hustle": {
+     "name": "Paul",
+     "money": 2055,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Susan",
+     "money": 1088,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2242,
+   "winner_rep": 0.992,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.54,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.158,
+   "winner_skill_start": 0.842,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 23,
+   "winning_margin": 16,
+   "winning_margin_pct": 0.73,
+   "lead_changes": 23,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 4,
+   "total_lies": 1456,
+   "total_caught": 962,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Michelle",
+   "biggest_hustler_income": 553,
+   "biggest_hustler_rank": 5,
+   "top_overtime_income": 490,
+   "style_counts": {
+    "learn": 20,
+    "work": 19,
+    "sleep": 23,
+    "hustle": 20,
+    "leisure": 18
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jeffrey",
+     "money": 2242,
+     "rank": 1
+    },
+    "work": {
+     "name": "Janet",
+     "money": 2144,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Gloria",
+     "money": 1836,
+     "rank": 8
+    },
+    "hustle": {
+     "name": "Michelle",
+     "money": 1877,
+     "rank": 5
+    },
+    "leisure": {
+     "name": "Lisa",
+     "money": 1043,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Anthony",
+   "winner_strategy": "scholar",
+   "winner_extra_style": "work",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2407,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.222,
+   "winner_skill_start": 0.778,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 24,
+   "winning_margin": 230,
+   "winning_margin_pct": 9.54,
+   "lead_changes": 23,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1529,
+   "total_caught": 930,
+   "total_flops": 8,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Deborah",
+   "biggest_hustler_income": 544,
+   "biggest_hustler_rank": 6,
+   "top_overtime_income": 468,
+   "style_counts": {
+    "learn": 21,
+    "work": 18,
+    "sleep": 20,
+    "hustle": 25,
+    "leisure": 16
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Catherine",
+     "money": 1943,
+     "rank": 5
+    },
+    "work": {
+     "name": "Anthony",
+     "money": 2407,
+     "rank": 1
+    },
+    "sleep": {
+     "name": "William",
+     "money": 1590,
+     "rank": 13
+    },
+    "hustle": {
+     "name": "Deborah",
+     "money": 1917,
+     "rank": 6
+    },
+    "leisure": {
+     "name": "Rachel",
+     "money": 994,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Jack",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2252,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.21,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.328,
+   "winner_skill_start": 0.672,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 16,
+   "winning_margin": 208,
+   "winning_margin_pct": 9.23,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1594,
+   "total_caught": 980,
+   "total_flops": 4,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_hustler": "Matthew",
+   "biggest_hustler_income": 618,
+   "biggest_hustler_rank": 2,
+   "top_overtime_income": 403,
+   "style_counts": {
+    "learn": 17,
+    "work": 18,
+    "sleep": 25,
+    "hustle": 19,
+    "leisure": 21
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Jack",
+     "money": 2252,
+     "rank": 1
+    },
+    "work": {
+     "name": "Ronald",
+     "money": 2029,
+     "rank": 3
+    },
+    "sleep": {
+     "name": "Linda",
+     "money": 1630,
+     "rank": 9
+    },
+    "hustle": {
+     "name": "Matthew",
+     "money": 2044,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "William",
+     "money": 792,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_extra_style": "learn",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2118,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.105,
+   "winner_skill_start": 0.895,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 18,
+   "winning_margin": 50,
+   "winning_margin_pct": 2.38,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1613,
+   "total_caught": 981,
+   "total_flops": 8,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_hustler": "Mary",
+   "biggest_hustler_income": 607,
+   "biggest_hustler_rank": 74,
+   "top_overtime_income": 448,
+   "style_counts": {
+    "learn": 15,
+    "work": 18,
+    "sleep": 21,
+    "hustle": 25,
+    "leisure": 21
+   },
+   "best_by_style": {
+    "learn": {
+     "name": "Scott",
+     "money": 2118,
+     "rank": 1
+    },
+    "work": {
+     "name": "George",
+     "money": 1903,
+     "rank": 4
+    },
+    "sleep": {
+     "name": "Tyler",
+     "money": 1363,
+     "rank": 20
+    },
+    "hustle": {
+     "name": "Maria",
+     "money": 2067,
+     "rank": 2
+    },
+    "leisure": {
+     "name": "Eric",
+     "money": 1014,
+     "rank": 37
+    }
+   }
+  }
+ ]
+}
