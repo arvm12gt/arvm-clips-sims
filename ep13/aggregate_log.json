@@ -1,0 +1,7501 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed 389 not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 19,
+  "grit": 34,
+  "risk": 20,
+  "honesty": 12,
+  "luck": 15
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 31,
+  "schemer": 24,
+  "grinder": 42,
+  "scholar": 2,
+  "trader": 0,
+  "worker": 1
+ },
+ "wins_by_rain_behavior": {
+  "save": 50,
+  "spend": 0,
+  "gamble": 46,
+  "lend": 4,
+  "waste": 0
+ },
+ "rain_behavior_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "save": 50,
+   "spend": 0,
+   "gamble": 46,
+   "lend": 4,
+   "waste": 0
+  },
+  "median_best_finisher_money": {
+   "save": 3456,
+   "spend": 1482,
+   "gamble": 3052,
+   "lend": 2459,
+   "waste": 1644
+  },
+  "median_best_finisher_rank": {
+   "save": 1.5,
+   "spend": 19.0,
+   "gamble": 2.0,
+   "lend": 7.0,
+   "waste": 15.0
+  }
+ },
+ "rain": {
+  "winner_was_rained_on_runs": 99,
+  "most_rained_on_won_runs": 22,
+  "median_winner_rain_count": 2.0,
+  "median_winner_rain_total": 2000,
+  "biggest_gambler_won_runs": 29,
+  "median_biggest_gambler_net": 1000,
+  "median_loans_repaid_per_town": 3.0,
+  "median_loans_defaulted_per_town": 2.0,
+  "median_winner_days_led_money": 12.0
+ },
+ "winner_learn": {
+  "median_winner_learn_per_day": 0.0,
+  "median_town_avg_learn_per_day": 1.12,
+  "winner_learned_more_than_town_avg_runs": 44
+ },
+ "winner_waste": {
+  "median_winner_waste_per_day": 2.0,
+  "median_town_avg_waste_per_day": 1.07,
+  "winner_wasted_less_than_town_avg_runs": 45
+ },
+ "winner_skill_gain": {
+  "median_winner_skill_gain": 0.0
+ },
+ "winner_reputation": {
+  "median_winner_rep": 0.064,
+  "distribution_buckets": {
+   ">=0.9": 20,
+   "0.7-0.9": 6,
+   "0.5-0.7": 5,
+   "<0.5": 69
+  }
+ },
+ "median_winning_margin": 663,
+ "median_winning_margin_pct": 15.73,
+ "winner_is_final_leader_runs": 1,
+ "median_lead_changes": 25.0,
+ "median_money_lead_changes": 4.0,
+ "median_winner_followers_peak": 4.0,
+ "median_bankrupt_per_town": 3.0,
+ "mean_lies_per_town": 1630,
+ "mean_caught_per_town": 1034,
+ "mean_flops_per_town": 5.7,
+ "mean_final_mean_rep": 0.294,
+ "mean_final_mean_skill": 0.684,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Patrick",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3950,
+   "winner_rep": 0.064,
+   "winner_lies_told": 12,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.282,
+   "winner_skill_start": 0.718,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 24,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 885,
+   "winning_margin_pct": 22.4,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1525,
+   "total_caught": 1005,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Sandra",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 12,
+   "most_rained_on": "Andrew",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 9,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 20,
+    "spend": 12,
+    "gamble": 26,
+    "lend": 17,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Patrick",
+     "money": 3950,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Gregory",
+     "money": 1004,
+     "rank": 36
+    },
+    "gamble": {
+     "name": "Eric",
+     "money": 3019,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Andrew",
+     "money": 2564,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Joyce",
+     "money": 1039,
+     "rank": 32
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4332,
+   "winner_rep": 0.996,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.467,
+   "winner_skill_start": 0.533,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 12,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 1126,
+   "winning_margin_pct": 26.0,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 7,
+   "total_lies": 1786,
+   "total_caught": 1146,
+   "total_flops": 1,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Ryan",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 13,
+   "most_rained_on": "James",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 19,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 25,
+    "spend": 14,
+    "gamble": 25,
+    "lend": 17,
+    "waste": 19
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Cheryl",
+     "money": 4332,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Kevin",
+     "money": 2180,
+     "rank": 14
+    },
+    "gamble": {
+     "name": "Jacob",
+     "money": 2749,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Carolyn",
+     "money": 2554,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Rachel",
+     "money": 1365,
+     "rank": 24
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Edward",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2999,
+   "winner_rep": 0.09,
+   "winner_lies_told": 17,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.895,
+   "winner_skill_end": 0.895,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 30,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 89,
+   "winning_margin_pct": 2.97,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1666,
+   "total_caught": 1053,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Richard",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 12,
+   "most_rained_on": "Carolyn",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 62,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 9,
+    "gamble": 23,
+    "lend": 22,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kathryn",
+     "money": 2910,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Sandra",
+     "money": 1068,
+     "rank": 38
+    },
+    "gamble": {
+     "name": "Edward",
+     "money": 2999,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Janice",
+     "money": 2616,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Betty",
+     "money": 2037,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3225,
+   "winner_rep": 0.782,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.321,
+   "winner_skill_start": 0.679,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 226,
+   "winning_margin_pct": 7.01,
+   "lead_changes": 22,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1655,
+   "total_caught": 1130,
+   "total_flops": 10,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_gambler": "Thomas",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Jennifer",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 12,
+    "gamble": 23,
+    "lend": 14,
+    "waste": 33
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Daniel",
+     "money": 3225,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Michelle",
+     "money": 1047,
+     "rank": 33
+    },
+    "gamble": {
+     "name": "Diane",
+     "money": 2902,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Jennifer",
+     "money": 2999,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Nicholas",
+     "money": 1849,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Karen",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3370,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.749,
+   "winner_skill_end": 0.749,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 23,
+   "winning_margin_pct": 0.7,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1501,
+   "total_caught": 966,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "James",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 8,
+   "most_rained_on": "James",
+   "most_rained_on_count": 1,
+   "most_rained_on_rank": 8,
+   "loans_repaid": 4,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 24,
+    "spend": 9,
+    "gamble": 25,
+    "lend": 21,
+    "waste": 21
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Emily",
+     "money": 3347,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Christine",
+     "money": 1517,
+     "rank": 26
+    },
+    "gamble": {
+     "name": "Karen",
+     "money": 3370,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Michelle",
+     "money": 2557,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Brian",
+     "money": 1185,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "Deborah",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3158,
+   "winner_rep": 0.698,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.379,
+   "winner_skill_start": 0.621,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 10,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 83,
+   "winning_margin_pct": 2.61,
+   "lead_changes": 18,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1659,
+   "total_caught": 1043,
+   "total_flops": 6,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "George",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Jennifer",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 80,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 22,
+    "spend": 9,
+    "gamble": 22,
+    "lend": 23,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Deborah",
+     "money": 3158,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Betty",
+     "money": 1977,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "George",
+     "money": 2936,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Lisa",
+     "money": 2873,
+     "rank": 4
+    },
+    "waste": {
+     "name": "Eric",
+     "money": 1767,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Ryan",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 6397,
+   "winner_rep": 0.03,
+   "winner_lies_told": 38,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 0.87,
+   "winner_followers_peak": 6,
+   "winner_days_led_money": 6,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 864,
+   "winning_margin_pct": 13.5,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1666,
+   "total_caught": 1012,
+   "total_flops": 7,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Ryan",
+   "biggest_gambler_net": 3000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Ryan",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 0,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 8,
+    "gamble": 23,
+    "lend": 25,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jennifer",
+     "money": 3590,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Sandra",
+     "money": 982,
+     "rank": 37
+    },
+    "gamble": {
+     "name": "Ryan",
+     "money": 6397,
+     "rank": 1
+    },
+    "lend": {
+     "name": "David",
+     "money": 1808,
+     "rank": 16
+    },
+    "waste": {
+     "name": "Barbara",
+     "money": 1037,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "Kathryn",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 4535,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.31,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.217,
+   "winner_skill_start": 0.783,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 14,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1206,
+   "winning_margin_pct": 26.59,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 6,
+   "total_lies": 1668,
+   "total_caught": 1139,
+   "total_flops": 2,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_gambler": "Charles",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 13,
+   "most_rained_on": "Sarah",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 3,
+   "loans_repaid": 0,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 22,
+    "spend": 12,
+    "gamble": 21,
+    "lend": 10,
+    "waste": 35
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kathryn",
+     "money": 4535,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Nancy",
+     "money": 1855,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Ashley",
+     "money": 3329,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Steven",
+     "money": 1415,
+     "rank": 24
+    },
+    "waste": {
+     "name": "Jeffrey",
+     "money": 1360,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "Kathryn",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 6924,
+   "winner_rep": 0.02,
+   "winner_lies_told": 51,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.645,
+   "winner_skill_end": 0.645,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 13,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 2076,
+   "winning_margin_pct": 29.98,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1678,
+   "total_caught": 1102,
+   "total_flops": 10,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Kathryn",
+   "biggest_gambler_net": 3000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Kathryn",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 0,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 8,
+    "gamble": 29,
+    "lend": 13,
+    "waste": 35
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Tyler",
+     "money": 4848,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Dorothy",
+     "money": 1125,
+     "rank": 26
+    },
+    "gamble": {
+     "name": "Kathryn",
+     "money": 6924,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Richard",
+     "money": 2468,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Steven",
+     "money": 1853,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 3393,
+   "winner_rep": 0.02,
+   "winner_lies_told": 16,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.129,
+   "winner_skill_start": 0.871,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 9,
+   "winner_rain_count": 0,
+   "winner_rain_total": 0,
+   "winning_margin": 734,
+   "winning_margin_pct": 21.63,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1549,
+   "total_caught": 999,
+   "total_flops": 0,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "David",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Stephanie",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 82,
+   "loans_repaid": 3,
+   "loans_defaulted": 5,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 17,
+    "gamble": 20,
+    "lend": 22,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Daniel",
+     "money": 3393,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Jennifer",
+     "money": 1662,
+     "rank": 18
+    },
+    "gamble": {
+     "name": "Catherine",
+     "money": 2659,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Edward",
+     "money": 1862,
+     "rank": 13
+    },
+    "waste": {
+     "name": "Michelle",
+     "money": 2227,
+     "rank": 7
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4166,
+   "winner_rep": 0.058,
+   "winner_lies_told": 11,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.17,
+   "winner_skill_gain": 0.024,
+   "winner_skill_start": 0.976,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 11,
+   "winner_days_led_money": 18,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 408,
+   "winning_margin_pct": 9.79,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1886,
+   "total_caught": 1183,
+   "total_flops": 11,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Susan",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Kenneth",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 5,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 9,
+    "gamble": 34,
+    "lend": 18,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kenneth",
+     "money": 4166,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Edward",
+     "money": 1852,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Susan",
+     "money": 3246,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Gloria",
+     "money": 3758,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Joshua",
+     "money": 1374,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Edward",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 2887,
+   "winner_rep": 0.03,
+   "winner_lies_told": 36,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.9,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.689,
+   "winner_skill_end": 0.689,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 9,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 63,
+   "winning_margin_pct": 2.19,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1901,
+   "total_caught": 1183,
+   "total_flops": 3,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Edward",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Mark",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 32,
+   "loans_repaid": 0,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 11,
+    "spend": 14,
+    "gamble": 25,
+    "lend": 14,
+    "waste": 36
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Emily",
+     "money": 2576,
+     "rank": 5
+    },
+    "spend": {
+     "name": "Robert",
+     "money": 1885,
+     "rank": 9
+    },
+    "gamble": {
+     "name": "Edward",
+     "money": 2887,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Victoria",
+     "money": 1949,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Janet",
+     "money": 2823,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "Matthew",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3539,
+   "winner_rep": 0.04,
+   "winner_lies_told": 33,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.89,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.26,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.849,
+   "winner_skill_end": 0.849,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 12,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 735,
+   "winning_margin_pct": 20.77,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1754,
+   "total_caught": 1143,
+   "total_flops": 6,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Linda",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 5,
+   "most_rained_on": "Matthew",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 0,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 20,
+    "spend": 10,
+    "gamble": 29,
+    "lend": 13,
+    "waste": 28
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Matthew",
+     "money": 3539,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Ronald",
+     "money": 1462,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Charles",
+     "money": 2698,
+     "rank": 3
+    },
+    "lend": {
+     "name": "John",
+     "money": 1812,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Dennis",
+     "money": 1685,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Nicholas",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4931,
+   "winner_rep": 0.534,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.79,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.31,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.541,
+   "winner_skill_end": 0.541,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 12,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1313,
+   "winning_margin_pct": 26.62,
+   "lead_changes": 19,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1586,
+   "total_caught": 965,
+   "total_flops": 3,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Nicholas",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Nicholas",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 0,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 11,
+    "spend": 8,
+    "gamble": 30,
+    "lend": 19,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Samuel",
+     "money": 3618,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Kimberly",
+     "money": 1077,
+     "rank": 31
+    },
+    "gamble": {
+     "name": "Nicholas",
+     "money": 4931,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Betty",
+     "money": 2546,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Tyler",
+     "money": 1206,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Betty",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4733,
+   "winner_rep": 0.209,
+   "winner_lies_told": 11,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.87,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.18,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.841,
+   "winner_skill_end": 0.841,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 9,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 293,
+   "winning_margin_pct": 6.19,
+   "lead_changes": 18,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1772,
+   "total_caught": 1127,
+   "total_flops": 10,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Catherine",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 2,
+   "most_rained_on": "Betty",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 6,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 11,
+    "gamble": 24,
+    "lend": 17,
+    "waste": 35
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Betty",
+     "money": 4733,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Ann",
+     "money": 1982,
+     "rank": 9
+    },
+    "gamble": {
+     "name": "Catherine",
+     "money": 4440,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Nicholas",
+     "money": 2640,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Daniel",
+     "money": 1528,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "Catherine",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4800,
+   "winner_rep": 0.02,
+   "winner_lies_told": 42,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.3,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.865,
+   "winner_skill_end": 0.865,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 27,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 331,
+   "winning_margin_pct": 6.9,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1718,
+   "total_caught": 1125,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_gambler": "Catherine",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Dorothy",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 44,
+   "loans_repaid": 4,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 14,
+    "gamble": 27,
+    "lend": 17,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Samuel",
+     "money": 2647,
+     "rank": 7
+    },
+    "spend": {
+     "name": "Joshua",
+     "money": 1145,
+     "rank": 31
+    },
+    "gamble": {
+     "name": "Catherine",
+     "money": 4800,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Maria",
+     "money": 2544,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Nicholas",
+     "money": 2233,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Patricia",
+   "winner_strategy": "worker",
+   "winner_rain_behavior": "lend",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 3328,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 1.0,
+   "town_avg_waste_per_day": 1.16,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.587,
+   "winner_skill_end": 0.785,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 19,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 502,
+   "winning_margin_pct": 15.09,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 2010,
+   "total_caught": 1265,
+   "total_flops": 18,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Michael",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 11,
+   "most_rained_on": "Patricia",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 2,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 9,
+    "gamble": 25,
+    "lend": 13,
+    "waste": 36
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Cheryl",
+     "money": 2423,
+     "rank": 6
+    },
+    "spend": {
+     "name": "Lawrence",
+     "money": 1158,
+     "rank": 28
+    },
+    "gamble": {
+     "name": "Charles",
+     "money": 2826,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Patricia",
+     "money": 3328,
+     "rank": 1
+    },
+    "waste": {
+     "name": "John",
+     "money": 1509,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Thomas",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "luck",
+   "winner_money": 5174,
+   "winner_rep": 0.02,
+   "winner_lies_told": 15,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 22,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 1244,
+   "winning_margin_pct": 24.04,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1740,
+   "total_caught": 1062,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Lisa",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Thomas",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 2,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 23,
+    "spend": 8,
+    "gamble": 29,
+    "lend": 10,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Thomas",
+     "money": 5174,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Emily",
+     "money": 1043,
+     "rank": 39
+    },
+    "gamble": {
+     "name": "Lisa",
+     "money": 3045,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Brian",
+     "money": 2616,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Ronald",
+     "money": 2161,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "Diane",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 3888,
+   "winner_rep": 0.02,
+   "winner_lies_told": 17,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.028,
+   "winner_skill_end": 0.028,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 6,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 923,
+   "winning_margin_pct": 23.74,
+   "lead_changes": 22,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1481,
+   "total_caught": 1015,
+   "total_flops": 7,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Diane",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Michael",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 13,
+   "loans_repaid": 4,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 12,
+    "gamble": 28,
+    "lend": 20,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jacob",
+     "money": 2496,
+     "rank": 8
+    },
+    "spend": {
+     "name": "Teresa",
+     "money": 946,
+     "rank": 41
+    },
+    "gamble": {
+     "name": "Diane",
+     "money": 3888,
+     "rank": 1
+    },
+    "lend": {
+     "name": "William",
+     "money": 2779,
+     "rank": 3
+    },
+    "waste": {
+     "name": "Mary",
+     "money": 1984,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 5643,
+   "winner_rep": 0.052,
+   "winner_lies_told": 18,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.319,
+   "winner_skill_start": 0.681,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 17,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 2487,
+   "winning_margin_pct": 44.07,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1646,
+   "total_caught": 992,
+   "total_flops": 2,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Kenneth",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Dorothy",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 3,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 20,
+    "spend": 14,
+    "gamble": 29,
+    "lend": 17,
+    "waste": 20
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Dorothy",
+     "money": 5643,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Olivia",
+     "money": 1683,
+     "rank": 18
+    },
+    "gamble": {
+     "name": "Kenneth",
+     "money": 2898,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Melissa",
+     "money": 2589,
+     "rank": 5
+    },
+    "waste": {
+     "name": "Victoria",
+     "money": 1803,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Frank",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 5054,
+   "winner_rep": 0.07,
+   "winner_lies_told": 18,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.93,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.769,
+   "winner_skill_end": 0.769,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 28,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1482,
+   "winning_margin_pct": 29.33,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1843,
+   "total_caught": 1197,
+   "total_flops": 17,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_gambler": "Frank",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Ryan",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 62,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 12,
+    "gamble": 26,
+    "lend": 19,
+    "waste": 26
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Debra",
+     "money": 3571,
+     "rank": 2
+    },
+    "spend": {
+     "name": "William",
+     "money": 1128,
+     "rank": 31
+    },
+    "gamble": {
+     "name": "Frank",
+     "money": 5054,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Ronald",
+     "money": 2392,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Anthony",
+     "money": 1402,
+     "rank": 21
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Maria",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2813,
+   "winner_rep": 0.03,
+   "winner_lies_told": 12,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.544,
+   "winner_skill_end": 0.544,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 6,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 130,
+   "winning_margin_pct": 4.62,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1492,
+   "total_caught": 995,
+   "total_flops": 9,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Maria",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Kathryn",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 3,
+   "loans_repaid": 3,
+   "loans_defaulted": 5,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 12,
+    "gamble": 21,
+    "lend": 20,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Nancy",
+     "money": 2141,
+     "rank": 9
+    },
+    "spend": {
+     "name": "Emily",
+     "money": 1773,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Maria",
+     "money": 2813,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Daniel",
+     "money": 2683,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Alexander",
+     "money": 2237,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Emily",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 6142,
+   "winner_rep": 0.02,
+   "winner_lies_told": 34,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.087,
+   "winner_skill_end": 0.087,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 5,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 3403,
+   "winning_margin_pct": 55.4,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 6,
+   "total_lies": 1680,
+   "total_caught": 1012,
+   "total_flops": 9,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_gambler": "Emily",
+   "biggest_gambler_net": 3000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Emily",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 10,
+    "spend": 11,
+    "gamble": 31,
+    "lend": 14,
+    "waste": 34
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Timothy",
+     "money": 2643,
+     "rank": 4
+    },
+    "spend": {
+     "name": "Edward",
+     "money": 1363,
+     "rank": 20
+    },
+    "gamble": {
+     "name": "Emily",
+     "money": 6142,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Kevin",
+     "money": 2740,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Lisa",
+     "money": 1913,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4232,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.26,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 424,
+   "winning_margin_pct": 10.02,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1847,
+   "total_caught": 1143,
+   "total_flops": 12,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Robert",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Jessica",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 2,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 6,
+    "gamble": 33,
+    "lend": 20,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Christine",
+     "money": 4232,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Thomas",
+     "money": 1077,
+     "rank": 30
+    },
+    "gamble": {
+     "name": "Robert",
+     "money": 3189,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Catherine",
+     "money": 1737,
+     "rank": 15
+    },
+    "waste": {
+     "name": "Michael",
+     "money": 1376,
+     "rank": 21
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3840,
+   "winner_rep": 0.02,
+   "winner_lies_told": 18,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.079,
+   "winner_skill_start": 0.921,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 12,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 618,
+   "winning_margin_pct": 16.09,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1689,
+   "total_caught": 1067,
+   "total_flops": 4,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Daniel",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 15,
+   "most_rained_on": "Karen",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 90,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 13,
+    "gamble": 24,
+    "lend": 15,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Steven",
+     "money": 3840,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Eric",
+     "money": 946,
+     "rank": 39
+    },
+    "gamble": {
+     "name": "Ashley",
+     "money": 2741,
+     "rank": 3
+    },
+    "lend": {
+     "name": "James",
+     "money": 2680,
+     "rank": 4
+    },
+    "waste": {
+     "name": "Ryan",
+     "money": 2108,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Donald",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 5103,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.18,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.815,
+   "winner_skill_end": 0.815,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 14,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 908,
+   "winning_margin_pct": 17.8,
+   "lead_changes": 22,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1603,
+   "total_caught": 1022,
+   "total_flops": 8,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Donald",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Donald",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 12,
+    "spend": 11,
+    "gamble": 28,
+    "lend": 20,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Ashley",
+     "money": 1966,
+     "rank": 6
+    },
+    "spend": {
+     "name": "Janice",
+     "money": 2676,
+     "rank": 4
+    },
+    "gamble": {
+     "name": "Donald",
+     "money": 5103,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Susan",
+     "money": 1905,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Melissa",
+     "money": 1982,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Ashley",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3300,
+   "winner_rep": 0.994,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.041,
+   "winner_skill_start": 0.959,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 263,
+   "winning_margin_pct": 7.98,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1613,
+   "total_caught": 1034,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Robert",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Michael",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 70,
+   "loans_repaid": 1,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 11,
+    "spend": 10,
+    "gamble": 25,
+    "lend": 17,
+    "waste": 37
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Ashley",
+     "money": 3300,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Barbara",
+     "money": 1043,
+     "rank": 32
+    },
+    "gamble": {
+     "name": "Robert",
+     "money": 2837,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Matthew",
+     "money": 2428,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Gary",
+     "money": 1634,
+     "rank": 17
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Steven",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "risk",
+   "winner_money": 3032,
+   "winner_rep": 0.03,
+   "winner_lies_told": 54,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.526,
+   "winner_skill_end": 0.526,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 4,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 116,
+   "winning_margin_pct": 3.83,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1596,
+   "total_caught": 994,
+   "total_flops": 5,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_gambler": "Elizabeth",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Steven",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 4,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 11,
+    "gamble": 20,
+    "lend": 25,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Steven",
+     "money": 3032,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Susan",
+     "money": 1370,
+     "rank": 31
+    },
+    "gamble": {
+     "name": "Raymond",
+     "money": 2916,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Jonathan",
+     "money": 2373,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Timothy",
+     "money": 2069,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 3032,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.252,
+   "winner_skill_start": 0.748,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 1,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.3,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1630,
+   "total_caught": 1038,
+   "total_flops": 6,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_gambler": "Amanda",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 5,
+   "most_rained_on": "Kevin",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 21,
+   "loans_repaid": 2,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 13,
+    "gamble": 27,
+    "lend": 16,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Steven",
+     "money": 3032,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Dorothy",
+     "money": 1512,
+     "rank": 17
+    },
+    "gamble": {
+     "name": "Rachel",
+     "money": 2912,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Alexander",
+     "money": 3011,
+     "rank": 3
+    },
+    "waste": {
+     "name": "Brian",
+     "money": 3023,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3874,
+   "winner_rep": 0.02,
+   "winner_lies_told": 14,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.3,
+   "winner_skill_start": 0.7,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 753,
+   "winning_margin_pct": 19.43,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1588,
+   "total_caught": 1010,
+   "total_flops": 10,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_gambler": "Cheryl",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Jennifer",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 76,
+   "loans_repaid": 2,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 8,
+    "gamble": 29,
+    "lend": 23,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Tyler",
+     "money": 3874,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Sarah",
+     "money": 885,
+     "rank": 45
+    },
+    "gamble": {
+     "name": "Cheryl",
+     "money": 2898,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Jeffrey",
+     "money": 1954,
+     "rank": 15
+    },
+    "waste": {
+     "name": "Patrick",
+     "money": 1311,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Ashley",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3430,
+   "winner_rep": 0.02,
+   "winner_lies_told": 16,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 4,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 72,
+   "winning_margin_pct": 2.09,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1812,
+   "total_caught": 1130,
+   "total_flops": 7,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Melissa",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 9,
+   "most_rained_on": "Sandra",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 7,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 12,
+    "spend": 13,
+    "gamble": 27,
+    "lend": 18,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Ashley",
+     "money": 3430,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Matthew",
+     "money": 1227,
+     "rank": 23
+    },
+    "gamble": {
+     "name": "Sandra",
+     "money": 2341,
+     "rank": 7
+    },
+    "lend": {
+     "name": "Joyce",
+     "money": 2539,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Dorothy",
+     "money": 1947,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Jonathan",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3830,
+   "winner_rep": 0.02,
+   "winner_lies_told": 14,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.342,
+   "winner_skill_start": 0.658,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 5,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 989,
+   "winning_margin_pct": 25.81,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1683,
+   "total_caught": 1111,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Amanda",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 5,
+   "most_rained_on": "Kimberly",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 13,
+   "loans_repaid": 2,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 21,
+    "spend": 12,
+    "gamble": 22,
+    "lend": 21,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jonathan",
+     "money": 3830,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Gary",
+     "money": 1979,
+     "rank": 15
+    },
+    "gamble": {
+     "name": "Amanda",
+     "money": 2458,
+     "rank": 5
+    },
+    "lend": {
+     "name": "Joshua",
+     "money": 1537,
+     "rank": 19
+    },
+    "waste": {
+     "name": "Elizabeth",
+     "money": 2058,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "George",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4415,
+   "winner_rep": 0.02,
+   "winner_lies_told": 57,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.463,
+   "winner_skill_end": 0.463,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 15,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 1675,
+   "winning_margin_pct": 37.93,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1791,
+   "total_caught": 1121,
+   "total_flops": 6,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Joseph",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Margaret",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 93,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 16,
+    "gamble": 17,
+    "lend": 23,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Timothy",
+     "money": 2741,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Richard",
+     "money": 1941,
+     "rank": 10
+    },
+    "gamble": {
+     "name": "George",
+     "money": 4415,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Jonathan",
+     "money": 1586,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Martha",
+     "money": 1580,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Emily",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4658,
+   "winner_rep": 0.161,
+   "winner_lies_told": 13,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.755,
+   "winner_skill_end": 0.755,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 26,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1143,
+   "winning_margin_pct": 24.53,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1384,
+   "total_caught": 889,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Emily",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Jessica",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 90,
+   "loans_repaid": 3,
+   "loans_defaulted": 6,
+   "behavior_counts": {
+    "save": 12,
+    "spend": 17,
+    "gamble": 21,
+    "lend": 22,
+    "waste": 28
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kathryn",
+     "money": 3515,
+     "rank": 2
+    },
+    "spend": {
+     "name": "William",
+     "money": 1589,
+     "rank": 15
+    },
+    "gamble": {
+     "name": "Emily",
+     "money": 4658,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Margaret",
+     "money": 2330,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Aaron",
+     "money": 2016,
+     "rank": 8
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 4452,
+   "winner_rep": 0.978,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.223,
+   "winner_skill_start": 0.777,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 11,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 778,
+   "winning_margin_pct": 17.46,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1735,
+   "total_caught": 1106,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Paul",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 10,
+   "most_rained_on": "Charles",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 6,
+   "loans_repaid": 4,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 12,
+    "gamble": 22,
+    "lend": 23,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kimberly",
+     "money": 4452,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Thomas",
+     "money": 1080,
+     "rank": 37
+    },
+    "gamble": {
+     "name": "Victoria",
+     "money": 3675,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Catherine",
+     "money": 2773,
+     "rank": 4
+    },
+    "waste": {
+     "name": "Deborah",
+     "money": 1566,
+     "rank": 20
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4665,
+   "winner_rep": 0.02,
+   "winner_lies_told": 17,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.324,
+   "winner_skill_start": 0.676,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 15,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 470,
+   "winning_margin_pct": 10.07,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1580,
+   "total_caught": 1008,
+   "total_flops": 7,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Susan",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Scott",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 2,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 12,
+    "gamble": 18,
+    "lend": 16,
+    "waste": 38
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Scott",
+     "money": 4665,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Benjamin",
+     "money": 1746,
+     "rank": 12
+    },
+    "gamble": {
+     "name": "Susan",
+     "money": 3009,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Nicholas",
+     "money": 2030,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Michael",
+     "money": 1451,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "Michael",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 4268,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.953,
+   "winner_skill_end": 0.953,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 929,
+   "winning_margin_pct": 21.76,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1549,
+   "total_caught": 987,
+   "total_flops": 5,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Gloria",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 10,
+   "most_rained_on": "Michael",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 0,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 15,
+    "gamble": 21,
+    "lend": 16,
+    "waste": 33
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Margaret",
+     "money": 3339,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Alexander",
+     "money": 1391,
+     "rank": 18
+    },
+    "gamble": {
+     "name": "Michael",
+     "money": 4268,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Gary",
+     "money": 1605,
+     "rank": 15
+    },
+    "waste": {
+     "name": "Susan",
+     "money": 2229,
+     "rank": 8
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Kelly",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "luck",
+   "winner_money": 3270,
+   "winner_rep": 0.73,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.438,
+   "winner_skill_start": 0.562,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 8,
+   "winner_days_led_money": 2,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 72,
+   "winning_margin_pct": 2.2,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1507,
+   "total_caught": 929,
+   "total_flops": 2,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "James",
+   "biggest_gambler_net": 0,
+   "biggest_gambler_rank": 91,
+   "most_rained_on": "William",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 9,
+   "loans_repaid": 4,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 24,
+    "spend": 14,
+    "gamble": 14,
+    "lend": 24,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kelly",
+     "money": 3270,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Jerry",
+     "money": 2500,
+     "rank": 7
+    },
+    "gamble": {
+     "name": "Jessica",
+     "money": 2796,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Lauren",
+     "money": 2609,
+     "rank": 5
+    },
+    "waste": {
+     "name": "Justin",
+     "money": 1781,
+     "rank": 20
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Heather",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 3039,
+   "winner_rep": 0.16,
+   "winner_lies_told": 22,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.741,
+   "winner_skill_end": 0.741,
+   "winner_followers_peak": 7,
+   "winner_days_led_money": 25,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 82,
+   "winning_margin_pct": 2.68,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1589,
+   "total_caught": 1035,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Heather",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Robert",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 86,
+   "loans_repaid": 4,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 9,
+    "spend": 18,
+    "gamble": 23,
+    "lend": 19,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Linda",
+     "money": 2538,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Olivia",
+     "money": 1784,
+     "rank": 9
+    },
+    "gamble": {
+     "name": "Heather",
+     "money": 3039,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Stephen",
+     "money": 1893,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Melissa",
+     "money": 2102,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Dorothy",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4237,
+   "winner_rep": 0.02,
+   "winner_lies_told": 26,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.182,
+   "winner_skill_end": 0.182,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 1,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 227,
+   "winning_margin_pct": 5.35,
+   "lead_changes": 25,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 8,
+   "total_lies": 1940,
+   "total_caught": 1198,
+   "total_flops": 5,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Dorothy",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Elizabeth",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 2,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 15,
+    "gamble": 24,
+    "lend": 20,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Elizabeth",
+     "money": 4010,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Steven",
+     "money": 1702,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Dorothy",
+     "money": 4237,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Raymond",
+     "money": 2343,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Barbara",
+     "money": 1288,
+     "rank": 28
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Ronald",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 3642,
+   "winner_rep": 0.127,
+   "winner_lies_told": 13,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.855,
+   "winner_skill_end": 0.855,
+   "winner_followers_peak": 5,
+   "winner_days_led_money": 5,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 15,
+   "winning_margin_pct": 0.4,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1559,
+   "total_caught": 920,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Ronald",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Ashley",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 8,
+   "loans_repaid": 4,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 12,
+    "gamble": 24,
+    "lend": 27,
+    "waste": 23
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Brandon",
+     "money": 3628,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Charles",
+     "money": 1753,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Ronald",
+     "money": 3642,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Julie",
+     "money": 2780,
+     "rank": 5
+    },
+    "waste": {
+     "name": "Gloria",
+     "money": 1891,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Sandra",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 3807,
+   "winner_rep": 0.504,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.976,
+   "winner_skill_end": 0.976,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 17,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 301,
+   "winning_margin_pct": 7.9,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1531,
+   "total_caught": 947,
+   "total_flops": 11,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Patricia",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 7,
+   "most_rained_on": "Lisa",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 19,
+   "loans_repaid": 3,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 5,
+    "gamble": 23,
+    "lend": 21,
+    "waste": 38
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Thomas",
+     "money": 3507,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Jeffrey",
+     "money": 1320,
+     "rank": 28
+    },
+    "gamble": {
+     "name": "Sandra",
+     "money": 3807,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Amanda",
+     "money": 2243,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Jonathan",
+     "money": 2195,
+     "rank": 9
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "Nancy",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 3482,
+   "winner_rep": 0.05,
+   "winner_lies_told": 43,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.908,
+   "winner_skill_end": 0.908,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 9,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 849,
+   "winning_margin_pct": 24.39,
+   "lead_changes": 28,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1489,
+   "total_caught": 939,
+   "total_flops": 8,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Rachel",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Jennifer",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 64,
+   "loans_repaid": 2,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 24,
+    "spend": 11,
+    "gamble": 22,
+    "lend": 18,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Nancy",
+     "money": 3482,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Joshua",
+     "money": 1327,
+     "rank": 26
+    },
+    "gamble": {
+     "name": "Rachel",
+     "money": 2580,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Jerry",
+     "money": 2594,
+     "rank": 3
+    },
+    "waste": {
+     "name": "Benjamin",
+     "money": 1288,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "Andrew",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2851,
+   "winner_rep": 0.07,
+   "winner_lies_told": 19,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.476,
+   "winner_skill_end": 0.476,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 149,
+   "winning_margin_pct": 5.24,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1409,
+   "total_caught": 924,
+   "total_flops": 6,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Joseph",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Brian",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 47,
+   "loans_repaid": 2,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 10,
+    "spend": 14,
+    "gamble": 20,
+    "lend": 25,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Ann",
+     "money": 2702,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Janice",
+     "money": 1282,
+     "rank": 22
+    },
+    "gamble": {
+     "name": "Andrew",
+     "money": 2851,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Sarah",
+     "money": 2630,
+     "rank": 3
+    },
+    "waste": {
+     "name": "Dorothy",
+     "money": 1290,
+     "rank": 21
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Anthony",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2791,
+   "winner_rep": 0.229,
+   "winner_lies_told": 11,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.984,
+   "winner_skill_end": 0.984,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 17,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 119,
+   "winning_margin_pct": 4.25,
+   "lead_changes": 23,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 6,
+   "total_lies": 1858,
+   "total_caught": 1188,
+   "total_flops": 9,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Linda",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 8,
+   "most_rained_on": "David",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 6,
+   "loans_repaid": 0,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 11,
+    "gamble": 29,
+    "lend": 18,
+    "waste": 28
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Janet",
+     "money": 2419,
+     "rank": 4
+    },
+    "spend": {
+     "name": "Joseph",
+     "money": 1444,
+     "rank": 18
+    },
+    "gamble": {
+     "name": "Anthony",
+     "money": 2791,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Mark",
+     "money": 1925,
+     "rank": 11
+    },
+    "waste": {
+     "name": "Scott",
+     "money": 1453,
+     "rank": 17
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4864,
+   "winner_rep": 0.064,
+   "winner_lies_told": 16,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.022,
+   "winner_skill_start": 0.978,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 19,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1352,
+   "winning_margin_pct": 27.8,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1854,
+   "total_caught": 1159,
+   "total_flops": 6,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Julie",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Linda",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 1,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 12,
+    "gamble": 26,
+    "lend": 17,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Linda",
+     "money": 4864,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Victoria",
+     "money": 1636,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Julie",
+     "money": 2859,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Anthony",
+     "money": 1856,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Betty",
+     "money": 1488,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Andrew",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3617,
+   "winner_rep": 0.826,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.4,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.509,
+   "winner_skill_start": 0.491,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1094,
+   "winning_margin_pct": 30.25,
+   "lead_changes": 24,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 6,
+   "total_lies": 1461,
+   "total_caught": 974,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "James",
+   "biggest_gambler_net": 0,
+   "biggest_gambler_rank": 30,
+   "most_rained_on": "Charles",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 66,
+   "loans_repaid": 2,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 22,
+    "spend": 11,
+    "gamble": 17,
+    "lend": 23,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Andrew",
+     "money": 3617,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Aaron",
+     "money": 1877,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Cheryl",
+     "money": 1111,
+     "rank": 34
+    },
+    "lend": {
+     "name": "Sandra",
+     "money": 1784,
+     "rank": 14
+    },
+    "waste": {
+     "name": "Joseph",
+     "money": 2070,
+     "rank": 9
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Olivia",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "grit",
+   "winner_money": 6558,
+   "winner_rep": 0.536,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.888,
+   "winner_skill_end": 0.888,
+   "winner_followers_peak": 5,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 3459,
+   "winning_margin_pct": 52.74,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1337,
+   "total_caught": 886,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Olivia",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Thomas",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 7,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 11,
+    "gamble": 23,
+    "lend": 22,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Rebecca",
+     "money": 3099,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Gary",
+     "money": 1484,
+     "rank": 19
+    },
+    "gamble": {
+     "name": "Olivia",
+     "money": 6558,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Deborah",
+     "money": 2870,
+     "rank": 3
+    },
+    "waste": {
+     "name": "Patrick",
+     "money": 1730,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Sandra",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 5024,
+   "winner_rep": 0.03,
+   "winner_lies_told": 22,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.847,
+   "winner_skill_end": 0.847,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 12,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1308,
+   "winning_margin_pct": 26.04,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1676,
+   "total_caught": 1023,
+   "total_flops": 7,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Sandra",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Betty",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 49,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 9,
+    "gamble": 25,
+    "lend": 17,
+    "waste": 35
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Michelle",
+     "money": 3715,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Nicholas",
+     "money": 1906,
+     "rank": 10
+    },
+    "gamble": {
+     "name": "Sandra",
+     "money": 5024,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Anthony",
+     "money": 2373,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Jack",
+     "money": 1478,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Sarah",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 3789,
+   "winner_rep": 0.1,
+   "winner_lies_told": 26,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.723,
+   "winner_skill_end": 0.723,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 24,
+   "winner_rain_count": 4,
+   "winner_rain_total": 4000,
+   "winning_margin": 5,
+   "winning_margin_pct": 0.13,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1689,
+   "total_caught": 1070,
+   "total_flops": 7,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Steven",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 9,
+   "most_rained_on": "Sarah",
+   "most_rained_on_count": 4,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 2,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 22,
+    "spend": 6,
+    "gamble": 23,
+    "lend": 18,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Gloria",
+     "money": 3641,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Stephen",
+     "money": 843,
+     "rank": 45
+    },
+    "gamble": {
+     "name": "Sarah",
+     "money": 3789,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Gregory",
+     "money": 1549,
+     "rank": 22
+    },
+    "waste": {
+     "name": "Ryan",
+     "money": 1421,
+     "rank": 24
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Debra",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4752,
+   "winner_rep": 0.827,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.089,
+   "winner_skill_start": 0.911,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 2,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 747,
+   "winning_margin_pct": 15.73,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 7,
+   "total_lies": 1458,
+   "total_caught": 925,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Nancy",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 10,
+   "most_rained_on": "Kevin",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 38,
+   "loans_repaid": 2,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 9,
+    "gamble": 26,
+    "lend": 19,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Debra",
+     "money": 4752,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Deborah",
+     "money": 1027,
+     "rank": 36
+    },
+    "gamble": {
+     "name": "Scott",
+     "money": 2993,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Donald",
+     "money": 1708,
+     "rank": 16
+    },
+    "waste": {
+     "name": "Joyce",
+     "money": 1078,
+     "rank": 31
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Gregory",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 4701,
+   "winner_rep": 0.03,
+   "winner_lies_told": 27,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.743,
+   "winner_skill_end": 0.743,
+   "winner_followers_peak": 5,
+   "winner_days_led_money": 17,
+   "winner_rain_count": 4,
+   "winner_rain_total": 4000,
+   "winning_margin": 1597,
+   "winning_margin_pct": 33.96,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1633,
+   "total_caught": 997,
+   "total_flops": 3,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Jessica",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Gregory",
+   "most_rained_on_count": 4,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 1,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 11,
+    "gamble": 23,
+    "lend": 17,
+    "waste": 34
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jerry",
+     "money": 3104,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Brandon",
+     "money": 1266,
+     "rank": 24
+    },
+    "gamble": {
+     "name": "Gregory",
+     "money": 4701,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Deborah",
+     "money": 2083,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Anthony",
+     "money": 1242,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 3072,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.266,
+   "winner_skill_start": 0.734,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 1,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 191,
+   "winning_margin_pct": 6.21,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1418,
+   "total_caught": 969,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Donald",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 9,
+   "most_rained_on": "Betty",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 78,
+   "loans_repaid": 2,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 25,
+    "spend": 16,
+    "gamble": 13,
+    "lend": 20,
+    "waste": 26
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Sarah",
+     "money": 3072,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Jack",
+     "money": 1880,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Donald",
+     "money": 2267,
+     "rank": 9
+    },
+    "lend": {
+     "name": "Matthew",
+     "money": 1675,
+     "rank": 16
+    },
+    "waste": {
+     "name": "Linda",
+     "money": 1314,
+     "rank": 30
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Jack",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4807,
+   "winner_rep": 0.02,
+   "winner_lies_told": 51,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.923,
+   "winner_skill_end": 0.923,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 16,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1946,
+   "winning_margin_pct": 40.48,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1688,
+   "total_caught": 1095,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Jack",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Paul",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 63,
+   "loans_repaid": 1,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 10,
+    "gamble": 26,
+    "lend": 14,
+    "waste": 33
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Charles",
+     "money": 2686,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Lawrence",
+     "money": 1355,
+     "rank": 25
+    },
+    "gamble": {
+     "name": "Jack",
+     "money": 4807,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Sarah",
+     "money": 1925,
+     "rank": 14
+    },
+    "waste": {
+     "name": "Dennis",
+     "money": 1691,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "Ronald",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4118,
+   "winner_rep": 0.02,
+   "winner_lies_told": 50,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.125,
+   "winner_skill_end": 0.125,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 897,
+   "winning_margin_pct": 21.79,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1786,
+   "total_caught": 1051,
+   "total_flops": 5,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Ronald",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Jennifer",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 25,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 4,
+    "gamble": 25,
+    "lend": 16,
+    "waste": 37
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Brian",
+     "money": 3220,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Julie",
+     "money": 1042,
+     "rank": 36
+    },
+    "gamble": {
+     "name": "Ronald",
+     "money": 4118,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Debra",
+     "money": 1765,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Barbara",
+     "money": 1650,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Emily",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4798,
+   "winner_rep": 0.238,
+   "winner_lies_told": 9,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.445,
+   "winner_skill_end": 0.445,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 30,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1403,
+   "winning_margin_pct": 29.25,
+   "lead_changes": 26,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1553,
+   "total_caught": 991,
+   "total_flops": 1,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Emily",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Sarah",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 22,
+   "loans_repaid": 1,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 15,
+    "gamble": 22,
+    "lend": 14,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Victoria",
+     "money": 2752,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Sarah",
+     "money": 1343,
+     "rank": 22
+    },
+    "gamble": {
+     "name": "Emily",
+     "money": 4798,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Anthony",
+     "money": 1861,
+     "rank": 14
+    },
+    "waste": {
+     "name": "Larry",
+     "money": 1828,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 3345,
+   "winner_rep": 0.02,
+   "winner_lies_told": 17,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.29,
+   "winner_skill_gain": 0.164,
+   "winner_skill_start": 0.836,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 7,
+   "winner_days_led_money": 21,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 444,
+   "winning_margin_pct": 13.27,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1930,
+   "total_caught": 1265,
+   "total_flops": 14,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "biggest_gambler": "Richard",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 7,
+   "most_rained_on": "James",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 84,
+   "loans_repaid": 2,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 9,
+    "gamble": 34,
+    "lend": 23,
+    "waste": 20
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kimberly",
+     "money": 3345,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Frank",
+     "money": 994,
+     "rank": 35
+    },
+    "gamble": {
+     "name": "Lisa",
+     "money": 2788,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Linda",
+     "money": 2901,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Melissa",
+     "money": 2082,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3502,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.91,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.16,
+   "winner_skill_gain": 0.418,
+   "winner_skill_start": 0.582,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 7,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 29,
+   "winning_margin_pct": 0.82,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1606,
+   "total_caught": 960,
+   "total_flops": 8,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Elizabeth",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Jessica",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 22,
+   "loans_repaid": 7,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 8,
+    "gamble": 20,
+    "lend": 21,
+    "waste": 36
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Justin",
+     "money": 3502,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Gloria",
+     "money": 1479,
+     "rank": 21
+    },
+    "gamble": {
+     "name": "Julie",
+     "money": 2626,
+     "rank": 5
+    },
+    "lend": {
+     "name": "Jack",
+     "money": 3473,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Jessica",
+     "money": 1413,
+     "rank": 22
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Patrick",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 5131,
+   "winner_rep": 0.034,
+   "winner_lies_told": 18,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.336,
+   "winner_skill_start": 0.664,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 22,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 1835,
+   "winning_margin_pct": 35.75,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1430,
+   "total_caught": 860,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "James",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 7,
+   "most_rained_on": "Patrick",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 1,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 6,
+    "gamble": 37,
+    "lend": 21,
+    "waste": 20
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Patrick",
+     "money": 5131,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Rebecca",
+     "money": 1369,
+     "rank": 22
+    },
+    "gamble": {
+     "name": "Hannah",
+     "money": 3297,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Raymond",
+     "money": 1711,
+     "rank": 13
+    },
+    "waste": {
+     "name": "Kelly",
+     "money": 2101,
+     "rank": 8
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Jerry",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 4208,
+   "winner_rep": 0.332,
+   "winner_lies_told": 10,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.756,
+   "winner_skill_end": 0.756,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 6,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 791,
+   "winning_margin_pct": 18.8,
+   "lead_changes": 23,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1863,
+   "total_caught": 1178,
+   "total_flops": 4,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Michael",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 9,
+   "most_rained_on": "Ashley",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 3,
+   "loans_repaid": 6,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 21,
+    "spend": 12,
+    "gamble": 23,
+    "lend": 17,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Andrew",
+     "money": 3417,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Sandra",
+     "money": 2009,
+     "rank": 15
+    },
+    "gamble": {
+     "name": "Jerry",
+     "money": 4208,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Barbara",
+     "money": 2837,
+     "rank": 4
+    },
+    "waste": {
+     "name": "Larry",
+     "money": 1299,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Lawrence",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4321,
+   "winner_rep": 0.02,
+   "winner_lies_told": 50,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.2,
+   "winner_skill_end": 0.2,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 7,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 309,
+   "winning_margin_pct": 7.16,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1480,
+   "total_caught": 975,
+   "total_flops": 5,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Lawrence",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Barbara",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 80,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 18,
+    "gamble": 27,
+    "lend": 21,
+    "waste": 21
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Gloria",
+     "money": 3774,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Martha",
+     "money": 1828,
+     "rank": 14
+    },
+    "gamble": {
+     "name": "Lawrence",
+     "money": 4321,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Elizabeth",
+     "money": 2467,
+     "rank": 6
+    },
+    "waste": {
+     "name": "George",
+     "money": 1635,
+     "rank": 16
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Stephanie",
+   "winner_strategy": "scholar",
+   "winner_rain_behavior": "lend",
+   "winner_strongest_trait": "luck",
+   "winner_money": 3414,
+   "winner_rep": 0.907,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.126,
+   "winner_skill_start": 0.874,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 136,
+   "winning_margin_pct": 3.99,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1400,
+   "total_caught": 847,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Gregory",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 13,
+   "most_rained_on": "Ashley",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 36,
+   "loans_repaid": 4,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 14,
+    "gamble": 22,
+    "lend": 26,
+    "waste": 20
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Catherine",
+     "money": 2829,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Donald",
+     "money": 1444,
+     "rank": 21
+    },
+    "gamble": {
+     "name": "Jack",
+     "money": 2718,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Stephanie",
+     "money": 3414,
+     "rank": 1
+    },
+    "waste": {
+     "name": "Samuel",
+     "money": 2193,
+     "rank": 11
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Janice",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "grit",
+   "winner_money": 5198,
+   "winner_rep": 0.02,
+   "winner_lies_told": 16,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.033,
+   "winner_skill_end": 0.033,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 19,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1525,
+   "winning_margin_pct": 29.33,
+   "lead_changes": 28,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1613,
+   "total_caught": 1048,
+   "total_flops": 3,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Janice",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Lisa",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 3,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 19,
+    "gamble": 14,
+    "lend": 21,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Patricia",
+     "money": 3522,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Lawrence",
+     "money": 1392,
+     "rank": 20
+    },
+    "gamble": {
+     "name": "Janice",
+     "money": 5198,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Lisa",
+     "money": 3674,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Jonathan",
+     "money": 1273,
+     "rank": 23
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Gloria",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3502,
+   "winner_rep": 0.11,
+   "winner_lies_told": 18,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.25,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.607,
+   "winner_skill_end": 0.607,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 688,
+   "winning_margin_pct": 19.65,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1687,
+   "total_caught": 1108,
+   "total_flops": 1,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "John",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 5,
+   "most_rained_on": "Margaret",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 57,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 20,
+    "gamble": 27,
+    "lend": 18,
+    "waste": 22
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Gloria",
+     "money": 3502,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Elizabeth",
+     "money": 1647,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "John",
+     "money": 2645,
+     "rank": 5
+    },
+    "lend": {
+     "name": "Michael",
+     "money": 2814,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Deborah",
+     "money": 1196,
+     "rank": 26
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Sandra",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4533,
+   "winner_rep": 0.938,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.018,
+   "winner_skill_start": 0.982,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 28,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 846,
+   "winning_margin_pct": 18.67,
+   "lead_changes": 29,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1586,
+   "total_caught": 976,
+   "total_flops": 3,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Jessica",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Elizabeth",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 7,
+   "loans_repaid": 0,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 14,
+    "gamble": 22,
+    "lend": 22,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Sandra",
+     "money": 4533,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Sarah",
+     "money": 1507,
+     "rank": 15
+    },
+    "gamble": {
+     "name": "Jessica",
+     "money": 2493,
+     "rank": 6
+    },
+    "lend": {
+     "name": "Heather",
+     "money": 1570,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Maria",
+     "money": 1448,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Debra",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4990,
+   "winner_rep": 0.02,
+   "winner_lies_told": 44,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.786,
+   "winner_skill_end": 0.786,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 23,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1799,
+   "winning_margin_pct": 36.05,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1803,
+   "total_caught": 1107,
+   "total_flops": 8,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Debra",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Gary",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 71,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 14,
+    "gamble": 22,
+    "lend": 18,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Sandra",
+     "money": 3191,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Larry",
+     "money": 1116,
+     "rank": 28
+    },
+    "gamble": {
+     "name": "Debra",
+     "money": 4990,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Janet",
+     "money": 2347,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Martha",
+     "money": 1734,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Michael",
+   "winner_strategy": "scholar",
+   "winner_rain_behavior": "lend",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 3654,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.802,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 14,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 495,
+   "winning_margin_pct": 13.53,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 7,
+   "total_lies": 1312,
+   "total_caught": 816,
+   "total_flops": 3,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_gambler": "James",
+   "biggest_gambler_net": 0,
+   "biggest_gambler_rank": 37,
+   "most_rained_on": "Michael",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 5,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 12,
+    "gamble": 23,
+    "lend": 20,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Kenneth",
+     "money": 3160,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Brian",
+     "money": 1637,
+     "rank": 19
+    },
+    "gamble": {
+     "name": "Tyler",
+     "money": 2531,
+     "rank": 6
+    },
+    "lend": {
+     "name": "Michael",
+     "money": 3654,
+     "rank": 1
+    },
+    "waste": {
+     "name": "Dennis",
+     "money": 2039,
+     "rank": 11
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "luck",
+   "winner_money": 3954,
+   "winner_rep": 0.765,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.177,
+   "winner_skill_start": 0.823,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 10,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 54,
+   "winning_margin_pct": 1.38,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1836,
+   "total_caught": 1139,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Robert",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Brian",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 72,
+   "loans_repaid": 2,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 14,
+    "spend": 9,
+    "gamble": 28,
+    "lend": 17,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Steven",
+     "money": 3954,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Larry",
+     "money": 988,
+     "rank": 33
+    },
+    "gamble": {
+     "name": "Robert",
+     "money": 3015,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Sandra",
+     "money": 1722,
+     "rank": 16
+    },
+    "waste": {
+     "name": "Janet",
+     "money": 2310,
+     "rank": 9
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4308,
+   "winner_rep": 0.893,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.13,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 20,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 976,
+   "winning_margin_pct": 22.66,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1466,
+   "total_caught": 913,
+   "total_flops": 4,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Jacob",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Maria",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 36,
+   "loans_repaid": 7,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 16,
+    "gamble": 18,
+    "lend": 23,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Steven",
+     "money": 4308,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Gloria",
+     "money": 2091,
+     "rank": 14
+    },
+    "gamble": {
+     "name": "Jacob",
+     "money": 2855,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Hannah",
+     "money": 3331,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Mark",
+     "money": 1245,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Cheryl",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 4322,
+   "winner_rep": 0.04,
+   "winner_lies_told": 17,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.287,
+   "winner_skill_end": 0.287,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 16,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 370,
+   "winning_margin_pct": 8.57,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1491,
+   "total_caught": 988,
+   "total_flops": 5,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Cheryl",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "James",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 6,
+   "loans_repaid": 6,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 14,
+    "gamble": 19,
+    "lend": 19,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Heather",
+     "money": 2705,
+     "rank": 4
+    },
+    "spend": {
+     "name": "Debra",
+     "money": 1783,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Cheryl",
+     "money": 4322,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Matthew",
+     "money": 2212,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Charles",
+     "money": 2029,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "Deborah",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4068,
+   "winner_rep": 0.02,
+   "winner_lies_told": 14,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.375,
+   "winner_skill_start": 0.625,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 27,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 663,
+   "winning_margin_pct": 16.29,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1515,
+   "total_caught": 959,
+   "total_flops": 4,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "David",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Matthew",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 6,
+   "loans_repaid": 3,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 14,
+    "gamble": 31,
+    "lend": 20,
+    "waste": 22
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Deborah",
+     "money": 4068,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Charles",
+     "money": 1174,
+     "rank": 29
+    },
+    "gamble": {
+     "name": "David",
+     "money": 3405,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Janet",
+     "money": 2644,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Jeffrey",
+     "money": 1525,
+     "rank": 16
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Raymond",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4662,
+   "winner_rep": 0.03,
+   "winner_lies_told": 44,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.441,
+   "winner_skill_end": 0.441,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 6,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1353,
+   "winning_margin_pct": 29.02,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1871,
+   "total_caught": 1188,
+   "total_flops": 3,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Raymond",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Karen",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 48,
+   "loans_repaid": 1,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 17,
+    "gamble": 25,
+    "lend": 11,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Alexander",
+     "money": 3047,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Heather",
+     "money": 2058,
+     "rank": 9
+    },
+    "gamble": {
+     "name": "Raymond",
+     "money": 4662,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Gary",
+     "money": 1864,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Michael",
+     "money": 1405,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Dennis",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3878,
+   "winner_rep": 0.034,
+   "winner_lies_told": 10,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.161,
+   "winner_skill_start": 0.839,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 13,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 610,
+   "winning_margin_pct": 15.72,
+   "lead_changes": 22,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1424,
+   "total_caught": 924,
+   "total_flops": 8,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Jennifer",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 7,
+   "most_rained_on": "Joseph",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 81,
+   "loans_repaid": 0,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 11,
+    "gamble": 21,
+    "lend": 19,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Dennis",
+     "money": 3878,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Stephen",
+     "money": 1530,
+     "rank": 17
+    },
+    "gamble": {
+     "name": "Debra",
+     "money": 2589,
+     "rank": 5
+    },
+    "lend": {
+     "name": "Gary",
+     "money": 1540,
+     "rank": 16
+    },
+    "waste": {
+     "name": "Carolyn",
+     "money": 1628,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Patrick",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 4198,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.76,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.35,
+   "winner_skill_gain": 0.444,
+   "winner_skill_start": 0.556,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 9,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1534,
+   "winning_margin_pct": 36.54,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 6,
+   "total_lies": 1819,
+   "total_caught": 1047,
+   "total_flops": 12,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Linda",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 2,
+   "most_rained_on": "Andrew",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 54,
+   "loans_repaid": 4,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 7,
+    "gamble": 30,
+    "lend": 20,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Patrick",
+     "money": 4198,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Daniel",
+     "money": 1835,
+     "rank": 12
+    },
+    "gamble": {
+     "name": "Linda",
+     "money": 2664,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Rebecca",
+     "money": 2534,
+     "rank": 4
+    },
+    "waste": {
+     "name": "Timothy",
+     "money": 1403,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Martha",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4027,
+   "winner_rep": 0.076,
+   "winner_lies_told": 15,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.172,
+   "winner_skill_start": 0.828,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 25,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 961,
+   "winning_margin_pct": 23.87,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1658,
+   "total_caught": 1030,
+   "total_flops": 3,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Andrew",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 7,
+   "most_rained_on": "Mary",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 10,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 7,
+    "gamble": 31,
+    "lend": 15,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Martha",
+     "money": 4027,
+     "rank": 1
+    },
+    "spend": {
+     "name": "William",
+     "money": 1199,
+     "rank": 24
+    },
+    "gamble": {
+     "name": "Andrew",
+     "money": 2321,
+     "rank": 7
+    },
+    "lend": {
+     "name": "Kevin",
+     "money": 2509,
+     "rank": 5
+    },
+    "waste": {
+     "name": "Eric",
+     "money": 1237,
+     "rank": 23
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Matthew",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4935,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.492,
+   "winner_skill_start": 0.508,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 696,
+   "winning_margin_pct": 14.1,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 7,
+   "total_lies": 1472,
+   "total_caught": 950,
+   "total_flops": 6,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Gary",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 2,
+   "most_rained_on": "Karen",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 71,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 11,
+    "gamble": 22,
+    "lend": 21,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Matthew",
+     "money": 4935,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Melissa",
+     "money": 2379,
+     "rank": 8
+    },
+    "gamble": {
+     "name": "Gary",
+     "money": 4239,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Jacqueline",
+     "money": 1813,
+     "rank": 15
+    },
+    "waste": {
+     "name": "John",
+     "money": 2322,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "William",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2975,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.313,
+   "winner_skill_start": 0.687,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 114,
+   "winning_margin_pct": 3.82,
+   "lead_changes": 22,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 7,
+   "total_lies": 1410,
+   "total_caught": 862,
+   "total_flops": 7,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_gambler": "Richard",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 5,
+   "most_rained_on": "James",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 11,
+   "loans_repaid": 6,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 11,
+    "gamble": 29,
+    "lend": 22,
+    "waste": 20
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "William",
+     "money": 2975,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Teresa",
+     "money": 2109,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Timothy",
+     "money": 2856,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Kelly",
+     "money": 2451,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Lisa",
+     "money": 1909,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Heather",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4901,
+   "winner_rep": 0.195,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.362,
+   "winner_skill_start": 0.638,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 18,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1182,
+   "winning_margin_pct": 24.13,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1621,
+   "total_caught": 998,
+   "total_flops": 4,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Sandra",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Dorothy",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 15,
+    "gamble": 19,
+    "lend": 17,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Heather",
+     "money": 4901,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Rebecca",
+     "money": 1992,
+     "rank": 12
+    },
+    "gamble": {
+     "name": "Sandra",
+     "money": 3133,
+     "rank": 3
+    },
+    "lend": {
+     "name": "Joseph",
+     "money": 2124,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Aaron",
+     "money": 1252,
+     "rank": 24
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Deborah",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 3741,
+   "winner_rep": 0.03,
+   "winner_lies_told": 40,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.402,
+   "winner_skill_end": 0.402,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 1,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 575,
+   "winning_margin_pct": 15.38,
+   "lead_changes": 22,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1708,
+   "total_caught": 1104,
+   "total_flops": 1,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Deborah",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Jonathan",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 24,
+   "loans_repaid": 1,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 24,
+    "spend": 12,
+    "gamble": 18,
+    "lend": 15,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jessica",
+     "money": 3165,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Daniel",
+     "money": 1641,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Deborah",
+     "money": 3741,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Alexander",
+     "money": 2004,
+     "rank": 12
+    },
+    "waste": {
+     "name": "Lisa",
+     "money": 1329,
+     "rank": 21
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Gary",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3540,
+   "winner_rep": 0.03,
+   "winner_lies_told": 19,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.588,
+   "winner_skill_end": 0.588,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 26,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 143,
+   "winning_margin_pct": 4.04,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1889,
+   "total_caught": 1286,
+   "total_flops": 4,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "James",
+   "biggest_gambler_net": 0,
+   "biggest_gambler_rank": 68,
+   "most_rained_on": "Kevin",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 7,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 22,
+    "spend": 21,
+    "gamble": 21,
+    "lend": 12,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Gary",
+     "money": 3540,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Ann",
+     "money": 2262,
+     "rank": 11
+    },
+    "gamble": {
+     "name": "Ronald",
+     "money": 1648,
+     "rank": 16
+    },
+    "lend": {
+     "name": "Kevin",
+     "money": 2403,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Joshua",
+     "money": 1355,
+     "rank": 20
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Dorothy",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4345,
+   "winner_rep": 0.02,
+   "winner_lies_told": 34,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.886,
+   "winner_skill_end": 0.886,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 4,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 69,
+   "winning_margin_pct": 1.59,
+   "lead_changes": 21,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1686,
+   "total_caught": 1064,
+   "total_flops": 10,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "Nancy",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 2,
+   "most_rained_on": "Nancy",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 1,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 18,
+    "spend": 15,
+    "gamble": 24,
+    "lend": 13,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jerry",
+     "money": 3201,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Tyler",
+     "money": 1045,
+     "rank": 31
+    },
+    "gamble": {
+     "name": "Dorothy",
+     "money": 4345,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Daniel",
+     "money": 2002,
+     "rank": 14
+    },
+    "waste": {
+     "name": "Michelle",
+     "money": 1334,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Jonathan",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 3687,
+   "winner_rep": 0.142,
+   "winner_lies_told": 10,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.945,
+   "winner_skill_end": 0.945,
+   "winner_followers_peak": 10,
+   "winner_days_led_money": 6,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 375,
+   "winning_margin_pct": 10.17,
+   "lead_changes": 29,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1628,
+   "total_caught": 1060,
+   "total_flops": 2,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Sarah",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 10,
+   "most_rained_on": "George",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 85,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 16,
+    "gamble": 22,
+    "lend": 16,
+    "waste": 31
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jonathan",
+     "money": 3687,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Elizabeth",
+     "money": 1554,
+     "rank": 19
+    },
+    "gamble": {
+     "name": "Charles",
+     "money": 3186,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Joyce",
+     "money": 2030,
+     "rank": 9
+    },
+    "waste": {
+     "name": "Jennifer",
+     "money": 1958,
+     "rank": 11
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Joseph",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2666,
+   "winner_rep": 0.599,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.431,
+   "winner_skill_start": 0.569,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 142,
+   "winning_margin_pct": 5.34,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1322,
+   "total_caught": 854,
+   "total_flops": 5,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Brandon",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Mark",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 43,
+   "loans_repaid": 2,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 14,
+    "gamble": 16,
+    "lend": 23,
+    "waste": 28
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Joseph",
+     "money": 2666,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Patrick",
+     "money": 1759,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Brandon",
+     "money": 2269,
+     "rank": 6
+    },
+    "lend": {
+     "name": "Thomas",
+     "money": 2234,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Betty",
+     "money": 1432,
+     "rank": 22
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Timothy",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2621,
+   "winner_rep": 0.034,
+   "winner_lies_told": 15,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.26,
+   "winner_skill_gain": 0.002,
+   "winner_skill_start": 0.998,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 7,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 44,
+   "winning_margin_pct": 1.69,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1882,
+   "total_caught": 1121,
+   "total_flops": 9,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Betty",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Daniel",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 98,
+   "loans_repaid": 4,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 11,
+    "spend": 11,
+    "gamble": 24,
+    "lend": 22,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Timothy",
+     "money": 2621,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Steven",
+     "money": 1449,
+     "rank": 19
+    },
+    "gamble": {
+     "name": "Betty",
+     "money": 2232,
+     "rank": 6
+    },
+    "lend": {
+     "name": "Ashley",
+     "money": 2549,
+     "rank": 3
+    },
+    "waste": {
+     "name": "John",
+     "money": 2576,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Brandon",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3772,
+   "winner_rep": 0.16,
+   "winner_lies_told": 10,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.319,
+   "winner_skill_start": 0.681,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 21,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 281,
+   "winning_margin_pct": 7.45,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1445,
+   "total_caught": 930,
+   "total_flops": 7,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Mary",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 12,
+   "most_rained_on": "Daniel",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 9,
+   "loans_repaid": 4,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 21,
+    "spend": 7,
+    "gamble": 25,
+    "lend": 15,
+    "waste": 32
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Brandon",
+     "money": 3772,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Julie",
+     "money": 1954,
+     "rank": 14
+    },
+    "gamble": {
+     "name": "Patricia",
+     "money": 2823,
+     "rank": 6
+    },
+    "lend": {
+     "name": "Daniel",
+     "money": 2637,
+     "rank": 9
+    },
+    "waste": {
+     "name": "David",
+     "money": 1310,
+     "rank": 28
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3491,
+   "winner_rep": 0.062,
+   "winner_lies_told": 11,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.278,
+   "winner_skill_start": 0.722,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 14,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 663,
+   "winning_margin_pct": 18.99,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 6,
+   "total_lies": 1368,
+   "total_caught": 927,
+   "total_flops": 9,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "George",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Nancy",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 58,
+   "loans_repaid": 3,
+   "loans_defaulted": 0,
+   "behavior_counts": {
+    "save": 12,
+    "spend": 12,
+    "gamble": 27,
+    "lend": 19,
+    "waste": 30
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Elizabeth",
+     "money": 3491,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Paul",
+     "money": 1139,
+     "rank": 31
+    },
+    "gamble": {
+     "name": "Deborah",
+     "money": 2828,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Dorothy",
+     "money": 2261,
+     "rank": 7
+    },
+    "waste": {
+     "name": "Carolyn",
+     "money": 1345,
+     "rank": 22
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Jack",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4544,
+   "winner_rep": 0.02,
+   "winner_lies_told": 40,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.669,
+   "winner_skill_end": 0.669,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 4,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 1373,
+   "winning_margin_pct": 30.22,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1505,
+   "total_caught": 934,
+   "total_flops": 5,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_gambler": "George",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 5,
+   "most_rained_on": "Jack",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 2,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 9,
+    "gamble": 17,
+    "lend": 22,
+    "waste": 39
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Stephanie",
+     "money": 2223,
+     "rank": 6
+    },
+    "spend": {
+     "name": "Karen",
+     "money": 1408,
+     "rank": 23
+    },
+    "gamble": {
+     "name": "Jack",
+     "money": 4544,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Ann",
+     "money": 2082,
+     "rank": 8
+    },
+    "waste": {
+     "name": "Carolyn",
+     "money": 1753,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Jacob",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 3721,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.935,
+   "winner_skill_end": 0.935,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 30,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 709,
+   "winning_margin_pct": 19.05,
+   "lead_changes": 26,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1581,
+   "total_caught": 996,
+   "total_flops": 8,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "David",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 8,
+   "most_rained_on": "Daniel",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 45,
+   "loans_repaid": 1,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 11,
+    "gamble": 30,
+    "lend": 17,
+    "waste": 23
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Dennis",
+     "money": 2645,
+     "rank": 5
+    },
+    "spend": {
+     "name": "Matthew",
+     "money": 2176,
+     "rank": 11
+    },
+    "gamble": {
+     "name": "Jacob",
+     "money": 3721,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Brandon",
+     "money": 2352,
+     "rank": 10
+    },
+    "waste": {
+     "name": "Amanda",
+     "money": 1467,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Patrick",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2983,
+   "winner_rep": 0.02,
+   "winner_lies_told": 51,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.593,
+   "winner_skill_end": 0.593,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 24,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 17,
+   "winning_margin_pct": 0.57,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1468,
+   "total_caught": 957,
+   "total_flops": 2,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Joseph",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 6,
+   "most_rained_on": "Diane",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 99,
+   "loans_repaid": 6,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 11,
+    "gamble": 27,
+    "lend": 22,
+    "waste": 24
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jack",
+     "money": 2875,
+     "rank": 4
+    },
+    "spend": {
+     "name": "Emily",
+     "money": 1606,
+     "rank": 16
+    },
+    "gamble": {
+     "name": "Patrick",
+     "money": 2983,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Mark",
+     "money": 2966,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Mary",
+     "money": 2036,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 4749,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.92,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.275,
+   "winner_skill_start": 0.725,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 25,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 992,
+   "winning_margin_pct": 20.89,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1761,
+   "total_caught": 1084,
+   "total_flops": 12,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Mary",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 10,
+   "most_rained_on": "James",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 6,
+   "loans_repaid": 3,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 12,
+    "spend": 10,
+    "gamble": 29,
+    "lend": 24,
+    "waste": 25
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jeffrey",
+     "money": 4749,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Diane",
+     "money": 2055,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Joyce",
+     "money": 3757,
+     "rank": 2
+    },
+    "lend": {
+     "name": "James",
+     "money": 2621,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Catherine",
+     "money": 2007,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Jack",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 4694,
+   "winner_rep": 0.03,
+   "winner_lies_told": 13,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.26,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.647,
+   "winner_skill_end": 0.647,
+   "winner_followers_peak": 2,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 191,
+   "winning_margin_pct": 4.07,
+   "lead_changes": 20,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1642,
+   "total_caught": 1031,
+   "total_flops": 12,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Jack",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Benjamin",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 89,
+   "loans_repaid": 3,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 12,
+    "spend": 13,
+    "gamble": 30,
+    "lend": 24,
+    "waste": 21
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Sarah",
+     "money": 2672,
+     "rank": 5
+    },
+    "spend": {
+     "name": "Emily",
+     "money": 1077,
+     "rank": 32
+    },
+    "gamble": {
+     "name": "Jack",
+     "money": 4694,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Kimberly",
+     "money": 2127,
+     "rank": 11
+    },
+    "waste": {
+     "name": "Jonathan",
+     "money": 2488,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Jonathan",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 3095,
+   "winner_rep": 0.231,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.286,
+   "winner_skill_end": 0.286,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 335,
+   "winning_margin_pct": 10.84,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 6,
+   "total_lies": 1457,
+   "total_caught": 957,
+   "total_flops": 4,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Betty",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 13,
+   "most_rained_on": "Margaret",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 18,
+   "loans_repaid": 1,
+   "loans_defaulted": 2,
+   "behavior_counts": {
+    "save": 16,
+    "spend": 12,
+    "gamble": 28,
+    "lend": 17,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Dorothy",
+     "money": 2740,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Robert",
+     "money": 1964,
+     "rank": 17
+    },
+    "gamble": {
+     "name": "Jonathan",
+     "money": 3095,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Justin",
+     "money": 2494,
+     "rank": 7
+    },
+    "waste": {
+     "name": "James",
+     "money": 2178,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "Brian",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4358,
+   "winner_rep": 0.02,
+   "winner_lies_told": 44,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.488,
+   "winner_skill_end": 0.488,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 10,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1285,
+   "winning_margin_pct": 29.48,
+   "lead_changes": 27,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1618,
+   "total_caught": 1023,
+   "total_flops": 10,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Brian",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Brian",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 4,
+   "loans_defaulted": 4,
+   "behavior_counts": {
+    "save": 19,
+    "spend": 9,
+    "gamble": 27,
+    "lend": 16,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Amanda",
+     "money": 2778,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Janice",
+     "money": 1131,
+     "rank": 35
+    },
+    "gamble": {
+     "name": "Brian",
+     "money": 4358,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Lisa",
+     "money": 2694,
+     "rank": 5
+    },
+    "waste": {
+     "name": "Nicholas",
+     "money": 1285,
+     "rank": 29
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Brandon",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "lend",
+   "winner_strongest_trait": "skill",
+   "winner_money": 3377,
+   "winner_rep": 0.04,
+   "winner_lies_told": 15,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.974,
+   "winner_skill_end": 0.974,
+   "winner_followers_peak": 8,
+   "winner_days_led_money": 13,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 489,
+   "winning_margin_pct": 14.48,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1724,
+   "total_caught": 1103,
+   "total_flops": 7,
+   "total_bankrupt": 1,
+   "total_deaths": 0,
+   "total_out": 1,
+   "biggest_gambler": "Patricia",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 2,
+   "most_rained_on": "Brandon",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 1,
+   "loans_repaid": 4,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 13,
+    "gamble": 22,
+    "lend": 19,
+    "waste": 33
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Janet",
+     "money": 2402,
+     "rank": 4
+    },
+    "spend": {
+     "name": "Hannah",
+     "money": 1044,
+     "rank": 34
+    },
+    "gamble": {
+     "name": "Patricia",
+     "money": 2888,
+     "rank": 2
+    },
+    "lend": {
+     "name": "Brandon",
+     "money": 3377,
+     "rank": 1
+    },
+    "waste": {
+     "name": "Samuel",
+     "money": 1307,
+     "rank": 20
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Debra",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 3878,
+   "winner_rep": 0.02,
+   "winner_lies_told": 16,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.697,
+   "winner_skill_end": 0.697,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 9,
+   "winner_rain_count": 3,
+   "winner_rain_total": 3000,
+   "winning_margin": 763,
+   "winning_margin_pct": 19.67,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1663,
+   "total_caught": 1078,
+   "total_flops": 1,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Steven",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 3,
+   "most_rained_on": "Edward",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 83,
+   "loans_repaid": 1,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 13,
+    "spend": 16,
+    "gamble": 25,
+    "lend": 17,
+    "waste": 29
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Karen",
+     "money": 2836,
+     "rank": 4
+    },
+    "spend": {
+     "name": "Sarah",
+     "money": 1839,
+     "rank": 10
+    },
+    "gamble": {
+     "name": "Debra",
+     "money": 3878,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Scott",
+     "money": 2350,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Heather",
+     "money": 1696,
+     "rank": 11
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Cheryl",
+   "winner_strategy": "gambler",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 4863,
+   "winner_rep": 0.375,
+   "winner_lies_told": 8,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.825,
+   "winner_skill_end": 0.825,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 453,
+   "winning_margin_pct": 9.32,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1652,
+   "total_caught": 1036,
+   "total_flops": 3,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_gambler": "Edward",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 2,
+   "most_rained_on": "Charles",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 6,
+   "loans_repaid": 3,
+   "loans_defaulted": 5,
+   "behavior_counts": {
+    "save": 11,
+    "spend": 12,
+    "gamble": 30,
+    "lend": 21,
+    "waste": 26
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Thomas",
+     "money": 4025,
+     "rank": 3
+    },
+    "spend": {
+     "name": "Susan",
+     "money": 1040,
+     "rank": 35
+    },
+    "gamble": {
+     "name": "Cheryl",
+     "money": 4863,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Charles",
+     "money": 2676,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Timothy",
+     "money": 1745,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "George",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "risk",
+   "winner_money": 4929,
+   "winner_rep": 0.02,
+   "winner_lies_told": 54,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.797,
+   "winner_skill_end": 0.797,
+   "winner_followers_peak": 4,
+   "winner_days_led_money": 8,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 1367,
+   "winning_margin_pct": 27.74,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1470,
+   "total_caught": 963,
+   "total_flops": 2,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "George",
+   "biggest_gambler_net": 2000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Richard",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 2,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 20,
+    "spend": 13,
+    "gamble": 20,
+    "lend": 25,
+    "waste": 22
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Richard",
+     "money": 3562,
+     "rank": 2
+    },
+    "spend": {
+     "name": "Kevin",
+     "money": 1130,
+     "rank": 32
+    },
+    "gamble": {
+     "name": "George",
+     "money": 4929,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Teresa",
+     "money": 2982,
+     "rank": 5
+    },
+    "waste": {
+     "name": "David",
+     "money": 1795,
+     "rank": 16
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Edward",
+   "winner_strategy": "grinder",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "grit",
+   "winner_money": 3412,
+   "winner_rep": 0.02,
+   "winner_lies_told": 14,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.267,
+   "winner_skill_start": 0.733,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 227,
+   "winning_margin_pct": 6.65,
+   "lead_changes": 22,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 9,
+   "total_lies": 1535,
+   "total_caught": 990,
+   "total_flops": 9,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_gambler": "Mark",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 4,
+   "most_rained_on": "Michael",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 71,
+   "loans_repaid": 3,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 21,
+    "spend": 7,
+    "gamble": 25,
+    "lend": 27,
+    "waste": 20
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Edward",
+     "money": 3412,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Rachel",
+     "money": 1997,
+     "rank": 12
+    },
+    "gamble": {
+     "name": "Mark",
+     "money": 2544,
+     "rank": 4
+    },
+    "lend": {
+     "name": "Julie",
+     "money": 2650,
+     "rank": 3
+    },
+    "waste": {
+     "name": "Ashley",
+     "money": 1986,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Jerry",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "save",
+   "winner_strongest_trait": "skill",
+   "winner_money": 4626,
+   "winner_rep": 0.03,
+   "winner_lies_told": 37,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.974,
+   "winner_skill_end": 0.974,
+   "winner_followers_peak": 8,
+   "winner_days_led_money": 3,
+   "winner_rain_count": 2,
+   "winner_rain_total": 2000,
+   "winning_margin": 893,
+   "winning_margin_pct": 19.31,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1671,
+   "total_caught": 1021,
+   "total_flops": 6,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Jennifer",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 9,
+   "most_rained_on": "Joseph",
+   "most_rained_on_count": 2,
+   "most_rained_on_rank": 2,
+   "loans_repaid": 2,
+   "loans_defaulted": 1,
+   "behavior_counts": {
+    "save": 17,
+    "spend": 11,
+    "gamble": 19,
+    "lend": 26,
+    "waste": 27
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Jerry",
+     "money": 4626,
+     "rank": 1
+    },
+    "spend": {
+     "name": "Kevin",
+     "money": 1738,
+     "rank": 13
+    },
+    "gamble": {
+     "name": "Jennifer",
+     "money": 2318,
+     "rank": 9
+    },
+    "lend": {
+     "name": "Ronald",
+     "money": 2629,
+     "rank": 6
+    },
+    "waste": {
+     "name": "Sandra",
+     "money": 1008,
+     "rank": 30
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "Sandra",
+   "winner_strategy": "schemer",
+   "winner_rain_behavior": "gamble",
+   "winner_strongest_trait": "luck",
+   "winner_money": 3060,
+   "winner_rep": 0.02,
+   "winner_lies_told": 48,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.145,
+   "winner_skill_end": 0.145,
+   "winner_followers_peak": 0,
+   "winner_days_led_money": 7,
+   "winner_rain_count": 1,
+   "winner_rain_total": 1000,
+   "winning_margin": 345,
+   "winning_margin_pct": 11.27,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1620,
+   "total_caught": 954,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_gambler": "Sandra",
+   "biggest_gambler_net": 1000,
+   "biggest_gambler_rank": 1,
+   "most_rained_on": "Andrew",
+   "most_rained_on_count": 3,
+   "most_rained_on_rank": 84,
+   "loans_repaid": 3,
+   "loans_defaulted": 3,
+   "behavior_counts": {
+    "save": 15,
+    "spend": 13,
+    "gamble": 25,
+    "lend": 25,
+    "waste": 22
+   },
+   "best_by_behavior": {
+    "save": {
+     "name": "Martha",
+     "money": 2257,
+     "rank": 5
+    },
+    "spend": {
+     "name": "Eric",
+     "money": 1044,
+     "rank": 39
+    },
+    "gamble": {
+     "name": "Sandra",
+     "money": 3060,
+     "rank": 1
+    },
+    "lend": {
+     "name": "Michelle",
+     "money": 2716,
+     "rank": 2
+    },
+    "waste": {
+     "name": "Cheryl",
+     "money": 1638,
+     "rank": 16
+    }
+   }
+  }
+ ]
+}
