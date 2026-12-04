@@ -1,0 +1,7104 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed None not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 10,
+  "grit": 46,
+  "risk": 0,
+  "honesty": 43,
+  "luck": 1
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 12,
+  "schemer": 0,
+  "grinder": 85,
+  "scholar": 3,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_night_behavior": {
+  "work": 49,
+  "learn": 48,
+  "rest": 3,
+  "play": 0
+ },
+ "night_behavior_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "work": 49,
+   "learn": 48,
+   "rest": 3,
+   "play": 0
+  },
+  "median_best_finisher_money": {
+   "work": 1739,
+   "learn": 1764,
+   "rest": 1446,
+   "play": 654
+  },
+  "median_best_finisher_rank": {
+   "work": 2.0,
+   "learn": 2.0,
+   "rest": 6.0,
+   "play": 44.0
+  },
+  "median_best_finisher_alertness": {
+   "work": 0.3,
+   "learn": 0.3,
+   "rest": 1.0,
+   "play": 1.0
+  }
+ },
+ "night": {
+  "top_grinder_won_runs": 24,
+  "top_learner_won_runs": 0,
+  "most_mistakes_won_runs": 0,
+  "median_winner_alertness": 0.3,
+  "median_winner_mistakes": 3.0,
+  "median_winner_night_income": 0,
+  "median_mistakes_per_town": 172.5,
+  "median_mistake_cost_per_town": 8712,
+  "median_night_income_per_town": 8575,
+  "median_winner_days_led_money": 19.5
+ },
+ "winner_learn": {
+  "median_winner_learn_per_day": 3.0,
+  "median_town_avg_learn_per_day": 1.11,
+  "winner_learned_more_than_town_avg_runs": 88
+ },
+ "winner_waste": {
+  "median_winner_waste_per_day": 0.0,
+  "median_town_avg_waste_per_day": 0.97,
+  "winner_wasted_less_than_town_avg_runs": 88
+ },
+ "winner_skill_gain": {
+  "median_winner_skill_gain": 0.414
+ },
+ "winner_reputation": {
+  "median_winner_rep": 1.0,
+  "distribution_buckets": {
+   ">=0.9": 93,
+   "0.7-0.9": 2,
+   "0.5-0.7": 2,
+   "<0.5": 3
+  }
+ },
+ "median_winning_margin": 126,
+ "median_winning_margin_pct": 6.78,
+ "winner_is_final_leader_runs": 5,
+ "median_lead_changes": 25.0,
+ "median_money_lead_changes": 4.0,
+ "median_winner_followers_peak": 20.5,
+ "median_bankrupt_per_town": 11.0,
+ "mean_lies_per_town": 1499,
+ "mean_caught_per_town": 973,
+ "mean_flops_per_town": 4.7,
+ "mean_final_mean_rep": 0.314,
+ "mean_final_mean_skill": 0.755,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Ronald",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 650,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2307,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.492,
+   "winner_skill_start": 0.508,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 22,
+   "total_mistakes": 206,
+   "total_mistake_cost": 10292,
+   "total_night_income": 10418,
+   "winning_margin": 226,
+   "winning_margin_pct": 9.78,
+   "lead_changes": 29,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1383,
+   "total_caught": 927,
+   "total_flops": 5,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "George",
+   "biggest_grinder_night_income": 654,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Daniel",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 21,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 26,
+    "rest": 29,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Ronald",
+     "money": 2307,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Teresa",
+     "money": 1749,
+     "rank": 5
+    },
+    "rest": {
+     "name": "Amanda",
+     "money": 1623,
+     "rank": 7
+    },
+    "play": {
+     "name": "Paul",
+     "money": 689,
+     "rank": 39
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 650,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2056,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.467,
+   "winner_skill_start": 0.533,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 19,
+   "total_mistakes": 206,
+   "total_mistake_cost": 9884,
+   "total_night_income": 7893,
+   "winning_margin": 205,
+   "winning_margin_pct": 9.96,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1598,
+   "total_caught": 1055,
+   "total_flops": 2,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Cheryl",
+   "biggest_grinder_night_income": 650,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Samuel",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 53,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 31,
+    "rest": 25,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Cheryl",
+     "money": 2056,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Patrick",
+     "money": 1625,
+     "rank": 4
+    },
+    "rest": {
+     "name": "Jeffrey",
+     "money": 1322,
+     "rank": 8
+    },
+    "play": {
+     "name": "Maria",
+     "money": 562,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Jonathan",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1719,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.347,
+   "winner_skill_start": 0.653,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 2,
+   "total_mistakes": 193,
+   "total_mistake_cost": 9551,
+   "total_night_income": 9142,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.51,
+   "lead_changes": 20,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1577,
+   "total_caught": 1001,
+   "total_flops": 3,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Christine",
+   "biggest_grinder_night_income": 616,
+   "biggest_grinder_rank": 4,
+   "most_mistakes": "Kevin",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 23,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 25,
+    "rest": 30,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Daniel",
+     "money": 1710,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Jonathan",
+     "money": 1719,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Jennifer",
+     "money": 1707,
+     "rank": 3
+    },
+    "play": {
+     "name": "Gary",
+     "money": 567,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Jennifer",
+   "winner_strategy": "scholar",
+   "winner_night_behavior": "rest",
+   "winner_alertness": 1.0,
+   "winner_mistakes": 0,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1857,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.105,
+   "winner_skill_start": 0.895,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 20,
+   "total_mistakes": 158,
+   "total_mistake_cost": 7983,
+   "total_night_income": 10387,
+   "winning_margin": 125,
+   "winning_margin_pct": 6.7,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1681,
+   "total_caught": 1108,
+   "total_flops": 3,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_grinder": "Joseph",
+   "biggest_grinder_night_income": 572,
+   "biggest_grinder_rank": 4,
+   "most_mistakes": "Melissa",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 35,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 18,
+    "rest": 36,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Ann",
+     "money": 1733,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Daniel",
+     "money": 1572,
+     "rank": 5
+    },
+    "rest": {
+     "name": "Jennifer",
+     "money": 1857,
+     "rank": 1
+    },
+    "play": {
+     "name": "Diane",
+     "money": 742,
+     "rank": 39
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Karen",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1823,
+   "winner_rep": 0.966,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.251,
+   "winner_skill_start": 0.749,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 7,
+   "total_mistakes": 191,
+   "total_mistake_cost": 9556,
+   "total_night_income": 8099,
+   "winning_margin": 38,
+   "winning_margin_pct": 2.06,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1390,
+   "total_caught": 899,
+   "total_flops": 4,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Benjamin",
+   "biggest_grinder_night_income": 646,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Kevin",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 55,
+   "behavior_counts": {
+    "work": 18,
+    "learn": 26,
+    "rest": 35,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Benjamin",
+     "money": 1668,
+     "rank": 5
+    },
+    "learn": {
+     "name": "Karen",
+     "money": 1823,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Jessica",
+     "money": 1678,
+     "rank": 3
+    },
+    "play": {
+     "name": "Kathryn",
+     "money": 408,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1890,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.201,
+   "winner_skill_start": 0.799,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 23,
+   "total_mistakes": 193,
+   "total_mistake_cost": 9676,
+   "total_night_income": 9625,
+   "winning_margin": 60,
+   "winning_margin_pct": 3.16,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1544,
+   "total_caught": 996,
+   "total_flops": 6,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "James",
+   "biggest_grinder_night_income": 608,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "William",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 19,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 26,
+    "rest": 29,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Lisa",
+     "money": 1830,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Elizabeth",
+     "money": 1890,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Thomas",
+     "money": 1138,
+     "rank": 16
+    },
+    "play": {
+     "name": "Joyce",
+     "money": 673,
+     "rank": 48
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1872,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.212,
+   "winner_skill_start": 0.788,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 28,
+   "total_mistakes": 180,
+   "total_mistake_cost": 8927,
+   "total_night_income": 9449,
+   "winning_margin": 79,
+   "winning_margin_pct": 4.23,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1546,
+   "total_caught": 979,
+   "total_flops": 5,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Linda",
+   "biggest_grinder_night_income": 617,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Rebecca",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 47,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 24,
+    "rest": 35,
+    "play": 17
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Linda",
+     "money": 1766,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Dorothy",
+     "money": 1872,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Lauren",
+     "money": 1649,
+     "rank": 4
+    },
+    "play": {
+     "name": "Sarah",
+     "money": 400,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "Teresa",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1795,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.31,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.204,
+   "winner_skill_start": 0.796,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 11,
+   "total_mistakes": 246,
+   "total_mistake_cost": 12417,
+   "total_night_income": 11307,
+   "winning_margin": 225,
+   "winning_margin_pct": 12.51,
+   "lead_changes": 25,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 7,
+   "total_lies": 1423,
+   "total_caught": 1004,
+   "total_flops": 5,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "Scott",
+   "biggest_grinder_night_income": 632,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Kimberly",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 71,
+   "behavior_counts": {
+    "work": 25,
+    "learn": 27,
+    "rest": 26,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Scott",
+     "money": 1571,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Teresa",
+     "money": 1795,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Barbara",
+     "money": 1160,
+     "rank": 18
+    },
+    "play": {
+     "name": "Gary",
+     "money": 897,
+     "rank": 31
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "James",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 622,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2199,
+   "winner_rep": 0.905,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.48,
+   "winner_skill_start": 0.52,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 20,
+   "total_mistakes": 167,
+   "total_mistake_cost": 8453,
+   "total_night_income": 10223,
+   "winning_margin": 354,
+   "winning_margin_pct": 16.11,
+   "lead_changes": 27,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1549,
+   "total_caught": 1028,
+   "total_flops": 7,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Eric",
+   "biggest_grinder_night_income": 663,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Charles",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 82,
+   "behavior_counts": {
+    "work": 25,
+    "learn": 17,
+    "rest": 32,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "James",
+     "money": 2199,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Tyler",
+     "money": 1845,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Heather",
+     "money": 1120,
+     "rank": 16
+    },
+    "play": {
+     "name": "Sarah",
+     "money": 559,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1811,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.245,
+   "winner_skill_start": 0.755,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 26,
+   "total_mistakes": 159,
+   "total_mistake_cost": 7586,
+   "total_night_income": 8106,
+   "winning_margin": 163,
+   "winning_margin_pct": 9.02,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1389,
+   "total_caught": 921,
+   "total_flops": 7,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Diane",
+   "biggest_grinder_night_income": 643,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Ryan",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 67,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 20,
+    "rest": 37,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Diane",
+     "money": 1647,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Scott",
+     "money": 1811,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Debra",
+     "money": 1344,
+     "rank": 8
+    },
+    "play": {
+     "name": "Jennifer",
+     "money": 460,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Jennifer",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2124,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.09,
+   "winner_skill_start": 0.91,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 28,
+   "total_mistakes": 170,
+   "total_mistake_cost": 8178,
+   "total_night_income": 10293,
+   "winning_margin": 176,
+   "winning_margin_pct": 8.29,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1595,
+   "total_caught": 992,
+   "total_flops": 5,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Nicholas",
+   "biggest_grinder_night_income": 637,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Aaron",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 43,
+   "behavior_counts": {
+    "work": 26,
+    "learn": 17,
+    "rest": 25,
+    "play": 32
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Alexander",
+     "money": 1948,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Jennifer",
+     "money": 2124,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Anthony",
+     "money": 1300,
+     "rank": 8
+    },
+    "play": {
+     "name": "Kelly",
+     "money": 663,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Larry",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 581,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2000,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.9,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.613,
+   "winner_skill_start": 0.387,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 6,
+   "total_mistakes": 139,
+   "total_mistake_cost": 6463,
+   "total_night_income": 6383,
+   "winning_margin": 77,
+   "winning_margin_pct": 3.87,
+   "lead_changes": 27,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 6,
+   "total_lies": 1758,
+   "total_caught": 1174,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Victoria",
+   "biggest_grinder_night_income": 637,
+   "biggest_grinder_rank": 4,
+   "most_mistakes": "Jerry",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 45,
+   "behavior_counts": {
+    "work": 14,
+    "learn": 19,
+    "rest": 32,
+    "play": 35
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Larry",
+     "money": 2000,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Benjamin",
+     "money": 1637,
+     "rank": 5
+    },
+    "rest": {
+     "name": "Samuel",
+     "money": 1295,
+     "rank": 9
+    },
+    "play": {
+     "name": "Steven",
+     "money": 730,
+     "rank": 30
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 643,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2356,
+   "winner_rep": 0.926,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.89,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.17,
+   "winner_skill_gain": 0.464,
+   "winner_skill_start": 0.536,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 26,
+   "total_mistakes": 179,
+   "total_mistake_cost": 9075,
+   "total_night_income": 7605,
+   "winning_margin": 279,
+   "winning_margin_pct": 11.85,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1662,
+   "total_caught": 1078,
+   "total_flops": 2,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Justin",
+   "biggest_grinder_night_income": 643,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "George",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 44,
+   "behavior_counts": {
+    "work": 18,
+    "learn": 27,
+    "rest": 23,
+    "play": 32
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Justin",
+     "money": 2356,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Jennifer",
+     "money": 2077,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Ronald",
+     "money": 1306,
+     "rank": 8
+    },
+    "play": {
+     "name": "Martha",
+     "money": 770,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1572,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.79,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.304,
+   "winner_skill_start": 0.696,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 16,
+   "total_mistakes": 163,
+   "total_mistake_cost": 8240,
+   "total_night_income": 7819,
+   "winning_margin": 79,
+   "winning_margin_pct": 5.0,
+   "lead_changes": 20,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1468,
+   "total_caught": 921,
+   "total_flops": 4,
+   "total_bankrupt": 18,
+   "total_deaths": 0,
+   "total_out": 18,
+   "biggest_grinder": "Christine",
+   "biggest_grinder_night_income": 567,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Linda",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 7,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 17,
+    "rest": 31,
+    "play": 31
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Christine",
+     "money": 1494,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Nancy",
+     "money": 1572,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Richard",
+     "money": 1189,
+     "rank": 8
+    },
+    "play": {
+     "name": "Deborah",
+     "money": 724,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Ashley",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 643,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2012,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.87,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.515,
+   "winner_skill_start": 0.485,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 18,
+   "total_mistakes": 143,
+   "total_mistake_cost": 7111,
+   "total_night_income": 7553,
+   "winning_margin": 217,
+   "winning_margin_pct": 10.78,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1652,
+   "total_caught": 1038,
+   "total_flops": 10,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Ashley",
+   "biggest_grinder_night_income": 643,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Elizabeth",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 7,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 16,
+    "rest": 34,
+    "play": 31
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Ashley",
+     "money": 2012,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Benjamin",
+     "money": 1795,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Justin",
+     "money": 1241,
+     "rank": 8
+    },
+    "play": {
+     "name": "Ryan",
+     "money": 997,
+     "rank": 21
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "Tyler",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1739,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.383,
+   "winner_skill_start": 0.617,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 5,
+   "total_mistakes": 177,
+   "total_mistake_cost": 8769,
+   "total_night_income": 4561,
+   "winning_margin": 102,
+   "winning_margin_pct": 5.87,
+   "lead_changes": 23,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 6,
+   "total_lies": 1618,
+   "total_caught": 1034,
+   "total_flops": 5,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Nicholas",
+   "biggest_grinder_night_income": 571,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Paul",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 70,
+   "behavior_counts": {
+    "work": 13,
+    "learn": 27,
+    "rest": 33,
+    "play": 27
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Nicholas",
+     "money": 1402,
+     "rank": 7
+    },
+    "learn": {
+     "name": "Tyler",
+     "money": 1739,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Gary",
+     "money": 1585,
+     "rank": 3
+    },
+    "play": {
+     "name": "Dorothy",
+     "money": 682,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Ann",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 600,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2060,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.647,
+   "winner_skill_start": 0.353,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 12,
+   "total_mistakes": 157,
+   "total_mistake_cost": 7591,
+   "total_night_income": 9916,
+   "winning_margin": 148,
+   "winning_margin_pct": 7.2,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1824,
+   "total_caught": 1215,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Ann",
+   "biggest_grinder_night_income": 600,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Jack",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 27,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 18,
+    "rest": 30,
+    "play": 29
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Ann",
+     "money": 2060,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Diane",
+     "money": 1651,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Jacqueline",
+     "money": 1385,
+     "rank": 6
+    },
+    "play": {
+     "name": "Richard",
+     "money": 646,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1792,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 27,
+   "total_mistakes": 192,
+   "total_mistake_cost": 9547,
+   "total_night_income": 9678,
+   "winning_margin": 137,
+   "winning_margin_pct": 7.64,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1548,
+   "total_caught": 982,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Kelly",
+   "biggest_grinder_night_income": 615,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Jonathan",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 44,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 24,
+    "rest": 25,
+    "play": 27
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Kelly",
+     "money": 1655,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Raymond",
+     "money": 1792,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Brian",
+     "money": 1365,
+     "rank": 9
+    },
+    "play": {
+     "name": "Debra",
+     "money": 831,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "Frank",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 622,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2207,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.458,
+   "winner_skill_start": 0.542,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 25,
+   "total_mistakes": 155,
+   "total_mistake_cost": 7522,
+   "total_night_income": 8906,
+   "winning_margin": 254,
+   "winning_margin_pct": 11.5,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1310,
+   "total_caught": 873,
+   "total_flops": 4,
+   "total_bankrupt": 16,
+   "total_deaths": 0,
+   "total_out": 16,
+   "biggest_grinder": "Frank",
+   "biggest_grinder_night_income": 622,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Debra",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 42,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 17,
+    "rest": 33,
+    "play": 27
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Frank",
+     "money": 2207,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Ann",
+     "money": 1485,
+     "rank": 7
+    },
+    "rest": {
+     "name": "Joshua",
+     "money": 1614,
+     "rank": 4
+    },
+    "play": {
+     "name": "Gloria",
+     "money": 504,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Thomas",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1670,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.411,
+   "winner_skill_start": 0.589,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 2,
+   "total_mistakes": 160,
+   "total_mistake_cost": 8238,
+   "total_night_income": 5402,
+   "winning_margin": 28,
+   "winning_margin_pct": 1.7,
+   "lead_changes": 26,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 4,
+   "total_lies": 1475,
+   "total_caught": 950,
+   "total_flops": 7,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "Samuel",
+   "biggest_grinder_night_income": 567,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Lauren",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 44,
+   "behavior_counts": {
+    "work": 15,
+    "learn": 26,
+    "rest": 30,
+    "play": 29
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Samuel",
+     "money": 1507,
+     "rank": 5
+    },
+    "learn": {
+     "name": "Thomas",
+     "money": 1670,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Melissa",
+     "money": 1329,
+     "rank": 7
+    },
+    "play": {
+     "name": "Robert",
+     "money": 609,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 573,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2037,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.93,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.618,
+   "winner_skill_start": 0.382,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 21,
+   "total_mistakes": 152,
+   "total_mistake_cost": 7538,
+   "total_night_income": 6123,
+   "winning_margin": 144,
+   "winning_margin_pct": 7.04,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1756,
+   "total_caught": 1179,
+   "total_flops": 13,
+   "total_bankrupt": 17,
+   "total_deaths": 0,
+   "total_out": 17,
+   "biggest_grinder": "Nancy",
+   "biggest_grinder_night_income": 573,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "William",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 39,
+   "behavior_counts": {
+    "work": 17,
+    "learn": 24,
+    "rest": 29,
+    "play": 30
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Nancy",
+     "money": 2037,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Debra",
+     "money": 1519,
+     "rank": 5
+    },
+    "rest": {
+     "name": "Lisa",
+     "money": 1545,
+     "rank": 4
+    },
+    "play": {
+     "name": "Paul",
+     "money": 423,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1994,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.033,
+   "winner_skill_start": 0.967,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 23,
+   "total_mistakes": 160,
+   "total_mistake_cost": 8053,
+   "total_night_income": 9790,
+   "winning_margin": 154,
+   "winning_margin_pct": 7.72,
+   "lead_changes": 22,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1422,
+   "total_caught": 909,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Alexander",
+   "biggest_grinder_night_income": 605,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Martha",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 42,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 18,
+    "rest": 33,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Dennis",
+     "money": 1840,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Nancy",
+     "money": 1994,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Stephanie",
+     "money": 1215,
+     "rank": 12
+    },
+    "play": {
+     "name": "Ronald",
+     "money": 682,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Kevin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 547,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1787,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.577,
+   "winner_skill_start": 0.423,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 7,
+   "total_mistakes": 192,
+   "total_mistake_cost": 9468,
+   "total_night_income": 9903,
+   "winning_margin": 50,
+   "winning_margin_pct": 2.82,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1545,
+   "total_caught": 975,
+   "total_flops": 4,
+   "total_bankrupt": 18,
+   "total_deaths": 0,
+   "total_out": 18,
+   "biggest_grinder": "Nancy",
+   "biggest_grinder_night_income": 639,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Andrew",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 11,
+   "behavior_counts": {
+    "work": 25,
+    "learn": 20,
+    "rest": 26,
+    "play": 29
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Kevin",
+     "money": 1787,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Tyler",
+     "money": 1672,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Alexander",
+     "money": 1409,
+     "rank": 7
+    },
+    "play": {
+     "name": "Benjamin",
+     "money": 713,
+     "rank": 34
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Rebecca",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1862,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.004,
+   "winner_skill_start": 0.996,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 4,
+   "total_mistakes": 172,
+   "total_mistake_cost": 8907,
+   "total_night_income": 8103,
+   "winning_margin": 118,
+   "winning_margin_pct": 6.31,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1641,
+   "total_caught": 1024,
+   "total_flops": 6,
+   "total_bankrupt": 17,
+   "total_deaths": 0,
+   "total_out": 17,
+   "biggest_grinder": "Richard",
+   "biggest_grinder_night_income": 625,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Jessica",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 9,
+   "behavior_counts": {
+    "work": 22,
+    "learn": 21,
+    "rest": 25,
+    "play": 32
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Richard",
+     "money": 1634,
+     "rank": 5
+    },
+    "learn": {
+     "name": "Rebecca",
+     "money": 1862,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Aaron",
+     "money": 974,
+     "rank": 18
+    },
+    "play": {
+     "name": "Catherine",
+     "money": 1010,
+     "rank": 17
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1906,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 27,
+   "total_mistakes": 150,
+   "total_mistake_cost": 7469,
+   "total_night_income": 8574,
+   "winning_margin": 38,
+   "winning_margin_pct": 1.98,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1555,
+   "total_caught": 999,
+   "total_flops": 4,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Teresa",
+   "biggest_grinder_night_income": 644,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Cheryl",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 23,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 21,
+    "rest": 34,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Kimberly",
+     "money": 1653,
+     "rank": 4
+    },
+    "learn": {
+     "name": "Stephen",
+     "money": 1906,
+     "rank": 1
+    },
+    "rest": {
+     "name": "James",
+     "money": 1665,
+     "rank": 3
+    },
+    "play": {
+     "name": "Kelly",
+     "money": 566,
+     "rank": 53
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 609,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1968,
+   "winner_rep": 0.911,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.458,
+   "winner_skill_start": 0.542,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 10,
+   "winner_days_led_money": 20,
+   "total_mistakes": 170,
+   "total_mistake_cost": 8614,
+   "total_night_income": 11650,
+   "winning_margin": 5,
+   "winning_margin_pct": 0.24,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 2,
+   "total_lies": 1453,
+   "total_caught": 970,
+   "total_flops": 4,
+   "total_bankrupt": 18,
+   "total_deaths": 0,
+   "total_out": 18,
+   "biggest_grinder": "Nancy",
+   "biggest_grinder_night_income": 610,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Kevin",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 44,
+   "behavior_counts": {
+    "work": 27,
+    "learn": 13,
+    "rest": 27,
+    "play": 33
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Justin",
+     "money": 1968,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Rebecca",
+     "money": 1509,
+     "rank": 6
+    },
+    "rest": {
+     "name": "Susan",
+     "money": 1628,
+     "rank": 4
+    },
+    "play": {
+     "name": "Donald",
+     "money": 876,
+     "rank": 25
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Ashley",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1801,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.041,
+   "winner_skill_start": 0.959,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 26,
+   "total_mistakes": 184,
+   "total_mistake_cost": 8979,
+   "total_night_income": 11708,
+   "winning_margin": 106,
+   "winning_margin_pct": 5.91,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1496,
+   "total_caught": 1014,
+   "total_flops": 5,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Janet",
+   "biggest_grinder_night_income": 624,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Daniel",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 77,
+   "behavior_counts": {
+    "work": 30,
+    "learn": 13,
+    "rest": 35,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Janet",
+     "money": 1675,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Ashley",
+     "money": 1801,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Matthew",
+     "money": 1185,
+     "rank": 12
+    },
+    "play": {
+     "name": "Robert",
+     "money": 628,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 577,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1860,
+   "winner_rep": 0.986,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.543,
+   "winner_skill_start": 0.457,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 1,
+   "total_mistakes": 163,
+   "total_mistake_cost": 8345,
+   "total_night_income": 8385,
+   "winning_margin": 4,
+   "winning_margin_pct": 0.22,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1362,
+   "total_caught": 837,
+   "total_flops": 1,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Debra",
+   "biggest_grinder_night_income": 592,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Raymond",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 53,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 21,
+    "rest": 35,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Stephen",
+     "money": 1860,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Matthew",
+     "money": 1856,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Maria",
+     "money": 1531,
+     "rank": 5
+    },
+    "play": {
+     "name": "Amanda",
+     "money": 427,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Olivia",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1855,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.213,
+   "winner_skill_start": 0.787,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 28,
+   "total_mistakes": 183,
+   "total_mistake_cost": 9560,
+   "total_night_income": 8735,
+   "winning_margin": 357,
+   "winning_margin_pct": 19.24,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1396,
+   "total_caught": 901,
+   "total_flops": 7,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "William",
+   "biggest_grinder_night_income": 614,
+   "biggest_grinder_rank": 8,
+   "most_mistakes": "George",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 57,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 24,
+    "rest": 32,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Sarah",
+     "money": 1498,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Olivia",
+     "money": 1855,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Hannah",
+     "money": 1135,
+     "rank": 19
+    },
+    "play": {
+     "name": "Stephen",
+     "money": 1375,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Susan",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 547,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1748,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.91,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.81,
+   "winner_skill_start": 0.19,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 4,
+   "total_mistakes": 171,
+   "total_mistake_cost": 8999,
+   "total_night_income": 6844,
+   "winning_margin": 97,
+   "winning_margin_pct": 5.57,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1460,
+   "total_caught": 936,
+   "total_flops": 2,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Ryan",
+   "biggest_grinder_night_income": 583,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Samuel",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 53,
+   "behavior_counts": {
+    "work": 18,
+    "learn": 24,
+    "rest": 28,
+    "play": 30
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Susan",
+     "money": 1748,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Karen",
+     "money": 1651,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Scott",
+     "money": 1389,
+     "rank": 8
+    },
+    "play": {
+     "name": "Linda",
+     "money": 1504,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 627,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2052,
+   "winner_rep": 0.958,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.559,
+   "winner_skill_start": 0.441,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 11,
+   "total_mistakes": 184,
+   "total_mistake_cost": 8648,
+   "total_night_income": 9894,
+   "winning_margin": 311,
+   "winning_margin_pct": 15.16,
+   "lead_changes": 28,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1688,
+   "total_caught": 1065,
+   "total_flops": 5,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Sarah",
+   "biggest_grinder_night_income": 627,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Christine",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 14,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 21,
+    "rest": 23,
+    "play": 33
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Sarah",
+     "money": 2052,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Mary",
+     "money": 1657,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Teresa",
+     "money": 1504,
+     "rank": 6
+    },
+    "play": {
+     "name": "Joyce",
+     "money": 1133,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Andrew",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1890,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.77,
+   "winner_skill_gain": 0.113,
+   "winner_skill_start": 0.887,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 25,
+   "total_mistakes": 166,
+   "total_mistake_cost": 8230,
+   "total_night_income": 10358,
+   "winning_margin": 203,
+   "winning_margin_pct": 10.74,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1487,
+   "total_caught": 979,
+   "total_flops": 3,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Jacob",
+   "biggest_grinder_night_income": 591,
+   "biggest_grinder_rank": 8,
+   "most_mistakes": "Gregory",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 38,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 27,
+    "rest": 30,
+    "play": 20
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Thomas",
+     "money": 1603,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Andrew",
+     "money": 1890,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Jacqueline",
+     "money": 1389,
+     "rank": 12
+    },
+    "play": {
+     "name": "Olivia",
+     "money": 564,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "Nicholas",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1807,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 16,
+   "total_mistakes": 147,
+   "total_mistake_cost": 7385,
+   "total_night_income": 8016,
+   "winning_margin": 272,
+   "winning_margin_pct": 15.06,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1595,
+   "total_caught": 1039,
+   "total_flops": 9,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Stephanie",
+   "biggest_grinder_night_income": 597,
+   "biggest_grinder_rank": 4,
+   "most_mistakes": "Janet",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 35,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 22,
+    "rest": 33,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Stephanie",
+     "money": 1515,
+     "rank": 4
+    },
+    "learn": {
+     "name": "Nicholas",
+     "money": 1807,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Amanda",
+     "money": 1518,
+     "rank": 3
+    },
+    "play": {
+     "name": "Maria",
+     "money": 633,
+     "rank": 47
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Kathryn",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 586,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1605,
+   "winner_rep": 0.807,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.467,
+   "winner_skill_start": 0.533,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 6,
+   "winner_days_led_money": 12,
+   "total_mistakes": 156,
+   "total_mistake_cost": 8129,
+   "total_night_income": 8576,
+   "winning_margin": 76,
+   "winning_margin_pct": 4.72,
+   "lead_changes": 28,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1305,
+   "total_caught": 846,
+   "total_flops": 2,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Robert",
+   "biggest_grinder_night_income": 608,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Janet",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 38,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 18,
+    "rest": 37,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Kathryn",
+     "money": 1605,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Kenneth",
+     "money": 1341,
+     "rank": 9
+    },
+    "rest": {
+     "name": "Karen",
+     "money": 1481,
+     "rank": 4
+    },
+    "play": {
+     "name": "Ryan",
+     "money": 591,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1817,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.223,
+   "winner_skill_start": 0.777,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 6,
+   "total_mistakes": 180,
+   "total_mistake_cost": 8703,
+   "total_night_income": 7015,
+   "winning_margin": 104,
+   "winning_margin_pct": 5.73,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1642,
+   "total_caught": 1070,
+   "total_flops": 5,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Mary",
+   "biggest_grinder_night_income": 617,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Michael",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 52,
+   "behavior_counts": {
+    "work": 17,
+    "learn": 24,
+    "rest": 34,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Eric",
+     "money": 1698,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Kimberly",
+     "money": 1817,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Jack",
+     "money": 1407,
+     "rank": 7
+    },
+    "play": {
+     "name": "Alexander",
+     "money": 549,
+     "rank": 49
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 647,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1739,
+   "winner_rep": 0.592,
+   "winner_lies_told": 8,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.524,
+   "winner_skill_start": 0.476,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 11,
+   "winner_days_led_money": 14,
+   "total_mistakes": 151,
+   "total_mistake_cost": 7336,
+   "total_night_income": 7947,
+   "winning_margin": 52,
+   "winning_margin_pct": 3.01,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1414,
+   "total_caught": 942,
+   "total_flops": 12,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Tyler",
+   "biggest_grinder_night_income": 647,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Lauren",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 50,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 19,
+    "rest": 35,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Tyler",
+     "money": 1739,
+     "rank": 1
+    },
+    "learn": {
+     "name": "George",
+     "money": 1687,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Raymond",
+     "money": 1104,
+     "rank": 17
+    },
+    "play": {
+     "name": "Robert",
+     "money": 706,
+     "rank": 35
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "Teresa",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 606,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2215,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.529,
+   "winner_skill_start": 0.471,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 22,
+   "total_mistakes": 156,
+   "total_mistake_cost": 7649,
+   "total_night_income": 9064,
+   "winning_margin": 293,
+   "winning_margin_pct": 13.21,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1438,
+   "total_caught": 942,
+   "total_flops": 8,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Teresa",
+   "biggest_grinder_night_income": 606,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Michael",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 20,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 19,
+    "rest": 36,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Teresa",
+     "money": 2215,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Joshua",
+     "money": 1500,
+     "rank": 6
+    },
+    "rest": {
+     "name": "Alexander",
+     "money": 1662,
+     "rank": 4
+    },
+    "play": {
+     "name": "Hannah",
+     "money": 1036,
+     "rank": 16
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Michael",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 649,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1976,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.539,
+   "winner_skill_start": 0.461,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 18,
+   "total_mistakes": 198,
+   "total_mistake_cost": 10397,
+   "total_night_income": 7574,
+   "winning_margin": 120,
+   "winning_margin_pct": 6.07,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1365,
+   "total_caught": 916,
+   "total_flops": 0,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Michael",
+   "biggest_grinder_night_income": 649,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Ashley",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 15,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 30,
+    "rest": 33,
+    "play": 18
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Michael",
+     "money": 1976,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Robert",
+     "money": 1518,
+     "rank": 5
+    },
+    "rest": {
+     "name": "Barbara",
+     "money": 1341,
+     "rank": 8
+    },
+    "play": {
+     "name": "Richard",
+     "money": 1307,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Kathryn",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2095,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 24,
+   "total_mistakes": 131,
+   "total_mistake_cost": 6721,
+   "total_night_income": 5003,
+   "winning_margin": 421,
+   "winning_margin_pct": 20.12,
+   "lead_changes": 18,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1524,
+   "total_caught": 990,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Benjamin",
+   "biggest_grinder_night_income": 666,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Patricia",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 19,
+   "behavior_counts": {
+    "work": 10,
+    "learn": 19,
+    "rest": 47,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Benjamin",
+     "money": 1673,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Kathryn",
+     "money": 2095,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Michelle",
+     "money": 1386,
+     "rank": 7
+    },
+    "play": {
+     "name": "Jennifer",
+     "money": 617,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Charles",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1973,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.009,
+   "winner_skill_start": 0.991,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 20,
+   "total_mistakes": 184,
+   "total_mistake_cost": 8852,
+   "total_night_income": 8251,
+   "winning_margin": 111,
+   "winning_margin_pct": 5.65,
+   "lead_changes": 23,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1681,
+   "total_caught": 1095,
+   "total_flops": 9,
+   "total_bankrupt": 19,
+   "total_deaths": 0,
+   "total_out": 19,
+   "biggest_grinder": "Jacqueline",
+   "biggest_grinder_night_income": 575,
+   "biggest_grinder_rank": 14,
+   "most_mistakes": "Debra",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 42,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 21,
+    "rest": 25,
+    "play": 35
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Melissa",
+     "money": 1861,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Charles",
+     "money": 1973,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Kenneth",
+     "money": 1631,
+     "rank": 4
+    },
+    "play": {
+     "name": "Victoria",
+     "money": 959,
+     "rank": 28
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Diane",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 521,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1703,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.503,
+   "winner_skill_start": 0.497,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 5,
+   "total_mistakes": 167,
+   "total_mistake_cost": 8371,
+   "total_night_income": 7758,
+   "winning_margin": 126,
+   "winning_margin_pct": 7.41,
+   "lead_changes": 23,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1486,
+   "total_caught": 925,
+   "total_flops": 8,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_grinder": "Stephen",
+   "biggest_grinder_night_income": 599,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Heather",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 34,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 22,
+    "rest": 37,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Diane",
+     "money": 1703,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Robert",
+     "money": 1363,
+     "rank": 9
+    },
+    "rest": {
+     "name": "Julie",
+     "money": 1561,
+     "rank": 3
+    },
+    "play": {
+     "name": "Kathryn",
+     "money": 722,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Jerry",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1916,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.072,
+   "winner_skill_start": 0.928,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 18,
+   "total_mistakes": 176,
+   "total_mistake_cost": 8720,
+   "total_night_income": 8559,
+   "winning_margin": 197,
+   "winning_margin_pct": 10.3,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1422,
+   "total_caught": 936,
+   "total_flops": 6,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Sarah",
+   "biggest_grinder_night_income": 615,
+   "biggest_grinder_rank": 4,
+   "most_mistakes": "Barbara",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 22,
+   "behavior_counts": {
+    "work": 22,
+    "learn": 20,
+    "rest": 39,
+    "play": 19
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Timothy",
+     "money": 1719,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Jerry",
+     "money": 1916,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Cheryl",
+     "money": 1568,
+     "rank": 3
+    },
+    "play": {
+     "name": "Linda",
+     "money": 830,
+     "rank": 29
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 651,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1884,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.46,
+   "winner_skill_start": 0.54,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 6,
+   "total_mistakes": 206,
+   "total_mistake_cost": 10433,
+   "total_night_income": 7993,
+   "winning_margin": 23,
+   "winning_margin_pct": 1.22,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1384,
+   "total_caught": 846,
+   "total_flops": 4,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_grinder": "Elizabeth",
+   "biggest_grinder_night_income": 651,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Deborah",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 62,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 33,
+    "rest": 27,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Elizabeth",
+     "money": 1884,
+     "rank": 1
+    },
+    "learn": {
+     "name": "William",
+     "money": 1861,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Jacqueline",
+     "money": 1262,
+     "rank": 9
+    },
+    "play": {
+     "name": "Frank",
+     "money": 702,
+     "rank": 47
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1935,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.094,
+   "winner_skill_start": 0.906,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 28,
+   "total_mistakes": 108,
+   "total_mistake_cost": 5510,
+   "total_night_income": 5800,
+   "winning_margin": 346,
+   "winning_margin_pct": 17.86,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1337,
+   "total_caught": 891,
+   "total_flops": 3,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Dorothy",
+   "biggest_grinder_night_income": 580,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Mary",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 50,
+   "behavior_counts": {
+    "work": 13,
+    "learn": 16,
+    "rest": 45,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Dorothy",
+     "money": 1579,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Jennifer",
+     "money": 1935,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Nancy",
+     "money": 1346,
+     "rank": 7
+    },
+    "play": {
+     "name": "Patrick",
+     "money": 896,
+     "rank": 29
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Jack",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 612,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2170,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.539,
+   "winner_skill_start": 0.461,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 13,
+   "total_mistakes": 154,
+   "total_mistake_cost": 7578,
+   "total_night_income": 9452,
+   "winning_margin": 165,
+   "winning_margin_pct": 7.61,
+   "lead_changes": 23,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 3,
+   "total_lies": 1601,
+   "total_caught": 1064,
+   "total_flops": 3,
+   "total_bankrupt": 16,
+   "total_deaths": 0,
+   "total_out": 16,
+   "biggest_grinder": "Jack",
+   "biggest_grinder_night_income": 612,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Joseph",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 40,
+   "behavior_counts": {
+    "work": 22,
+    "learn": 18,
+    "rest": 25,
+    "play": 35
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Jack",
+     "money": 2170,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Mary",
+     "money": 2005,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Paul",
+     "money": 1774,
+     "rank": 3
+    },
+    "play": {
+     "name": "Anthony",
+     "money": 1089,
+     "rank": 18
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "Joseph",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1856,
+   "winner_rep": 0.906,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.052,
+   "winner_skill_start": 0.948,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 30,
+   "winner_days_led_money": 28,
+   "total_mistakes": 184,
+   "total_mistake_cost": 9010,
+   "total_night_income": 10028,
+   "winning_margin": 70,
+   "winning_margin_pct": 3.75,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1808,
+   "total_caught": 1171,
+   "total_flops": 6,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Joyce",
+   "biggest_grinder_night_income": 622,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Nancy",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 52,
+   "behavior_counts": {
+    "work": 26,
+    "learn": 19,
+    "rest": 27,
+    "play": 28
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Joyce",
+     "money": 1787,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Joseph",
+     "money": 1856,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Anthony",
+     "money": 1558,
+     "rank": 4
+    },
+    "play": {
+     "name": "Raymond",
+     "money": 707,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Hannah",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1768,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.4,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.266,
+   "winner_skill_start": 0.734,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 16,
+   "total_mistakes": 206,
+   "total_mistake_cost": 10704,
+   "total_night_income": 12620,
+   "winning_margin": 13,
+   "winning_margin_pct": 0.73,
+   "lead_changes": 23,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1305,
+   "total_caught": 870,
+   "total_flops": 2,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Kevin",
+   "biggest_grinder_night_income": 595,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Jennifer",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 5,
+   "behavior_counts": {
+    "work": 30,
+    "learn": 22,
+    "rest": 25,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Teresa",
+     "money": 1720,
+     "rank": 4
+    },
+    "learn": {
+     "name": "Hannah",
+     "money": 1768,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Sandra",
+     "money": 1721,
+     "rank": 3
+    },
+    "play": {
+     "name": "Steven",
+     "money": 587,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Maria",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 642,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1728,
+   "winner_rep": 0.642,
+   "winner_lies_told": 8,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.454,
+   "winner_skill_start": 0.546,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 19,
+   "total_mistakes": 151,
+   "total_mistake_cost": 7636,
+   "total_night_income": 9330,
+   "winning_margin": 32,
+   "winning_margin_pct": 1.85,
+   "lead_changes": 19,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1246,
+   "total_caught": 871,
+   "total_flops": 11,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Tyler",
+   "biggest_grinder_night_income": 646,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Mark",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 46,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 20,
+    "rest": 34,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Maria",
+     "money": 1728,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Deborah",
+     "money": 1565,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Hannah",
+     "money": 1419,
+     "rank": 10
+    },
+    "play": {
+     "name": "Kelly",
+     "money": 638,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 600,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1866,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.466,
+   "winner_skill_start": 0.534,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 21,
+   "total_mistakes": 171,
+   "total_mistake_cost": 9015,
+   "total_night_income": 10291,
+   "winning_margin": 116,
+   "winning_margin_pct": 6.23,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1486,
+   "total_caught": 919,
+   "total_flops": 2,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "Deborah",
+   "biggest_grinder_night_income": 601,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Jeffrey",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 56,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 22,
+    "rest": 24,
+    "play": 30
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Dorothy",
+     "money": 1866,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Nicholas",
+     "money": 1515,
+     "rank": 5
+    },
+    "rest": {
+     "name": "Janet",
+     "money": 1397,
+     "rank": 9
+    },
+    "play": {
+     "name": "Tyler",
+     "money": 657,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1920,
+   "winner_rep": 0.926,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.028,
+   "winner_skill_start": 0.972,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 20,
+   "total_mistakes": 202,
+   "total_mistake_cost": 10198,
+   "total_night_income": 8839,
+   "winning_margin": 190,
+   "winning_margin_pct": 9.91,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1504,
+   "total_caught": 1010,
+   "total_flops": 3,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Brandon",
+   "biggest_grinder_night_income": 645,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Heather",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 19,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 27,
+    "rest": 28,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Mary",
+     "money": 1599,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Cheryl",
+     "money": 1920,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Scott",
+     "money": 1367,
+     "rank": 8
+    },
+    "play": {
+     "name": "Janet",
+     "money": 526,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1793,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.242,
+   "winner_skill_start": 0.758,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 25,
+   "total_mistakes": 192,
+   "total_mistake_cost": 9791,
+   "total_night_income": 6142,
+   "winning_margin": 121,
+   "winning_margin_pct": 6.73,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1288,
+   "total_caught": 862,
+   "total_flops": 6,
+   "total_bankrupt": 18,
+   "total_deaths": 0,
+   "total_out": 18,
+   "biggest_grinder": "Michael",
+   "biggest_grinder_night_income": 651,
+   "biggest_grinder_rank": 4,
+   "most_mistakes": "Mark",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 40,
+   "behavior_counts": {
+    "work": 16,
+    "learn": 30,
+    "rest": 27,
+    "play": 27
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Jack",
+     "money": 1552,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Linda",
+     "money": 1793,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Julie",
+     "money": 1364,
+     "rank": 7
+    },
+    "play": {
+     "name": "Jennifer",
+     "money": 1193,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Jerry",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1919,
+   "winner_rep": 0.958,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.136,
+   "winner_skill_start": 0.864,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 26,
+   "total_mistakes": 169,
+   "total_mistake_cost": 8780,
+   "total_night_income": 8141,
+   "winning_margin": 151,
+   "winning_margin_pct": 7.87,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1561,
+   "total_caught": 982,
+   "total_flops": 8,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Patricia",
+   "biggest_grinder_night_income": 614,
+   "biggest_grinder_rank": 9,
+   "most_mistakes": "Patricia",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 9,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 23,
+    "rest": 36,
+    "play": 20
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Anthony",
+     "money": 1507,
+     "rank": 6
+    },
+    "learn": {
+     "name": "Jerry",
+     "money": 1919,
+     "rank": 1
+    },
+    "rest": {
+     "name": "George",
+     "money": 1646,
+     "rank": 3
+    },
+    "play": {
+     "name": "Betty",
+     "money": 630,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 606,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2050,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.496,
+   "winner_skill_start": 0.504,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 12,
+   "winner_days_led_money": 24,
+   "total_mistakes": 161,
+   "total_mistake_cost": 8062,
+   "total_night_income": 5109,
+   "winning_margin": 159,
+   "winning_margin_pct": 7.73,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1368,
+   "total_caught": 897,
+   "total_flops": 4,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Justin",
+   "biggest_grinder_night_income": 606,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Michael",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 45,
+   "behavior_counts": {
+    "work": 12,
+    "learn": 28,
+    "rest": 39,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Justin",
+     "money": 2050,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Rachel",
+     "money": 1589,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Diane",
+     "money": 1202,
+     "rank": 12
+    },
+    "play": {
+     "name": "Paul",
+     "money": 682,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 510,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1820,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.453,
+   "winner_skill_start": 0.547,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 19,
+   "total_mistakes": 173,
+   "total_mistake_cost": 8198,
+   "total_night_income": 5964,
+   "winning_margin": 96,
+   "winning_margin_pct": 5.28,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1555,
+   "total_caught": 1044,
+   "total_flops": 4,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Matthew",
+   "biggest_grinder_night_income": 564,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Janet",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 80,
+   "behavior_counts": {
+    "work": 16,
+    "learn": 26,
+    "rest": 35,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Cheryl",
+     "money": 1820,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Jeffrey",
+     "money": 1724,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Benjamin",
+     "money": 1513,
+     "rank": 4
+    },
+    "play": {
+     "name": "Nancy",
+     "money": 1194,
+     "rank": 10
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 622,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1833,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.586,
+   "winner_skill_start": 0.414,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 10,
+   "total_mistakes": 195,
+   "total_mistake_cost": 9687,
+   "total_night_income": 10225,
+   "winning_margin": 159,
+   "winning_margin_pct": 8.69,
+   "lead_changes": 29,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1582,
+   "total_caught": 1017,
+   "total_flops": 3,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "Daniel",
+   "biggest_grinder_night_income": 622,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Robert",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 51,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 27,
+    "rest": 26,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Daniel",
+     "money": 1833,
+     "rank": 1
+    },
+    "learn": {
+     "name": "William",
+     "money": 1674,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Jerry",
+     "money": 1271,
+     "rank": 18
+    },
+    "play": {
+     "name": "Jessica",
+     "money": 638,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2038,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.058,
+   "winner_skill_start": 0.942,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 27,
+   "total_mistakes": 248,
+   "total_mistake_cost": 12305,
+   "total_night_income": 11680,
+   "winning_margin": 327,
+   "winning_margin_pct": 16.04,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1505,
+   "total_caught": 1011,
+   "total_flops": 1,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_grinder": "Victoria",
+   "biggest_grinder_night_income": 651,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "John",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 40,
+   "behavior_counts": {
+    "work": 27,
+    "learn": 28,
+    "rest": 29,
+    "play": 16
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Robert",
+     "money": 1711,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Kenneth",
+     "money": 2038,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Sarah",
+     "money": 1633,
+     "rank": 4
+    },
+    "play": {
+     "name": "Heather",
+     "money": 476,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 537,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1809,
+   "winner_rep": 0.935,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.21,
+   "winner_skill_gain": 0.564,
+   "winner_skill_start": 0.436,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 6,
+   "total_mistakes": 181,
+   "total_mistake_cost": 9236,
+   "total_night_income": 9213,
+   "winning_margin": 20,
+   "winning_margin_pct": 1.13,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1813,
+   "total_caught": 1142,
+   "total_flops": 5,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Jerry",
+   "biggest_grinder_night_income": 595,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Ryan",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 36,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 23,
+    "rest": 29,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Linda",
+     "money": 1809,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Hannah",
+     "money": 1590,
+     "rank": 4
+    },
+    "rest": {
+     "name": "Cheryl",
+     "money": 1716,
+     "rank": 3
+    },
+    "play": {
+     "name": "Daniel",
+     "money": 1192,
+     "rank": 14
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1906,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.91,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.418,
+   "winner_skill_start": 0.582,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 23,
+   "total_mistakes": 181,
+   "total_mistake_cost": 9149,
+   "total_night_income": 7707,
+   "winning_margin": 349,
+   "winning_margin_pct": 18.33,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1492,
+   "total_caught": 927,
+   "total_flops": 6,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Dorothy",
+   "biggest_grinder_night_income": 602,
+   "biggest_grinder_rank": 10,
+   "most_mistakes": "Emily",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 57,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 24,
+    "rest": 34,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Maria",
+     "money": 1493,
+     "rank": 5
+    },
+    "learn": {
+     "name": "Justin",
+     "money": 1906,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Edward",
+     "money": 1545,
+     "rank": 3
+    },
+    "play": {
+     "name": "Julie",
+     "money": 508,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Cheryl",
+   "winner_strategy": "scholar",
+   "winner_night_behavior": "rest",
+   "winner_alertness": 1.0,
+   "winner_mistakes": 0,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1718,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.92,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.029,
+   "winner_skill_start": 0.971,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 22,
+   "total_mistakes": 205,
+   "total_mistake_cost": 10341,
+   "total_night_income": 7563,
+   "winning_margin": 94,
+   "winning_margin_pct": 5.45,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1284,
+   "total_caught": 807,
+   "total_flops": 0,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Kelly",
+   "biggest_grinder_night_income": 526,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Michael",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 60,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 25,
+    "rest": 25,
+    "play": 29
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Janet",
+     "money": 1575,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Jonathan",
+     "money": 1624,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Cheryl",
+     "money": 1718,
+     "rank": 1
+    },
+    "play": {
+     "name": "Victoria",
+     "money": 747,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Amanda",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 548,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2045,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.483,
+   "winner_skill_start": 0.517,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 16,
+   "total_mistakes": 213,
+   "total_mistake_cost": 10649,
+   "total_night_income": 9517,
+   "winning_margin": 326,
+   "winning_margin_pct": 15.92,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1756,
+   "total_caught": 1160,
+   "total_flops": 1,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_grinder": "Joseph",
+   "biggest_grinder_night_income": 659,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Susan",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 63,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 32,
+    "rest": 29,
+    "play": 16
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Amanda",
+     "money": 2045,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Karen",
+     "money": 1517,
+     "rank": 9
+    },
+    "rest": {
+     "name": "Barbara",
+     "money": 1719,
+     "rank": 2
+    },
+    "play": {
+     "name": "Patrick",
+     "money": 517,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Timothy",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1941,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.165,
+   "winner_skill_start": 0.835,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 21,
+   "total_mistakes": 183,
+   "total_mistake_cost": 9512,
+   "total_night_income": 10695,
+   "winning_margin": 314,
+   "winning_margin_pct": 16.17,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1339,
+   "total_caught": 879,
+   "total_flops": 1,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Edward",
+   "biggest_grinder_night_income": 604,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Raymond",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 33,
+   "behavior_counts": {
+    "work": 28,
+    "learn": 18,
+    "rest": 34,
+    "play": 20
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Edward",
+     "money": 1593,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Timothy",
+     "money": 1941,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Melissa",
+     "money": 1462,
+     "rank": 7
+    },
+    "play": {
+     "name": "Donald",
+     "money": 1046,
+     "rank": 21
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Gary",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 616,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1766,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.604,
+   "winner_skill_start": 0.396,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 2,
+   "total_mistakes": 180,
+   "total_mistake_cost": 8770,
+   "total_night_income": 9486,
+   "winning_margin": 61,
+   "winning_margin_pct": 3.48,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1348,
+   "total_caught": 858,
+   "total_flops": 5,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "John",
+   "biggest_grinder_night_income": 630,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Catherine",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 32,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 26,
+    "rest": 28,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Gary",
+     "money": 1766,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Nancy",
+     "money": 1692,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Joseph",
+     "money": 1528,
+     "rank": 6
+    },
+    "play": {
+     "name": "Kathryn",
+     "money": 651,
+     "rank": 49
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Donald",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1831,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.313,
+   "winner_skill_start": 0.687,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 27,
+   "total_mistakes": 158,
+   "total_mistake_cost": 7967,
+   "total_night_income": 7485,
+   "winning_margin": 142,
+   "winning_margin_pct": 7.75,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1488,
+   "total_caught": 974,
+   "total_flops": 3,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Victoria",
+   "biggest_grinder_night_income": 584,
+   "biggest_grinder_rank": 8,
+   "most_mistakes": "Scott",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 44,
+   "behavior_counts": {
+    "work": 18,
+    "learn": 20,
+    "rest": 37,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Gary",
+     "money": 1645,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Donald",
+     "money": 1831,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Teresa",
+     "money": 1440,
+     "rank": 4
+    },
+    "play": {
+     "name": "Jacob",
+     "money": 809,
+     "rank": 31
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Catherine",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 588,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1812,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.25,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.607,
+   "winner_skill_start": 0.393,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 11,
+   "winner_days_led_money": 5,
+   "total_mistakes": 208,
+   "total_mistake_cost": 10217,
+   "total_night_income": 10378,
+   "winning_margin": 137,
+   "winning_margin_pct": 7.55,
+   "lead_changes": 25,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 5,
+   "total_lies": 1524,
+   "total_caught": 1022,
+   "total_flops": 5,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Ann",
+   "biggest_grinder_night_income": 611,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Deborah",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 25,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 22,
+    "rest": 32,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Catherine",
+     "money": 1812,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Sarah",
+     "money": 1629,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Jack",
+     "money": 1675,
+     "rank": 2
+    },
+    "play": {
+     "name": "Daniel",
+     "money": 457,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Nicholas",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 648,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1731,
+   "winner_rep": 0.199,
+   "winner_lies_told": 11,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.477,
+   "winner_skill_start": 0.523,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 1,
+   "winner_days_led_money": 9,
+   "total_mistakes": 202,
+   "total_mistake_cost": 9868,
+   "total_night_income": 10953,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.53,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1503,
+   "total_caught": 990,
+   "total_flops": 4,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Michael",
+   "biggest_grinder_night_income": 654,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Barbara",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 63,
+   "behavior_counts": {
+    "work": 26,
+    "learn": 26,
+    "rest": 28,
+    "play": 20
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Nicholas",
+     "money": 1731,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Steven",
+     "money": 1712,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Diane",
+     "money": 1572,
+     "rank": 6
+    },
+    "play": {
+     "name": "George",
+     "money": 382,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1896,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.802,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 21,
+   "total_mistakes": 176,
+   "total_mistake_cost": 9091,
+   "total_night_income": 11263,
+   "winning_margin": 10,
+   "winning_margin_pct": 0.51,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1703,
+   "total_caught": 1078,
+   "total_flops": 3,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Amanda",
+   "biggest_grinder_night_income": 587,
+   "biggest_grinder_rank": 11,
+   "most_mistakes": "Maria",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 57,
+   "behavior_counts": {
+    "work": 30,
+    "learn": 19,
+    "rest": 27,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Janet",
+     "money": 1487,
+     "rank": 4
+    },
+    "learn": {
+     "name": "Stephanie",
+     "money": 1896,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Dennis",
+     "money": 1134,
+     "rank": 16
+    },
+    "play": {
+     "name": "Daniel",
+     "money": 1350,
+     "rank": 7
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1801,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.36,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.75,
+   "winner_skill_gain": 0.252,
+   "winner_skill_start": 0.748,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 24,
+   "total_mistakes": 192,
+   "total_mistake_cost": 9707,
+   "total_night_income": 10854,
+   "winning_margin": 79,
+   "winning_margin_pct": 4.41,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1164,
+   "total_caught": 779,
+   "total_flops": 3,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Frank",
+   "biggest_grinder_night_income": 613,
+   "biggest_grinder_rank": 10,
+   "most_mistakes": "Andrew",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 44,
+   "behavior_counts": {
+    "work": 27,
+    "learn": 21,
+    "rest": 35,
+    "play": 17
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Gloria",
+     "money": 1722,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Kenneth",
+     "money": 1801,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Margaret",
+     "money": 1437,
+     "rank": 8
+    },
+    "play": {
+     "name": "Teresa",
+     "money": 367,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Sandra",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 585,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1885,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.697,
+   "winner_skill_start": 0.303,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 6,
+   "total_mistakes": 149,
+   "total_mistake_cost": 7235,
+   "total_night_income": 7157,
+   "winning_margin": 129,
+   "winning_margin_pct": 6.83,
+   "lead_changes": 27,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 6,
+   "total_lies": 1600,
+   "total_caught": 1012,
+   "total_flops": 1,
+   "total_bankrupt": 17,
+   "total_deaths": 0,
+   "total_out": 17,
+   "biggest_grinder": "Janet",
+   "biggest_grinder_night_income": 599,
+   "biggest_grinder_rank": 8,
+   "most_mistakes": "Daniel",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 31,
+   "behavior_counts": {
+    "work": 18,
+    "learn": 22,
+    "rest": 31,
+    "play": 29
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Sandra",
+     "money": 1885,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Kenneth",
+     "money": 1757,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Sarah",
+     "money": 1302,
+     "rank": 9
+    },
+    "play": {
+     "name": "Donald",
+     "money": 686,
+     "rank": 33
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1888,
+   "winner_rep": 0.939,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.74,
+   "winner_skill_gain": 0.13,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 21,
+   "total_mistakes": 151,
+   "total_mistake_cost": 7368,
+   "total_night_income": 9788,
+   "winning_margin": 133,
+   "winning_margin_pct": 7.03,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1308,
+   "total_caught": 857,
+   "total_flops": 2,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Aaron",
+   "biggest_grinder_night_income": 645,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Michelle",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 40,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 22,
+    "rest": 37,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Stephanie",
+     "money": 1755,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Steven",
+     "money": 1888,
+     "rank": 1
+    },
+    "rest": {
+     "name": "William",
+     "money": 1558,
+     "rank": 5
+    },
+    "play": {
+     "name": "Alexander",
+     "money": 546,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1628,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.166,
+   "winner_skill_start": 0.834,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 15,
+   "total_mistakes": 182,
+   "total_mistake_cost": 8827,
+   "total_night_income": 8557,
+   "winning_margin": 24,
+   "winning_margin_pct": 1.45,
+   "lead_changes": 23,
+   "money_lead_changes": 11,
+   "distinct_money_leaders": 5,
+   "total_lies": 1361,
+   "total_caught": 915,
+   "total_flops": 4,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Donald",
+   "biggest_grinder_night_income": 590,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Melissa",
+   "most_mistakes_count": 11,
+   "most_mistakes_rank": 59,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 23,
+    "rest": 33,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Donald",
+     "money": 1483,
+     "rank": 6
+    },
+    "learn": {
+     "name": "Scott",
+     "money": 1628,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Elizabeth",
+     "money": 1267,
+     "rank": 9
+    },
+    "play": {
+     "name": "Lisa",
+     "money": 460,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 632,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2202,
+   "winner_rep": 0.926,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.515,
+   "winner_skill_start": 0.485,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 22,
+   "total_mistakes": 161,
+   "total_mistake_cost": 8055,
+   "total_night_income": 7744,
+   "winning_margin": 415,
+   "winning_margin_pct": 18.87,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1371,
+   "total_caught": 897,
+   "total_flops": 7,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Mark",
+   "biggest_grinder_night_income": 632,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Thomas",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 39,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 24,
+    "rest": 34,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Mark",
+     "money": 2202,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Christine",
+     "money": 1786,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Janet",
+     "money": 1629,
+     "rank": 5
+    },
+    "play": {
+     "name": "Kathryn",
+     "money": 1102,
+     "rank": 15
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Melissa",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2013,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.303,
+   "winner_skill_start": 0.697,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 8,
+   "total_mistakes": 179,
+   "total_mistake_cost": 9271,
+   "total_night_income": 7891,
+   "winning_margin": 126,
+   "winning_margin_pct": 6.25,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1731,
+   "total_caught": 1147,
+   "total_flops": 1,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Victoria",
+   "biggest_grinder_night_income": 574,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Joshua",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 49,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 24,
+    "rest": 28,
+    "play": 27
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Michelle",
+     "money": 1461,
+     "rank": 5
+    },
+    "learn": {
+     "name": "Melissa",
+     "money": 2013,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Hannah",
+     "money": 1418,
+     "rank": 7
+    },
+    "play": {
+     "name": "Dorothy",
+     "money": 397,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1808,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.345,
+   "winner_skill_start": 0.655,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 3,
+   "total_mistakes": 159,
+   "total_mistake_cost": 7838,
+   "total_night_income": 7676,
+   "winning_margin": 18,
+   "winning_margin_pct": 0.99,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1369,
+   "total_caught": 903,
+   "total_flops": 5,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Ann",
+   "biggest_grinder_night_income": 576,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Anthony",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 54,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 23,
+    "rest": 38,
+    "play": 20
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Carolyn",
+     "money": 1790,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Robert",
+     "money": 1808,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Michelle",
+     "money": 1518,
+     "rank": 6
+    },
+    "play": {
+     "name": "Linda",
+     "money": 442,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Mary",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1800,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.76,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.24,
+   "winner_skill_gain": 0.038,
+   "winner_skill_start": 0.962,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 27,
+   "total_mistakes": 137,
+   "total_mistake_cost": 6615,
+   "total_night_income": 5826,
+   "winning_margin": 143,
+   "winning_margin_pct": 7.97,
+   "lead_changes": 20,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1726,
+   "total_caught": 1001,
+   "total_flops": 11,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "Christine",
+   "biggest_grinder_night_income": 544,
+   "biggest_grinder_rank": 10,
+   "most_mistakes": "Gregory",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 15,
+   "behavior_counts": {
+    "work": 16,
+    "learn": 17,
+    "rest": 32,
+    "play": 35
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Kathryn",
+     "money": 1564,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Mary",
+     "money": 1800,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Rebecca",
+     "money": 1563,
+     "rank": 4
+    },
+    "play": {
+     "name": "Betty",
+     "money": 693,
+     "rank": 30
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 0,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1809,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.282,
+   "winner_skill_start": 0.718,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 22,
+   "total_mistakes": 146,
+   "total_mistake_cost": 7297,
+   "total_night_income": 4595,
+   "winning_margin": 305,
+   "winning_margin_pct": 16.86,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1527,
+   "total_caught": 965,
+   "total_flops": 1,
+   "total_bankrupt": 16,
+   "total_deaths": 0,
+   "total_out": 16,
+   "biggest_grinder": "David",
+   "biggest_grinder_night_income": 630,
+   "biggest_grinder_rank": 8,
+   "most_mistakes": "David",
+   "most_mistakes_count": 11,
+   "most_mistakes_rank": 8,
+   "behavior_counts": {
+    "work": 13,
+    "learn": 23,
+    "rest": 31,
+    "play": 33
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Eric",
+     "money": 1374,
+     "rank": 5
+    },
+    "learn": {
+     "name": "Benjamin",
+     "money": 1809,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Anthony",
+     "money": 1398,
+     "rank": 3
+    },
+    "play": {
+     "name": "Kevin",
+     "money": 1062,
+     "rank": 13
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Dennis",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1970,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.99,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.165,
+   "winner_skill_start": 0.835,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 28,
+   "total_mistakes": 171,
+   "total_mistake_cost": 8429,
+   "total_night_income": 8847,
+   "winning_margin": 68,
+   "winning_margin_pct": 3.48,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1447,
+   "total_caught": 974,
+   "total_flops": 5,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "James",
+   "biggest_grinder_night_income": 647,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Joshua",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 7,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 21,
+    "rest": 36,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "James",
+     "money": 1787,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Dennis",
+     "money": 1970,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Melissa",
+     "money": 1344,
+     "rank": 10
+    },
+    "play": {
+     "name": "Kevin",
+     "money": 761,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 648,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2185,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.463,
+   "winner_skill_start": 0.537,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 29,
+   "total_mistakes": 200,
+   "total_mistake_cost": 9445,
+   "total_night_income": 11155,
+   "winning_margin": 543,
+   "winning_margin_pct": 24.87,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1292,
+   "total_caught": 837,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Stephanie",
+   "biggest_grinder_night_income": 648,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Mark",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 31,
+   "behavior_counts": {
+    "work": 25,
+    "learn": 27,
+    "rest": 25,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Stephanie",
+     "money": 2185,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Mary",
+     "money": 1518,
+     "rank": 4
+    },
+    "rest": {
+     "name": "Michelle",
+     "money": 1452,
+     "rank": 9
+    },
+    "play": {
+     "name": "Timothy",
+     "money": 640,
+     "rank": 47
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Joshua",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 595,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2073,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.501,
+   "winner_skill_start": 0.499,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 20,
+   "total_mistakes": 165,
+   "total_mistake_cost": 8140,
+   "total_night_income": 7495,
+   "winning_margin": 400,
+   "winning_margin_pct": 19.32,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1462,
+   "total_caught": 934,
+   "total_flops": 4,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_grinder": "Joshua",
+   "biggest_grinder_night_income": 595,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Michael",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 90,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 20,
+    "rest": 36,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Joshua",
+     "money": 2073,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Ann",
+     "money": 1673,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Emily",
+     "money": 1586,
+     "rank": 3
+    },
+    "play": {
+     "name": "Richard",
+     "money": 368,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Steven",
+   "winner_strategy": "scholar",
+   "winner_night_behavior": "rest",
+   "winner_alertness": 1.0,
+   "winner_mistakes": 0,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1777,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.026,
+   "winner_skill_start": 0.974,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 22,
+   "total_mistakes": 183,
+   "total_mistake_cost": 8961,
+   "total_night_income": 9112,
+   "winning_margin": 51,
+   "winning_margin_pct": 2.87,
+   "lead_changes": 22,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1502,
+   "total_caught": 987,
+   "total_flops": 2,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Olivia",
+   "biggest_grinder_night_income": 603,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Charles",
+   "most_mistakes_count": 11,
+   "most_mistakes_rank": 18,
+   "behavior_counts": {
+    "work": 21,
+    "learn": 24,
+    "rest": 30,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Jonathan",
+     "money": 1619,
+     "rank": 4
+    },
+    "learn": {
+     "name": "Jessica",
+     "money": 1726,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Steven",
+     "money": 1777,
+     "rank": 1
+    },
+    "play": {
+     "name": "Ronald",
+     "money": 564,
+     "rank": 53
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1850,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.015,
+   "winner_skill_start": 0.985,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 30,
+   "winner_days_led_money": 22,
+   "total_mistakes": 138,
+   "total_mistake_cost": 6738,
+   "total_night_income": 5840,
+   "winning_margin": 114,
+   "winning_margin_pct": 6.15,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1739,
+   "total_caught": 1186,
+   "total_flops": 0,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_grinder": "Melissa",
+   "biggest_grinder_night_income": 599,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Donald",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 56,
+   "behavior_counts": {
+    "work": 12,
+    "learn": 26,
+    "rest": 31,
+    "play": 31
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Melissa",
+     "money": 1620,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Cheryl",
+     "money": 1850,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Jessica",
+     "money": 1334,
+     "rank": 7
+    },
+    "play": {
+     "name": "Rachel",
+     "money": 770,
+     "rank": 44
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Jerry",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 625,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2203,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.473,
+   "winner_skill_start": 0.527,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 22,
+   "total_mistakes": 178,
+   "total_mistake_cost": 8684,
+   "total_night_income": 7526,
+   "winning_margin": 404,
+   "winning_margin_pct": 18.36,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1634,
+   "total_caught": 1055,
+   "total_flops": 7,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Jerry",
+   "biggest_grinder_night_income": 625,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Olivia",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 13,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 23,
+    "rest": 36,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Jerry",
+     "money": 2203,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Donald",
+     "money": 1798,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Kenneth",
+     "money": 1339,
+     "rank": 5
+    },
+    "play": {
+     "name": "Lisa",
+     "money": 298,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Julie",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 5,
+   "winner_night_income": 600,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1766,
+   "winner_rep": 0.931,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.628,
+   "winner_skill_start": 0.372,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 12,
+   "winner_days_led_money": 7,
+   "total_mistakes": 145,
+   "total_mistake_cost": 7151,
+   "total_night_income": 4764,
+   "winning_margin": 178,
+   "winning_margin_pct": 10.08,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1439,
+   "total_caught": 962,
+   "total_flops": 3,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_grinder": "Julie",
+   "biggest_grinder_night_income": 600,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Anthony",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 13,
+   "behavior_counts": {
+    "work": 14,
+    "learn": 20,
+    "rest": 41,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Julie",
+     "money": 1766,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Heather",
+     "money": 1588,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Kimberly",
+     "money": 1304,
+     "rank": 8
+    },
+    "play": {
+     "name": "Christine",
+     "money": 650,
+     "rank": 40
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1760,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.274,
+   "winner_skill_start": 0.726,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 20,
+   "total_mistakes": 164,
+   "total_mistake_cost": 8126,
+   "total_night_income": 7698,
+   "winning_margin": 51,
+   "winning_margin_pct": 2.87,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1257,
+   "total_caught": 867,
+   "total_flops": 9,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "George",
+   "biggest_grinder_night_income": 617,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Steven",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 37,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 23,
+    "rest": 32,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Thomas",
+     "money": 1492,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Brian",
+     "money": 1760,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Joshua",
+     "money": 1307,
+     "rank": 8
+    },
+    "play": {
+     "name": "Martha",
+     "money": 717,
+     "rank": 43
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 0,
+   "winner_night_income": 547,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1816,
+   "winner_rep": 0.966,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.19,
+   "winner_skill_gain": 0.578,
+   "winner_skill_start": 0.422,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 6,
+   "total_mistakes": 178,
+   "total_mistake_cost": 8990,
+   "total_night_income": 13393,
+   "winning_margin": 154,
+   "winning_margin_pct": 8.49,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1807,
+   "total_caught": 1086,
+   "total_flops": 10,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_grinder": "Kenneth",
+   "biggest_grinder_night_income": 581,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Amanda",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 56,
+   "behavior_counts": {
+    "work": 33,
+    "learn": 13,
+    "rest": 30,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Kimberly",
+     "money": 1816,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Ronald",
+     "money": 1058,
+     "rank": 19
+    },
+    "rest": {
+     "name": "Donald",
+     "money": 1662,
+     "rank": 2
+    },
+    "play": {
+     "name": "Richard",
+     "money": 719,
+     "rank": 36
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Lauren",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 621,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1905,
+   "winner_rep": 0.745,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.498,
+   "winner_skill_start": 0.502,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 21,
+   "total_mistakes": 188,
+   "total_mistake_cost": 9084,
+   "total_night_income": 9807,
+   "winning_margin": 100,
+   "winning_margin_pct": 5.27,
+   "lead_changes": 22,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 4,
+   "total_lies": 1398,
+   "total_caught": 929,
+   "total_flops": 3,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_grinder": "Lauren",
+   "biggest_grinder_night_income": 621,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Sandra",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 51,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 28,
+    "rest": 32,
+    "play": 16
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Lauren",
+     "money": 1905,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Steven",
+     "money": 1805,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Tyler",
+     "money": 1746,
+     "rank": 3
+    },
+    "play": {
+     "name": "Brian",
+     "money": 389,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Michael",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1699,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.341,
+   "winner_skill_start": 0.659,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 23,
+   "total_mistakes": 183,
+   "total_mistake_cost": 9074,
+   "total_night_income": 6449,
+   "winning_margin": 158,
+   "winning_margin_pct": 9.28,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1236,
+   "total_caught": 862,
+   "total_flops": 3,
+   "total_bankrupt": 14,
+   "total_deaths": 0,
+   "total_out": 14,
+   "biggest_grinder": "Victoria",
+   "biggest_grinder_night_income": 601,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Diane",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 27,
+   "behavior_counts": {
+    "work": 15,
+    "learn": 25,
+    "rest": 34,
+    "play": 26
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Carolyn",
+     "money": 1542,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Michael",
+     "money": 1699,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Sarah",
+     "money": 1496,
+     "rank": 3
+    },
+    "play": {
+     "name": "Deborah",
+     "money": 576,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1804,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.02,
+   "winner_skill_start": 0.98,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 11,
+   "total_mistakes": 155,
+   "total_mistake_cost": 7536,
+   "total_night_income": 11178,
+   "winning_margin": 118,
+   "winning_margin_pct": 6.56,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1444,
+   "total_caught": 899,
+   "total_flops": 5,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Kathryn",
+   "biggest_grinder_night_income": 613,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Michelle",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 20,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 17,
+    "rest": 36,
+    "play": 23
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Ryan",
+     "money": 1685,
+     "rank": 2
+    },
+    "learn": {
+     "name": "Stephanie",
+     "money": 1804,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Ann",
+     "money": 1477,
+     "rank": 8
+    },
+    "play": {
+     "name": "Scott",
+     "money": 693,
+     "rank": 45
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Dorothy",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1992,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.226,
+   "winner_skill_start": 0.774,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 23,
+   "total_mistakes": 228,
+   "total_mistake_cost": 11424,
+   "total_night_income": 11473,
+   "winning_margin": 191,
+   "winning_margin_pct": 9.6,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1513,
+   "total_caught": 984,
+   "total_flops": 5,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Kelly",
+   "biggest_grinder_night_income": 630,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Rebecca",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 73,
+   "behavior_counts": {
+    "work": 27,
+    "learn": 29,
+    "rest": 26,
+    "play": 18
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Diane",
+     "money": 1731,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Dorothy",
+     "money": 1992,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Donald",
+     "money": 1365,
+     "rank": 13
+    },
+    "play": {
+     "name": "Jacob",
+     "money": 1439,
+     "rank": 12
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 596,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1995,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.667,
+   "winner_skill_start": 0.333,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 6,
+   "total_mistakes": 190,
+   "total_mistake_cost": 9289,
+   "total_night_income": 8556,
+   "winning_margin": 208,
+   "winning_margin_pct": 10.44,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1307,
+   "total_caught": 842,
+   "total_flops": 5,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Stephanie",
+   "biggest_grinder_night_income": 613,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Martha",
+   "most_mistakes_count": 10,
+   "most_mistakes_rank": 48,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 24,
+    "rest": 34,
+    "play": 22
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Mark",
+     "money": 1995,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Joshua",
+     "money": 1706,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Ryan",
+     "money": 1787,
+     "rank": 2
+    },
+    "play": {
+     "name": "Julie",
+     "money": 622,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Lawrence",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 598,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1812,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.92,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.655,
+   "winner_skill_start": 0.345,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 7,
+   "total_mistakes": 167,
+   "total_mistake_cost": 8388,
+   "total_night_income": 8944,
+   "winning_margin": 98,
+   "winning_margin_pct": 5.38,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1716,
+   "total_caught": 1098,
+   "total_flops": 2,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Patrick",
+   "biggest_grinder_night_income": 630,
+   "biggest_grinder_rank": 3,
+   "most_mistakes": "Debra",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 54,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 17,
+    "rest": 35,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Lawrence",
+     "money": 1812,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Jeffrey",
+     "money": 1715,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Dorothy",
+     "money": 1520,
+     "rank": 6
+    },
+    "play": {
+     "name": "Gary",
+     "money": 536,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Nancy",
+   "winner_strategy": "gambler",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2063,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.022,
+   "winner_skill_start": 0.978,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 29,
+   "total_mistakes": 146,
+   "total_mistake_cost": 7518,
+   "total_night_income": 5592,
+   "winning_margin": 290,
+   "winning_margin_pct": 14.07,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1427,
+   "total_caught": 918,
+   "total_flops": 8,
+   "total_bankrupt": 17,
+   "total_deaths": 0,
+   "total_out": 17,
+   "biggest_grinder": "Rachel",
+   "biggest_grinder_night_income": 573,
+   "biggest_grinder_rank": 8,
+   "most_mistakes": "Melissa",
+   "most_mistakes_count": 7,
+   "most_mistakes_rank": 40,
+   "behavior_counts": {
+    "work": 14,
+    "learn": 23,
+    "rest": 32,
+    "play": 31
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Scott",
+     "money": 1732,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Nancy",
+     "money": 2063,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Brian",
+     "money": 1484,
+     "rank": 6
+    },
+    "play": {
+     "name": "George",
+     "money": 713,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Eric",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 7,
+   "winner_night_income": 655,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1986,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.525,
+   "winner_skill_start": 0.475,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 12,
+   "total_mistakes": 158,
+   "total_mistake_cost": 7770,
+   "total_night_income": 8081,
+   "winning_margin": 276,
+   "winning_margin_pct": 13.88,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1340,
+   "total_caught": 829,
+   "total_flops": 7,
+   "total_bankrupt": 16,
+   "total_deaths": 0,
+   "total_out": 16,
+   "biggest_grinder": "Eric",
+   "biggest_grinder_night_income": 655,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Elizabeth",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 51,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 17,
+    "rest": 33,
+    "play": 31
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Eric",
+     "money": 1986,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Benjamin",
+     "money": 1710,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Kenneth",
+     "money": 1226,
+     "rank": 14
+    },
+    "play": {
+     "name": "Samuel",
+     "money": 613,
+     "rank": 37
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "Donald",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 661,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1715,
+   "winner_rep": 0.367,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.464,
+   "winner_skill_start": 0.536,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 3,
+   "winner_days_led_money": 9,
+   "total_mistakes": 206,
+   "total_mistake_cost": 10356,
+   "total_night_income": 9535,
+   "winning_margin": 6,
+   "winning_margin_pct": 0.35,
+   "lead_changes": 24,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 5,
+   "total_lies": 1552,
+   "total_caught": 1011,
+   "total_flops": 6,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_grinder": "Donald",
+   "biggest_grinder_night_income": 661,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Jonathan",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 69,
+   "behavior_counts": {
+    "work": 24,
+    "learn": 24,
+    "rest": 28,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Donald",
+     "money": 1715,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Joshua",
+     "money": 1606,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Raymond",
+     "money": 1538,
+     "rank": 6
+    },
+    "play": {
+     "name": "Ann",
+     "money": 868,
+     "rank": 32
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Joshua",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "learn",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 2,
+   "winner_night_income": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2052,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.137,
+   "winner_skill_start": 0.863,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 33,
+   "winner_days_led_money": 27,
+   "total_mistakes": 164,
+   "total_mistake_cost": 8368,
+   "total_night_income": 7335,
+   "winning_margin": 242,
+   "winning_margin_pct": 11.8,
+   "lead_changes": 20,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1545,
+   "total_caught": 1012,
+   "total_flops": 8,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Cheryl",
+   "biggest_grinder_night_income": 554,
+   "biggest_grinder_rank": 6,
+   "most_mistakes": "Christine",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 45,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 22,
+    "rest": 27,
+    "play": 31
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Ryan",
+     "money": 1585,
+     "rank": 3
+    },
+    "learn": {
+     "name": "Joshua",
+     "money": 2052,
+     "rank": 1
+    },
+    "rest": {
+     "name": "Richard",
+     "money": 1496,
+     "rank": 5
+    },
+    "play": {
+     "name": "Ashley",
+     "money": 627,
+     "rank": 38
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 671,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1739,
+   "winner_rep": 0.17,
+   "winner_lies_told": 8,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.454,
+   "winner_skill_start": 0.546,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 9,
+   "winner_days_led_money": 16,
+   "total_mistakes": 146,
+   "total_mistake_cost": 7136,
+   "total_night_income": 8501,
+   "winning_margin": 107,
+   "winning_margin_pct": 6.13,
+   "lead_changes": 27,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1561,
+   "total_caught": 1017,
+   "total_flops": 3,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Stephen",
+   "biggest_grinder_night_income": 671,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Robert",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 58,
+   "behavior_counts": {
+    "work": 19,
+    "learn": 20,
+    "rest": 34,
+    "play": 27
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Stephen",
+     "money": 1739,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Victoria",
+     "money": 1633,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Rebecca",
+     "money": 1377,
+     "rank": 8
+    },
+    "play": {
+     "name": "Samuel",
+     "money": 753,
+     "rank": 40
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Brandon",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 606,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1933,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.595,
+   "winner_skill_start": 0.405,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 11,
+   "total_mistakes": 198,
+   "total_mistake_cost": 9976,
+   "total_night_income": 9482,
+   "winning_margin": 343,
+   "winning_margin_pct": 17.75,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1499,
+   "total_caught": 975,
+   "total_flops": 4,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_grinder": "Brandon",
+   "biggest_grinder_night_income": 606,
+   "biggest_grinder_rank": 1,
+   "most_mistakes": "Nancy",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 74,
+   "behavior_counts": {
+    "work": 25,
+    "learn": 21,
+    "rest": 30,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Brandon",
+     "money": 1933,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Larry",
+     "money": 1590,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Justin",
+     "money": 1375,
+     "rank": 7
+    },
+    "play": {
+     "name": "Cheryl",
+     "money": 614,
+     "rank": 49
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 6,
+   "winner_night_income": 607,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1750,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.81,
+   "winner_skill_gain": 0.585,
+   "winner_skill_start": 0.415,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 1,
+   "total_mistakes": 207,
+   "total_mistake_cost": 10486,
+   "total_night_income": 9920,
+   "winning_margin": 47,
+   "winning_margin_pct": 2.69,
+   "lead_changes": 27,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1294,
+   "total_caught": 855,
+   "total_flops": 2,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_grinder": "Linda",
+   "biggest_grinder_night_income": 620,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Cheryl",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 33,
+   "behavior_counts": {
+    "work": 22,
+    "learn": 30,
+    "rest": 27,
+    "play": 21
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Janet",
+     "money": 1750,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Jeffrey",
+     "money": 1703,
+     "rank": 2
+    },
+    "rest": {
+     "name": "Teresa",
+     "money": 1612,
+     "rank": 4
+    },
+    "play": {
+     "name": "Larry",
+     "money": 530,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 1,
+   "winner_night_income": 584,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1879,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.67,
+   "winner_skill_start": 0.33,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 6,
+   "total_mistakes": 207,
+   "total_mistake_cost": 10171,
+   "total_night_income": 13711,
+   "winning_margin": 78,
+   "winning_margin_pct": 4.18,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1353,
+   "total_caught": 818,
+   "total_flops": 7,
+   "total_bankrupt": 17,
+   "total_deaths": 0,
+   "total_out": 17,
+   "biggest_grinder": "Daniel",
+   "biggest_grinder_night_income": 630,
+   "biggest_grinder_rank": 5,
+   "most_mistakes": "Hannah",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 7,
+   "behavior_counts": {
+    "work": 31,
+    "learn": 19,
+    "rest": 25,
+    "play": 25
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Benjamin",
+     "money": 1879,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Catherine",
+     "money": 1641,
+     "rank": 3
+    },
+    "rest": {
+     "name": "William",
+     "money": 1160,
+     "rank": 17
+    },
+    "play": {
+     "name": "Matthew",
+     "money": 639,
+     "rank": 47
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 3,
+   "winner_night_income": 561,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1655,
+   "winner_rep": 0.988,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.457,
+   "winner_skill_start": 0.543,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 11,
+   "winner_days_led_money": 8,
+   "total_mistakes": 159,
+   "total_mistake_cost": 8093,
+   "total_night_income": 7716,
+   "winning_margin": 32,
+   "winning_margin_pct": 1.95,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1532,
+   "total_caught": 940,
+   "total_flops": 2,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Frank",
+   "biggest_grinder_night_income": 563,
+   "biggest_grinder_rank": 7,
+   "most_mistakes": "Martha",
+   "most_mistakes_count": 9,
+   "most_mistakes_rank": 32,
+   "behavior_counts": {
+    "work": 20,
+    "learn": 20,
+    "rest": 36,
+    "play": 24
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "Karen",
+     "money": 1655,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Jack",
+     "money": 1557,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Linda",
+     "money": 1556,
+     "rank": 4
+    },
+    "play": {
+     "name": "Samuel",
+     "money": 504,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "George",
+   "winner_strategy": "grinder",
+   "winner_night_behavior": "work",
+   "winner_alertness": 0.3,
+   "winner_mistakes": 4,
+   "winner_night_income": 537,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1708,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.767,
+   "winner_skill_start": 0.233,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 3,
+   "total_mistakes": 170,
+   "total_mistake_cost": 8599,
+   "total_night_income": 9297,
+   "winning_margin": 57,
+   "winning_margin_pct": 3.36,
+   "lead_changes": 28,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 6,
+   "total_lies": 1553,
+   "total_caught": 977,
+   "total_flops": 7,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_grinder": "Kelly",
+   "biggest_grinder_night_income": 579,
+   "biggest_grinder_rank": 2,
+   "most_mistakes": "Jack",
+   "most_mistakes_count": 8,
+   "most_mistakes_rank": 54,
+   "behavior_counts": {
+    "work": 23,
+    "learn": 22,
+    "rest": 27,
+    "play": 28
+   },
+   "best_by_behavior": {
+    "work": {
+     "name": "George",
+     "money": 1708,
+     "rank": 1
+    },
+    "learn": {
+     "name": "Frank",
+     "money": 1616,
+     "rank": 3
+    },
+    "rest": {
+     "name": "Tyler",
+     "money": 1282,
+     "rank": 6
+    },
+    "play": {
+     "name": "Stephen",
+     "money": 541,
+     "rank": 51
+    }
+   }
+  }
+ ]
+}
