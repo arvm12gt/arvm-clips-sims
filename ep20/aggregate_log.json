@@ -1,0 +1,6808 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed 316 not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 34,
+  "grit": 23,
+  "risk": 0,
+  "honesty": 34,
+  "luck": 9
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 10,
+  "schemer": 0,
+  "grinder": 37,
+  "scholar": 53,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_stance": {
+  "learner": 19,
+  "lender": 57,
+  "hoarder": 24,
+  "spender": 0
+ },
+ "stance_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "learner": 19,
+   "lender": 57,
+   "hoarder": 24,
+   "spender": 0
+  },
+  "median_best_finisher_money": {
+   "learner": 1274,
+   "lender": 1398,
+   "hoarder": 1250,
+   "spender": 217
+  },
+  "median_best_finisher_rank": {
+   "learner": 2.5,
+   "lender": 1.0,
+   "hoarder": 4.0,
+   "spender": 63.0
+  },
+  "median_best_finisher_rep": {
+   "learner": 1.0,
+   "lender": 1.0,
+   "hoarder": 0.868,
+   "spender": 0.04
+  }
+ },
+ "conversion": {
+  "best_stance_agent_won_runs": {
+   "learner": 19,
+   "lender": 57,
+   "hoarder": 24,
+   "spender": 0
+  },
+  "biggest_spender_won_runs": 0,
+  "median_winner_assets": 1254,
+  "median_winner_loans": 282,
+  "median_town_consumed": 8198,
+  "median_town_interest_earned": 770,
+  "median_town_defaults_lost": 1007,
+  "median_town_lessons_spent": 14936,
+  "median_winner_days_led_money": 15.5
+ },
+ "winner_learn": {
+  "median_winner_learn_per_day": 2.0,
+  "median_town_avg_learn_per_day": 1.1,
+  "winner_learned_more_than_town_avg_runs": 90
+ },
+ "winner_waste": {
+  "median_winner_waste_per_day": 0.0,
+  "median_town_avg_waste_per_day": 1.02,
+  "winner_wasted_less_than_town_avg_runs": 90
+ },
+ "winner_skill_gain": {
+  "median_winner_skill_gain": 0.155
+ },
+ "winner_reputation": {
+  "median_winner_rep": 1.0,
+  "distribution_buckets": {
+   ">=0.9": 93,
+   "0.7-0.9": 6,
+   "0.5-0.7": 1,
+   "<0.5": 0
+  }
+ },
+ "median_winning_margin": 72,
+ "median_winning_margin_pct": 5.01,
+ "winner_is_final_leader_runs": 17,
+ "median_lead_changes": 26.0,
+ "median_money_lead_changes": 3.0,
+ "median_winner_followers_peak": 20.0,
+ "median_bankrupt_per_town": 6.0,
+ "mean_lies_per_town": 1554,
+ "mean_caught_per_town": 1013,
+ "mean_flops_per_town": 3.8,
+ "mean_final_mean_rep": 0.299,
+ "mean_final_mean_skill": 0.755,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1648,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1648,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.701,
+   "winner_skill_start": 0.299,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 9,
+   "total_consumed": 7046,
+   "total_interest_earned": 798,
+   "total_defaults_lost": 1145,
+   "total_lessons_spent": 16986,
+   "winning_margin": 249,
+   "winning_margin_pct": 15.14,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1495,
+   "total_caught": 977,
+   "total_flops": 3,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Patricia",
+   "biggest_spender_consumed": 733,
+   "biggest_spender_rank": 67,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 16,
+    "hoarder": 24,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Teresa",
+     "money": 1247,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Amanda",
+     "money": 1399,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Scott",
+     "money": 1648,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Patricia",
+     "money": 215,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Carolyn",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1370,
+   "winner_loans": 0,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1370,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.772,
+   "winner_skill_start": 0.228,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 5,
+   "total_consumed": 7925,
+   "total_interest_earned": 741,
+   "total_defaults_lost": 913,
+   "total_lessons_spent": 18867,
+   "winning_margin": 134,
+   "winning_margin_pct": 9.76,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1791,
+   "total_caught": 1160,
+   "total_flops": 2,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Elizabeth",
+   "biggest_spender_consumed": 696,
+   "biggest_spender_rank": 67,
+   "stance_counts": {
+    "learner": 38,
+    "lender": 14,
+    "hoarder": 17,
+    "spender": 31
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Mark",
+     "money": 1236,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Jeffrey",
+     "money": 1206,
+     "rank": 5
+    },
+    "hoarder": {
+     "name": "Carolyn",
+     "money": 1370,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Elizabeth",
+     "money": 204,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Janice",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1209,
+   "winner_loans": 353,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1562,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.251,
+   "winner_skill_start": 0.749,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 17,
+   "total_consumed": 8342,
+   "total_interest_earned": 1033,
+   "total_defaults_lost": 1411,
+   "total_lessons_spent": 13966,
+   "winning_margin": 234,
+   "winning_margin_pct": 14.97,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1624,
+   "total_caught": 1035,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Kevin",
+   "biggest_spender_consumed": 943,
+   "biggest_spender_rank": 65,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 17,
+    "hoarder": 27,
+    "spender": 28
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jonathan",
+     "money": 1102,
+     "rank": 9
+    },
+    "lender": {
+     "name": "Janice",
+     "money": 1562,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Mark",
+     "money": 1312,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Kevin",
+     "money": 277,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Ann",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1540,
+   "winner_loans": 0,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1540,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.73,
+   "winner_skill_start": 0.27,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 1,
+   "total_consumed": 8705,
+   "total_interest_earned": 830,
+   "total_defaults_lost": 894,
+   "total_lessons_spent": 15201,
+   "winning_margin": 26,
+   "winning_margin_pct": 1.72,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1681,
+   "total_caught": 1137,
+   "total_flops": 2,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Kelly",
+   "biggest_spender_consumed": 729,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 12,
+    "hoarder": 28,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Joseph",
+     "money": 1128,
+     "rank": 7
+    },
+    "lender": {
+     "name": "Jennifer",
+     "money": 1514,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Ann",
+     "money": 1540,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Kelly",
+     "money": 214,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Melissa",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1280,
+   "winner_loans": 312,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1593,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.122,
+   "winner_skill_start": 0.878,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 28,
+   "total_consumed": 3793,
+   "total_interest_earned": 826,
+   "total_defaults_lost": 1100,
+   "total_lessons_spent": 19772,
+   "winning_margin": 186,
+   "winning_margin_pct": 11.68,
+   "lead_changes": 28,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1517,
+   "total_caught": 1000,
+   "total_flops": 1,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_spender": "Kathryn",
+   "biggest_spender_consumed": 464,
+   "biggest_spender_rank": 79,
+   "stance_counts": {
+    "learner": 39,
+    "lender": 14,
+    "hoarder": 30,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Betty",
+     "money": 1269,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Melissa",
+     "money": 1593,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Scott",
+     "money": 1172,
+     "rank": 8
+    },
+    "spender": {
+     "name": "Kathryn",
+     "money": 136,
+     "rank": 79
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "Lisa",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1630,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1630,
+   "winner_rep": 0.966,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.677,
+   "winner_skill_start": 0.323,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 12,
+   "total_consumed": 8826,
+   "total_interest_earned": 664,
+   "total_defaults_lost": 981,
+   "total_lessons_spent": 17939,
+   "winning_margin": 350,
+   "winning_margin_pct": 21.45,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1553,
+   "total_caught": 989,
+   "total_flops": 4,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Jerry",
+   "biggest_spender_consumed": 680,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 13,
+    "hoarder": 22,
+    "spender": 31
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Elizabeth",
+     "money": 1273,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Thomas",
+     "money": 963,
+     "rank": 15
+    },
+    "hoarder": {
+     "name": "Lisa",
+     "money": 1630,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Jerry",
+     "money": 199,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Stephanie",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1088,
+   "winner_loans": 282,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1370,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.119,
+   "winner_skill_start": 0.881,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 27,
+   "total_consumed": 8087,
+   "total_interest_earned": 703,
+   "total_defaults_lost": 1311,
+   "total_lessons_spent": 16403,
+   "winning_margin": 104,
+   "winning_margin_pct": 7.6,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1557,
+   "total_caught": 994,
+   "total_flops": 3,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Sandra",
+   "biggest_spender_consumed": 731,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 12,
+    "hoarder": 25,
+    "spender": 32
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Deborah",
+     "money": 1266,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Stephanie",
+     "money": 1370,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Kenneth",
+     "money": 1034,
+     "rank": 13
+    },
+    "spender": {
+     "name": "Sandra",
+     "money": 214,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "James",
+   "winner_strategy": "gambler",
+   "winner_stance": "learner",
+   "winner_assets": 1324,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1324,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.31,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.144,
+   "winner_skill_start": 0.856,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 5,
+   "total_consumed": 9094,
+   "total_interest_earned": 412,
+   "total_defaults_lost": 648,
+   "total_lessons_spent": 17883,
+   "winning_margin": 28,
+   "winning_margin_pct": 2.09,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1512,
+   "total_caught": 1065,
+   "total_flops": 4,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_spender": "Steven",
+   "biggest_spender_consumed": 1152,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 9,
+    "hoarder": 26,
+    "spender": 31
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "James",
+     "money": 1324,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Barbara",
+     "money": 978,
+     "rank": 11
+    },
+    "hoarder": {
+     "name": "Anthony",
+     "money": 1086,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Steven",
+     "money": 338,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1339,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1339,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.303,
+   "winner_skill_start": 0.697,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 16,
+   "total_consumed": 6870,
+   "total_interest_earned": 516,
+   "total_defaults_lost": 653,
+   "total_lessons_spent": 13839,
+   "winning_margin": 129,
+   "winning_margin_pct": 9.62,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1589,
+   "total_caught": 1026,
+   "total_flops": 6,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Ryan",
+   "biggest_spender_consumed": 662,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 27,
+    "lender": 12,
+    "hoarder": 33,
+    "spender": 28
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Tyler",
+     "money": 1339,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Mark",
+     "money": 1034,
+     "rank": 9
+    },
+    "hoarder": {
+     "name": "Michael",
+     "money": 1210,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Ryan",
+     "money": 194,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Debra",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1017,
+   "winner_loans": 238,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1255,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.19,
+   "winner_skill_start": 0.81,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 17,
+   "total_consumed": 9049,
+   "total_interest_earned": 925,
+   "total_defaults_lost": 1266,
+   "total_lessons_spent": 11833,
+   "winning_margin": 77,
+   "winning_margin_pct": 6.15,
+   "lead_changes": 21,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1418,
+   "total_caught": 945,
+   "total_flops": 5,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Frank",
+   "biggest_spender_consumed": 1049,
+   "biggest_spender_rank": 62,
+   "stance_counts": {
+    "learner": 23,
+    "lender": 19,
+    "hoarder": 28,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Scott",
+     "money": 1178,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Debra",
+     "money": 1255,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Kimberly",
+     "money": 950,
+     "rank": 11
+    },
+    "spender": {
+     "name": "Frank",
+     "money": 308,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Anthony",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1126,
+   "winner_loans": 339,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1465,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.273,
+   "winner_skill_start": 0.727,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 10,
+   "total_consumed": 10928,
+   "total_interest_earned": 789,
+   "total_defaults_lost": 836,
+   "total_lessons_spent": 13579,
+   "winning_margin": 110,
+   "winning_margin_pct": 7.52,
+   "lead_changes": 28,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1732,
+   "total_caught": 1068,
+   "total_flops": 8,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Kelly",
+   "biggest_spender_consumed": 675,
+   "biggest_spender_rank": 58,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 13,
+    "hoarder": 21,
+    "spender": 40
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jennifer",
+     "money": 1355,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Anthony",
+     "money": 1465,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Donald",
+     "money": 1235,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Kelly",
+     "money": 198,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Larry",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1285,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1285,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.613,
+   "winner_skill_start": 0.387,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 9,
+   "total_consumed": 8681,
+   "total_interest_earned": 822,
+   "total_defaults_lost": 1251,
+   "total_lessons_spent": 13242,
+   "winning_margin": 45,
+   "winning_margin_pct": 3.49,
+   "lead_changes": 22,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1845,
+   "total_caught": 1231,
+   "total_flops": 4,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Janet",
+   "biggest_spender_consumed": 653,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 16,
+    "hoarder": 23,
+    "spender": 35
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Larry",
+     "money": 1285,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Steven",
+     "money": 1178,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Samuel",
+     "money": 1042,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Janet",
+     "money": 192,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1351,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1351,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.696,
+   "winner_skill_start": 0.304,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 2,
+   "total_consumed": 5469,
+   "total_interest_earned": 988,
+   "total_defaults_lost": 1073,
+   "total_lessons_spent": 17671,
+   "winning_margin": 55,
+   "winning_margin_pct": 4.07,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1631,
+   "total_caught": 1089,
+   "total_flops": 7,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Sandra",
+   "biggest_spender_consumed": 511,
+   "biggest_spender_rank": 71,
+   "stance_counts": {
+    "learner": 35,
+    "lender": 21,
+    "hoarder": 21,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Richard",
+     "money": 1296,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Ronald",
+     "money": 1285,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Scott",
+     "money": 1351,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Sandra",
+     "money": 147,
+     "rank": 71
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1498,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1498,
+   "winner_rep": 0.971,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.78,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.25,
+   "winner_skill_gain": 0.692,
+   "winner_skill_start": 0.308,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 10,
+   "winner_days_led_money": 6,
+   "total_consumed": 8988,
+   "total_interest_earned": 1060,
+   "total_defaults_lost": 1730,
+   "total_lessons_spent": 11711,
+   "winning_margin": 150,
+   "winning_margin_pct": 10.03,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1586,
+   "total_caught": 1003,
+   "total_flops": 7,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Betty",
+   "biggest_spender_consumed": 913,
+   "biggest_spender_rank": 51,
+   "stance_counts": {
+    "learner": 24,
+    "lender": 20,
+    "hoarder": 18,
+    "spender": 38
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Nancy",
+     "money": 1126,
+     "rank": 6
+    },
+    "lender": {
+     "name": "Julie",
+     "money": 1348,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Christine",
+     "money": 1498,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Betty",
+     "money": 268,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1329,
+   "winner_loans": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1329,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.86,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 31,
+   "winner_days_led_money": 9,
+   "total_consumed": 8712,
+   "total_interest_earned": 852,
+   "total_defaults_lost": 1147,
+   "total_lessons_spent": 12362,
+   "winning_margin": 18,
+   "winning_margin_pct": 1.32,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1735,
+   "total_caught": 1120,
+   "total_flops": 11,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Mary",
+   "biggest_spender_consumed": 625,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 25,
+    "lender": 16,
+    "hoarder": 20,
+    "spender": 39
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Benjamin",
+     "money": 1329,
+     "rank": 1
+    },
+    "lender": {
+     "name": "George",
+     "money": 1237,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Robert",
+     "money": 1150,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Mary",
+     "money": 183,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "Olivia",
+   "winner_strategy": "gambler",
+   "winner_stance": "lender",
+   "winner_assets": 1211,
+   "winner_loans": 310,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1521,
+   "winner_rep": 0.889,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.82,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.28,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.956,
+   "winner_skill_end": 0.956,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 24,
+   "total_consumed": 9406,
+   "total_interest_earned": 968,
+   "total_defaults_lost": 1619,
+   "total_lessons_spent": 14857,
+   "winning_margin": 53,
+   "winning_margin_pct": 3.48,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1711,
+   "total_caught": 1148,
+   "total_flops": 3,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_spender": "William",
+   "biggest_spender_consumed": 774,
+   "biggest_spender_rank": 56,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 17,
+    "hoarder": 19,
+    "spender": 35
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Tyler",
+     "money": 1333,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Olivia",
+     "money": 1521,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Mark",
+     "money": 1216,
+     "rank": 6
+    },
+    "spender": {
+     "name": "William",
+     "money": 227,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Julie",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1306,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1306,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.701,
+   "winner_skill_start": 0.299,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 2,
+   "total_consumed": 11781,
+   "total_interest_earned": 332,
+   "total_defaults_lost": 573,
+   "total_lessons_spent": 13260,
+   "winning_margin": 42,
+   "winning_margin_pct": 3.24,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1853,
+   "total_caught": 1222,
+   "total_flops": 7,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Jessica",
+   "biggest_spender_consumed": 1028,
+   "biggest_spender_rank": 53,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 7,
+    "hoarder": 24,
+    "spender": 41
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Ann",
+     "money": 1264,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Jacqueline",
+     "money": 1119,
+     "rank": 7
+    },
+    "hoarder": {
+     "name": "Julie",
+     "money": 1306,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Jessica",
+     "money": 302,
+     "rank": 53
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Brian",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1032,
+   "winner_loans": 288,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1320,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.159,
+   "winner_skill_start": 0.841,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 4,
+   "total_consumed": 9172,
+   "total_interest_earned": 923,
+   "total_defaults_lost": 1259,
+   "total_lessons_spent": 17333,
+   "winning_margin": 2,
+   "winning_margin_pct": 0.16,
+   "lead_changes": 27,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1646,
+   "total_caught": 1054,
+   "total_flops": 2,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Patricia",
+   "biggest_spender_consumed": 696,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 17,
+    "hoarder": 15,
+    "spender": 34
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Raymond",
+     "money": 1318,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Brian",
+     "money": 1320,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ronald",
+     "money": 1197,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Patricia",
+     "money": 204,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "William",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1515,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1515,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.711,
+   "winner_skill_start": 0.289,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 4,
+   "total_consumed": 8090,
+   "total_interest_earned": 769,
+   "total_defaults_lost": 1089,
+   "total_lessons_spent": 12292,
+   "winning_margin": 106,
+   "winning_margin_pct": 7.02,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1305,
+   "total_caught": 855,
+   "total_flops": 2,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Janice",
+   "biggest_spender_consumed": 717,
+   "biggest_spender_rank": 63,
+   "stance_counts": {
+    "learner": 25,
+    "lender": 14,
+    "hoarder": 26,
+    "spender": 35
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Frank",
+     "money": 1156,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Joshua",
+     "money": 1409,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "William",
+     "money": 1515,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Janice",
+     "money": 210,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Melissa",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1039,
+   "winner_loans": 311,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1350,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.802,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 12,
+   "total_consumed": 8674,
+   "total_interest_earned": 796,
+   "total_defaults_lost": 1339,
+   "total_lessons_spent": 15443,
+   "winning_margin": 186,
+   "winning_margin_pct": 13.75,
+   "lead_changes": 29,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1560,
+   "total_caught": 1009,
+   "total_flops": 3,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Ryan",
+   "biggest_spender_consumed": 602,
+   "biggest_spender_rank": 59,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 14,
+    "hoarder": 19,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Karen",
+     "money": 1165,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Melissa",
+     "money": 1350,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Debra",
+     "money": 961,
+     "rank": 14
+    },
+    "spender": {
+     "name": "Ryan",
+     "money": 177,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Lisa",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1136,
+   "winner_loans": 336,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1472,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.92,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.102,
+   "winner_skill_start": 0.898,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 27,
+   "total_consumed": 6926,
+   "total_interest_earned": 554,
+   "total_defaults_lost": 890,
+   "total_lessons_spent": 14882,
+   "winning_margin": 241,
+   "winning_margin_pct": 16.37,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1725,
+   "total_caught": 1166,
+   "total_flops": 13,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_spender": "Stephanie",
+   "biggest_spender_consumed": 759,
+   "biggest_spender_rank": 63,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 14,
+    "hoarder": 26,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jerry",
+     "money": 1231,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Lisa",
+     "money": 1472,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ronald",
+     "money": 1101,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Stephanie",
+     "money": 223,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Michelle",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1191,
+   "winner_loans": 359,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1549,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.139,
+   "winner_skill_start": 0.861,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 9,
+   "total_consumed": 7719,
+   "total_interest_earned": 656,
+   "total_defaults_lost": 798,
+   "total_lessons_spent": 15129,
+   "winning_margin": 280,
+   "winning_margin_pct": 18.1,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1416,
+   "total_caught": 927,
+   "total_flops": 2,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_spender": "Ronald",
+   "biggest_spender_consumed": 714,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 13,
+    "hoarder": 31,
+    "spender": 27
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Timothy",
+     "money": 1259,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Michelle",
+     "money": 1549,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Sandra",
+     "money": 1028,
+     "rank": 10
+    },
+    "spender": {
+     "name": "Ronald",
+     "money": 209,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1491,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1491,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.14,
+   "winner_skill_gain": 0.734,
+   "winner_skill_start": 0.266,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 1,
+   "total_consumed": 9949,
+   "total_interest_earned": 490,
+   "total_defaults_lost": 923,
+   "total_lessons_spent": 12148,
+   "winning_margin": 52,
+   "winning_margin_pct": 3.47,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1586,
+   "total_caught": 991,
+   "total_flops": 5,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Benjamin",
+   "biggest_spender_consumed": 741,
+   "biggest_spender_rank": 55,
+   "stance_counts": {
+    "learner": 23,
+    "lender": 7,
+    "hoarder": 30,
+    "spender": 40
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Mark",
+     "money": 1183,
+     "rank": 7
+    },
+    "lender": {
+     "name": "Alexander",
+     "money": 1439,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Jeffrey",
+     "money": 1491,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Benjamin",
+     "money": 217,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1367,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1367,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.788,
+   "winner_skill_start": 0.212,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 1,
+   "total_consumed": 10916,
+   "total_interest_earned": 379,
+   "total_defaults_lost": 613,
+   "total_lessons_spent": 14796,
+   "winning_margin": 5,
+   "winning_margin_pct": 0.36,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1760,
+   "total_caught": 1118,
+   "total_flops": 6,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Thomas",
+   "biggest_spender_consumed": 798,
+   "biggest_spender_rank": 52,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 10,
+    "hoarder": 21,
+    "spender": 41
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Rebecca",
+     "money": 1362,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Teresa",
+     "money": 937,
+     "rank": 13
+    },
+    "hoarder": {
+     "name": "Dorothy",
+     "money": 1367,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Thomas",
+     "money": 234,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "James",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1068,
+   "winner_loans": 330,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1397,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.203,
+   "winner_skill_start": 0.797,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 7,
+   "total_consumed": 8612,
+   "total_interest_earned": 590,
+   "total_defaults_lost": 480,
+   "total_lessons_spent": 15328,
+   "winning_margin": 18,
+   "winning_margin_pct": 1.26,
+   "lead_changes": 26,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 6,
+   "total_lies": 1621,
+   "total_caught": 1064,
+   "total_flops": 2,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Charles",
+   "biggest_spender_consumed": 677,
+   "biggest_spender_rank": 62,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 10,
+    "hoarder": 29,
+    "spender": 32
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Brian",
+     "money": 1273,
+     "rank": 3
+    },
+    "lender": {
+     "name": "James",
+     "money": 1397,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Sandra",
+     "money": 1380,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Charles",
+     "money": 199,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Susan",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1238,
+   "winner_loans": 340,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1578,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.007,
+   "winner_skill_start": 0.993,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 16,
+   "total_consumed": 6913,
+   "total_interest_earned": 969,
+   "total_defaults_lost": 1078,
+   "total_lessons_spent": 10815,
+   "winning_margin": 32,
+   "winning_margin_pct": 2.05,
+   "lead_changes": 26,
+   "money_lead_changes": 14,
+   "distinct_money_leaders": 4,
+   "total_lies": 1469,
+   "total_caught": 971,
+   "total_flops": 4,
+   "total_bankrupt": 13,
+   "total_deaths": 0,
+   "total_out": 13,
+   "biggest_spender": "Melissa",
+   "biggest_spender_consumed": 739,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 22,
+    "lender": 17,
+    "hoarder": 28,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Nancy",
+     "money": 1245,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Susan",
+     "money": 1578,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Nicholas",
+     "money": 1315,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Melissa",
+     "money": 217,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Raymond",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1099,
+   "winner_loans": 305,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1404,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.186,
+   "winner_skill_start": 0.814,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 15,
+   "total_consumed": 10199,
+   "total_interest_earned": 669,
+   "total_defaults_lost": 719,
+   "total_lessons_spent": 11023,
+   "winning_margin": 66,
+   "winning_margin_pct": 4.7,
+   "lead_changes": 23,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1576,
+   "total_caught": 1075,
+   "total_flops": 5,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Tyler",
+   "biggest_spender_consumed": 694,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 22,
+    "lender": 11,
+    "hoarder": 31,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Ashley",
+     "money": 1338,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Raymond",
+     "money": 1404,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ann",
+     "money": 1323,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Tyler",
+     "money": 204,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Debra",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1589,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1589,
+   "winner_rep": 0.656,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.676,
+   "winner_skill_start": 0.324,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 8,
+   "winner_days_led_money": 10,
+   "total_consumed": 6716,
+   "total_interest_earned": 751,
+   "total_defaults_lost": 895,
+   "total_lessons_spent": 14470,
+   "winning_margin": 292,
+   "winning_margin_pct": 18.36,
+   "lead_changes": 28,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1494,
+   "total_caught": 959,
+   "total_flops": 2,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_spender": "James",
+   "biggest_spender_consumed": 678,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 13,
+    "hoarder": 29,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Matthew",
+     "money": 1200,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Melissa",
+     "money": 1297,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Debra",
+     "money": 1589,
+     "rank": 1
+    },
+    "spender": {
+     "name": "James",
+     "money": 199,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Stephen",
+   "winner_strategy": "gambler",
+   "winner_stance": "lender",
+   "winner_assets": 1159,
+   "winner_loans": 296,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1455,
+   "winner_rep": 0.958,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.998,
+   "winner_skill_end": 0.998,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 24,
+   "total_consumed": 4836,
+   "total_interest_earned": 512,
+   "total_defaults_lost": 1045,
+   "total_lessons_spent": 17352,
+   "winning_margin": 20,
+   "winning_margin_pct": 1.35,
+   "lead_changes": 21,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 2,
+   "total_lies": 1413,
+   "total_caught": 941,
+   "total_flops": 2,
+   "total_bankrupt": 15,
+   "total_deaths": 0,
+   "total_out": 15,
+   "biggest_spender": "Amanda",
+   "biggest_spender_consumed": 613,
+   "biggest_spender_rank": 69,
+   "stance_counts": {
+    "learner": 35,
+    "lender": 9,
+    "hoarder": 32,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Olivia",
+     "money": 1340,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Stephen",
+     "money": 1455,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Cheryl",
+     "money": 1257,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Amanda",
+     "money": 180,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Susan",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1579,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1579,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.93,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.18,
+   "winner_skill_gain": 0.81,
+   "winner_skill_start": 0.19,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 7,
+   "total_consumed": 10343,
+   "total_interest_earned": 715,
+   "total_defaults_lost": 1014,
+   "total_lessons_spent": 15026,
+   "winning_margin": 234,
+   "winning_margin_pct": 14.83,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1524,
+   "total_caught": 979,
+   "total_flops": 2,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Charles",
+   "biggest_spender_consumed": 829,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 12,
+    "hoarder": 26,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Kimberly",
+     "money": 1227,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Scott",
+     "money": 1345,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Susan",
+     "money": 1579,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Charles",
+     "money": 243,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1469,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1469,
+   "winner_rep": 0.762,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.654,
+   "winner_skill_start": 0.346,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 10,
+   "total_consumed": 11840,
+   "total_interest_earned": 986,
+   "total_defaults_lost": 1432,
+   "total_lessons_spent": 14263,
+   "winning_margin": 40,
+   "winning_margin_pct": 2.74,
+   "lead_changes": 27,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 7,
+   "total_lies": 1756,
+   "total_caught": 1147,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Jack",
+   "biggest_spender_consumed": 888,
+   "biggest_spender_rank": 59,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 16,
+    "hoarder": 19,
+    "spender": 37
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Julie",
+     "money": 1148,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Teresa",
+     "money": 1429,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Daniel",
+     "money": 1469,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Jack",
+     "money": 260,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Thomas",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1406,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1406,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.37,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.685,
+   "winner_skill_start": 0.315,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 8,
+   "total_consumed": 8309,
+   "total_interest_earned": 437,
+   "total_defaults_lost": 803,
+   "total_lessons_spent": 17214,
+   "winning_margin": 163,
+   "winning_margin_pct": 11.61,
+   "lead_changes": 26,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 8,
+   "total_lies": 1558,
+   "total_caught": 998,
+   "total_flops": 3,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Hannah",
+   "biggest_spender_consumed": 942,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 33,
+    "lender": 9,
+    "hoarder": 28,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Andrew",
+     "money": 1233,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Jacqueline",
+     "money": 1243,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Thomas",
+     "money": 1406,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Hannah",
+     "money": 276,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "Amanda",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1253,
+   "winner_loans": 353,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1606,
+   "winner_rep": 0.955,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.162,
+   "winner_skill_start": 0.838,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 16,
+   "total_consumed": 8916,
+   "total_interest_earned": 833,
+   "total_defaults_lost": 929,
+   "total_lessons_spent": 13427,
+   "winning_margin": 216,
+   "winning_margin_pct": 13.44,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1678,
+   "total_caught": 1059,
+   "total_flops": 7,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Mark",
+   "biggest_spender_consumed": 1016,
+   "biggest_spender_rank": 62,
+   "stance_counts": {
+    "learner": 27,
+    "lender": 12,
+    "hoarder": 28,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Dorothy",
+     "money": 1137,
+     "rank": 6
+    },
+    "lender": {
+     "name": "Amanda",
+     "money": 1606,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Brian",
+     "money": 1390,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Mark",
+     "money": 298,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Donald",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1076,
+   "winner_loans": 264,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1341,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.039,
+   "winner_skill_start": 0.961,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 24,
+   "total_consumed": 5856,
+   "total_interest_earned": 1384,
+   "total_defaults_lost": 1651,
+   "total_lessons_spent": 12545,
+   "winning_margin": 51,
+   "winning_margin_pct": 3.78,
+   "lead_changes": 27,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1356,
+   "total_caught": 896,
+   "total_flops": 3,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Michael",
+   "biggest_spender_consumed": 721,
+   "biggest_spender_rank": 69,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 23,
+    "hoarder": 27,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Samuel",
+     "money": 1192,
+     "rank": 6
+    },
+    "lender": {
+     "name": "Donald",
+     "money": 1341,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ann",
+     "money": 1104,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Michael",
+     "money": 211,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Scott",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1208,
+   "winner_loans": 341,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1550,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.116,
+   "winner_skill_start": 0.884,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 29,
+   "total_consumed": 8165,
+   "total_interest_earned": 984,
+   "total_defaults_lost": 1374,
+   "total_lessons_spent": 15134,
+   "winning_margin": 238,
+   "winning_margin_pct": 15.33,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1663,
+   "total_caught": 1084,
+   "total_flops": 4,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Eric",
+   "biggest_spender_consumed": 1205,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 17,
+    "hoarder": 25,
+    "spender": 27
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Kimberly",
+     "money": 1186,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Scott",
+     "money": 1550,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Margaret",
+     "money": 1176,
+     "rank": 6
+    },
+    "spender": {
+     "name": "Eric",
+     "money": 354,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "Ryan",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1159,
+   "winner_loans": 281,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1439,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.067,
+   "winner_skill_start": 0.933,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 25,
+   "total_consumed": 7629,
+   "total_interest_earned": 695,
+   "total_defaults_lost": 1247,
+   "total_lessons_spent": 12612,
+   "winning_margin": 256,
+   "winning_margin_pct": 17.76,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1475,
+   "total_caught": 974,
+   "total_flops": 3,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Kevin",
+   "biggest_spender_consumed": 632,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 24,
+    "lender": 14,
+    "hoarder": 29,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "George",
+     "money": 1184,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Ryan",
+     "money": 1439,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Olivia",
+     "money": 1067,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Kevin",
+     "money": 185,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "Gary",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1121,
+   "winner_loans": 307,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1428,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.158,
+   "winner_skill_start": 0.842,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 1,
+   "total_consumed": 6179,
+   "total_interest_earned": 844,
+   "total_defaults_lost": 1070,
+   "total_lessons_spent": 14526,
+   "winning_margin": 2,
+   "winning_margin_pct": 0.15,
+   "lead_changes": 29,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1451,
+   "total_caught": 977,
+   "total_flops": 8,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Rebecca",
+   "biggest_spender_consumed": 715,
+   "biggest_spender_rank": 69,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 13,
+    "hoarder": 33,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Melissa",
+     "money": 1285,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Gary",
+     "money": 1428,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Dorothy",
+     "money": 1251,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Rebecca",
+     "money": 210,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Richard",
+   "winner_strategy": "gambler",
+   "winner_stance": "lender",
+   "winner_assets": 1301,
+   "winner_loans": 352,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1653,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.944,
+   "winner_skill_end": 0.944,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 7,
+   "total_consumed": 7224,
+   "total_interest_earned": 935,
+   "total_defaults_lost": 985,
+   "total_lessons_spent": 15378,
+   "winning_margin": 49,
+   "winning_margin_pct": 2.95,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 2,
+   "total_lies": 1474,
+   "total_caught": 952,
+   "total_flops": 0,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Steven",
+   "biggest_spender_consumed": 714,
+   "biggest_spender_rank": 65,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 13,
+    "hoarder": 26,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Michael",
+     "money": 1310,
+     "rank": 6
+    },
+    "lender": {
+     "name": "Richard",
+     "money": 1653,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Sarah",
+     "money": 1506,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Steven",
+     "money": 209,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Kathryn",
+   "winner_strategy": "gambler",
+   "winner_stance": "learner",
+   "winner_assets": 1408,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1408,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 16,
+   "total_consumed": 6711,
+   "total_interest_earned": 664,
+   "total_defaults_lost": 840,
+   "total_lessons_spent": 13670,
+   "winning_margin": 280,
+   "winning_margin_pct": 19.87,
+   "lead_changes": 21,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1525,
+   "total_caught": 977,
+   "total_flops": 5,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Catherine",
+   "biggest_spender_consumed": 804,
+   "biggest_spender_rank": 67,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 11,
+    "hoarder": 38,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Kathryn",
+     "money": 1408,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Barbara",
+     "money": 1128,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Alexander",
+     "money": 1102,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Catherine",
+     "money": 236,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Kenneth",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1168,
+   "winner_loans": 325,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1493,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.077,
+   "winner_skill_start": 0.923,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 3,
+   "total_consumed": 11055,
+   "total_interest_earned": 784,
+   "total_defaults_lost": 1317,
+   "total_lessons_spent": 14301,
+   "winning_margin": 21,
+   "winning_margin_pct": 1.41,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 2,
+   "total_lies": 1758,
+   "total_caught": 1139,
+   "total_flops": 7,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_spender": "Kimberly",
+   "biggest_spender_consumed": 994,
+   "biggest_spender_rank": 52,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 13,
+    "hoarder": 18,
+    "spender": 41
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Joyce",
+     "money": 1286,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Kenneth",
+     "money": 1493,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Anthony",
+     "money": 1004,
+     "rank": 9
+    },
+    "spender": {
+     "name": "Kimberly",
+     "money": 292,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Eric",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1441,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1441,
+   "winner_rep": 0.965,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.762,
+   "winner_skill_start": 0.238,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 1,
+   "total_consumed": 7856,
+   "total_interest_earned": 1066,
+   "total_defaults_lost": 1705,
+   "total_lessons_spent": 13439,
+   "winning_margin": 7,
+   "winning_margin_pct": 0.47,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1505,
+   "total_caught": 901,
+   "total_flops": 6,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Kathryn",
+   "biggest_spender_consumed": 741,
+   "biggest_spender_rank": 65,
+   "stance_counts": {
+    "learner": 27,
+    "lender": 17,
+    "hoarder": 27,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Robert",
+     "money": 1267,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Julie",
+     "money": 1435,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Eric",
+     "money": 1441,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Kathryn",
+     "money": 217,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Jacqueline",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1129,
+   "winner_loans": 295,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1423,
+   "winner_rep": 0.902,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.079,
+   "winner_skill_start": 0.921,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 27,
+   "total_consumed": 6754,
+   "total_interest_earned": 815,
+   "total_defaults_lost": 1218,
+   "total_lessons_spent": 15447,
+   "winning_margin": 94,
+   "winning_margin_pct": 6.64,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1466,
+   "total_caught": 948,
+   "total_flops": 4,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Lauren",
+   "biggest_spender_consumed": 640,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 14,
+    "hoarder": 27,
+    "spender": 28
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jerry",
+     "money": 1329,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Jacqueline",
+     "money": 1423,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Stephen",
+     "money": 1062,
+     "rank": 8
+    },
+    "spender": {
+     "name": "Lauren",
+     "money": 188,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "Stephen",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1254,
+   "winner_loans": 312,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1566,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.091,
+   "winner_skill_start": 0.909,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 29,
+   "total_consumed": 6900,
+   "total_interest_earned": 1034,
+   "total_defaults_lost": 1406,
+   "total_lessons_spent": 19151,
+   "winning_margin": 268,
+   "winning_margin_pct": 17.08,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1409,
+   "total_caught": 923,
+   "total_flops": 5,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_spender": "Amanda",
+   "biggest_spender_consumed": 712,
+   "biggest_spender_rank": 71,
+   "stance_counts": {
+    "learner": 39,
+    "lender": 17,
+    "hoarder": 19,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "William",
+     "money": 1299,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Stephen",
+     "money": 1566,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jessica",
+     "money": 1149,
+     "rank": 6
+    },
+    "spender": {
+     "name": "Amanda",
+     "money": 209,
+     "rank": 71
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "James",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1059,
+   "winner_loans": 249,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1308,
+   "winner_rep": 0.867,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.12,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.044,
+   "winner_skill_start": 0.956,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 11,
+   "total_consumed": 7086,
+   "total_interest_earned": 1055,
+   "total_defaults_lost": 1246,
+   "total_lessons_spent": 10284,
+   "winning_margin": 20,
+   "winning_margin_pct": 1.54,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1433,
+   "total_caught": 967,
+   "total_flops": 5,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Hannah",
+   "biggest_spender_consumed": 706,
+   "biggest_spender_rank": 63,
+   "stance_counts": {
+    "learner": 20,
+    "lender": 17,
+    "hoarder": 37,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jennifer",
+     "money": 1288,
+     "rank": 2
+    },
+    "lender": {
+     "name": "James",
+     "money": 1308,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jessica",
+     "money": 1254,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Hannah",
+     "money": 207,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Mark",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1329,
+   "winner_loans": 306,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1635,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.057,
+   "winner_skill_start": 0.943,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 29,
+   "total_consumed": 10323,
+   "total_interest_earned": 694,
+   "total_defaults_lost": 1483,
+   "total_lessons_spent": 14456,
+   "winning_margin": 202,
+   "winning_margin_pct": 12.35,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1716,
+   "total_caught": 1159,
+   "total_flops": 2,
+   "total_bankrupt": 12,
+   "total_deaths": 0,
+   "total_out": 12,
+   "biggest_spender": "Ryan",
+   "biggest_spender_consumed": 806,
+   "biggest_spender_rank": 54,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 12,
+    "hoarder": 18,
+    "spender": 42
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Mary",
+     "money": 1414,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Mark",
+     "money": 1635,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Benjamin",
+     "money": 1325,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Ryan",
+     "money": 236,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "Anthony",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1124,
+   "winner_loans": 320,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1444,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.99,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.15,
+   "winner_skill_gain": 0.223,
+   "winner_skill_start": 0.777,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 15,
+   "total_consumed": 12006,
+   "total_interest_earned": 479,
+   "total_defaults_lost": 667,
+   "total_lessons_spent": 15102,
+   "winning_margin": 156,
+   "winning_margin_pct": 10.81,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1874,
+   "total_caught": 1177,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Carolyn",
+   "biggest_spender_consumed": 1029,
+   "biggest_spender_rank": 58,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 9,
+    "hoarder": 22,
+    "spender": 39
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Joseph",
+     "money": 1288,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Anthony",
+     "money": 1444,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Kimberly",
+     "money": 1008,
+     "rank": 8
+    },
+    "spender": {
+     "name": "Carolyn",
+     "money": 302,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Brian",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1195,
+   "winner_loans": 298,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1493,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.151,
+   "winner_skill_start": 0.849,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 21,
+   "total_consumed": 10070,
+   "total_interest_earned": 790,
+   "total_defaults_lost": 1130,
+   "total_lessons_spent": 14476,
+   "winning_margin": 61,
+   "winning_margin_pct": 4.08,
+   "lead_changes": 28,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1418,
+   "total_caught": 994,
+   "total_flops": 3,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Kevin",
+   "biggest_spender_consumed": 969,
+   "biggest_spender_rank": 58,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 14,
+    "hoarder": 24,
+    "spender": 34
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jennifer",
+     "money": 1318,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Brian",
+     "money": 1493,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Alexander",
+     "money": 1432,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Kevin",
+     "money": 284,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Olivia",
+   "winner_strategy": "gambler",
+   "winner_stance": "learner",
+   "winner_assets": 1422,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1422,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.112,
+   "winner_skill_start": 0.888,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 17,
+   "total_consumed": 8242,
+   "total_interest_earned": 667,
+   "total_defaults_lost": 896,
+   "total_lessons_spent": 13525,
+   "winning_margin": 49,
+   "winning_margin_pct": 3.45,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1296,
+   "total_caught": 870,
+   "total_flops": 6,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Joseph",
+   "biggest_spender_consumed": 770,
+   "biggest_spender_rank": 59,
+   "stance_counts": {
+    "learner": 25,
+    "lender": 14,
+    "hoarder": 28,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Olivia",
+     "money": 1422,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Rachel",
+     "money": 1345,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Amanda",
+     "money": 1373,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Joseph",
+     "money": 226,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Nicholas",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1064,
+   "winner_loans": 293,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1357,
+   "winner_rep": 0.935,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.031,
+   "winner_skill_start": 0.969,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 26,
+   "total_consumed": 9053,
+   "total_interest_earned": 881,
+   "total_defaults_lost": 1315,
+   "total_lessons_spent": 14989,
+   "winning_margin": 27,
+   "winning_margin_pct": 2.02,
+   "lead_changes": 28,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 2,
+   "total_lies": 1560,
+   "total_caught": 1025,
+   "total_flops": 0,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Sarah",
+   "biggest_spender_consumed": 905,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 16,
+    "hoarder": 18,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jennifer",
+     "money": 1283,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Nicholas",
+     "money": 1357,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Samuel",
+     "money": 1279,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Sarah",
+     "money": 266,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1345,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1345,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.028,
+   "winner_skill_start": 0.972,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 12,
+   "total_consumed": 6884,
+   "total_interest_earned": 514,
+   "total_defaults_lost": 723,
+   "total_lessons_spent": 17672,
+   "winning_margin": 5,
+   "winning_margin_pct": 0.41,
+   "lead_changes": 24,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 4,
+   "total_lies": 1608,
+   "total_caught": 1079,
+   "total_flops": 2,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Ronald",
+   "biggest_spender_consumed": 721,
+   "biggest_spender_rank": 65,
+   "stance_counts": {
+    "learner": 35,
+    "lender": 12,
+    "hoarder": 23,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Cheryl",
+     "money": 1345,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Scott",
+     "money": 1268,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Samuel",
+     "money": 1205,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Ronald",
+     "money": 211,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1285,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1285,
+   "winner_rep": 0.959,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.04,
+   "winner_skill_gain": 0.242,
+   "winner_skill_start": 0.758,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 24,
+   "total_consumed": 6748,
+   "total_interest_earned": 623,
+   "total_defaults_lost": 1066,
+   "total_lessons_spent": 15855,
+   "winning_margin": 16,
+   "winning_margin_pct": 1.26,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1373,
+   "total_caught": 893,
+   "total_flops": 2,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_spender": "Janet",
+   "biggest_spender_consumed": 679,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 11,
+    "hoarder": 26,
+    "spender": 32
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Linda",
+     "money": 1285,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Jennifer",
+     "money": 1211,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Frank",
+     "money": 1159,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Janet",
+     "money": 199,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Jacqueline",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1134,
+   "winner_loans": 307,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1441,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.166,
+   "winner_skill_start": 0.834,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 10,
+   "total_consumed": 8225,
+   "total_interest_earned": 821,
+   "total_defaults_lost": 1033,
+   "total_lessons_spent": 15561,
+   "winning_margin": 36,
+   "winning_margin_pct": 2.46,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 4,
+   "total_lies": 1530,
+   "total_caught": 981,
+   "total_flops": 4,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Deborah",
+   "biggest_spender_consumed": 736,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 14,
+    "hoarder": 26,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jerry",
+     "money": 1320,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Jacqueline",
+     "money": 1441,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Michelle",
+     "money": 1143,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Deborah",
+     "money": 216,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Diane",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 982,
+   "winner_loans": 251,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1233,
+   "winner_rep": 0.983,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.155,
+   "winner_skill_start": 0.845,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 23,
+   "total_consumed": 7409,
+   "total_interest_earned": 716,
+   "total_defaults_lost": 903,
+   "total_lessons_spent": 16857,
+   "winning_margin": 19,
+   "winning_margin_pct": 1.53,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1345,
+   "total_caught": 903,
+   "total_flops": 3,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "John",
+   "biggest_spender_consumed": 735,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 32,
+    "lender": 14,
+    "hoarder": 28,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Thomas",
+     "money": 1215,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Diane",
+     "money": 1233,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Robert",
+     "money": 1000,
+     "rank": 9
+    },
+    "spender": {
+     "name": "John",
+     "money": 216,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Sarah",
+   "winner_strategy": "scholar",
+   "winner_stance": "learner",
+   "winner_assets": 1260,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1260,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.156,
+   "winner_skill_start": 0.844,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 31,
+   "winner_days_led_money": 15,
+   "total_consumed": 7984,
+   "total_interest_earned": 599,
+   "total_defaults_lost": 860,
+   "total_lessons_spent": 15129,
+   "winning_margin": 58,
+   "winning_margin_pct": 4.58,
+   "lead_changes": 21,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1597,
+   "total_caught": 1087,
+   "total_flops": 1,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Olivia",
+   "biggest_spender_consumed": 719,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 11,
+    "hoarder": 32,
+    "spender": 27
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Sarah",
+     "money": 1260,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Nancy",
+     "money": 1147,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Matthew",
+     "money": 1202,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Olivia",
+     "money": 211,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "William",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1204,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1204,
+   "winner_rep": 0.908,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.093,
+   "winner_skill_start": 0.907,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 11,
+   "total_consumed": 4925,
+   "total_interest_earned": 457,
+   "total_defaults_lost": 483,
+   "total_lessons_spent": 19174,
+   "winning_margin": 23,
+   "winning_margin_pct": 1.9,
+   "lead_changes": 27,
+   "money_lead_changes": 14,
+   "distinct_money_leaders": 5,
+   "total_lies": 1711,
+   "total_caught": 1056,
+   "total_flops": 2,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Christine",
+   "biggest_spender_consumed": 623,
+   "biggest_spender_rank": 69,
+   "stance_counts": {
+    "learner": 37,
+    "lender": 6,
+    "hoarder": 30,
+    "spender": 27
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "William",
+     "money": 1204,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Kevin",
+     "money": 1168,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Jacqueline",
+     "money": 1165,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Christine",
+     "money": 183,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Sarah",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1208,
+   "winner_loans": 308,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1516,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.097,
+   "winner_skill_start": 0.903,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 29,
+   "total_consumed": 8984,
+   "total_interest_earned": 746,
+   "total_defaults_lost": 1091,
+   "total_lessons_spent": 19935,
+   "winning_margin": 228,
+   "winning_margin_pct": 15.02,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1505,
+   "total_caught": 984,
+   "total_flops": 5,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Eric",
+   "biggest_spender_consumed": 787,
+   "biggest_spender_rank": 71,
+   "stance_counts": {
+    "learner": 40,
+    "lender": 12,
+    "hoarder": 22,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Kenneth",
+     "money": 1286,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Sarah",
+     "money": 1516,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Cheryl",
+     "money": 1289,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Eric",
+     "money": 231,
+     "rank": 71
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Jonathan",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1642,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1642,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.26,
+   "winner_skill_gain": 0.679,
+   "winner_skill_start": 0.321,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 4,
+   "total_consumed": 8444,
+   "total_interest_earned": 793,
+   "total_defaults_lost": 1215,
+   "total_lessons_spent": 16424,
+   "winning_margin": 221,
+   "winning_margin_pct": 13.44,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1943,
+   "total_caught": 1236,
+   "total_flops": 6,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Barbara",
+   "biggest_spender_consumed": 693,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 14,
+    "hoarder": 23,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Aaron",
+     "money": 1173,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Cheryl",
+     "money": 1422,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Jonathan",
+     "money": 1642,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Barbara",
+     "money": 203,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "David",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1135,
+   "winner_loans": 311,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1446,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.9,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.169,
+   "winner_skill_start": 0.831,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 16,
+   "total_consumed": 6325,
+   "total_interest_earned": 629,
+   "total_defaults_lost": 939,
+   "total_lessons_spent": 14308,
+   "winning_margin": 43,
+   "winning_margin_pct": 2.97,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1521,
+   "total_caught": 928,
+   "total_flops": 6,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Maria",
+   "biggest_spender_consumed": 919,
+   "biggest_spender_rank": 60,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 12,
+    "hoarder": 30,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Justin",
+     "money": 1403,
+     "rank": 2
+    },
+    "lender": {
+     "name": "David",
+     "money": 1446,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Dorothy",
+     "money": 1365,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Maria",
+     "money": 270,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Emily",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1047,
+   "winner_loans": 285,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1332,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.11,
+   "winner_skill_gain": 0.017,
+   "winner_skill_start": 0.983,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 19,
+   "total_consumed": 6385,
+   "total_interest_earned": 1264,
+   "total_defaults_lost": 1649,
+   "total_lessons_spent": 17322,
+   "winning_margin": 57,
+   "winning_margin_pct": 4.29,
+   "lead_changes": 28,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 4,
+   "total_lies": 1364,
+   "total_caught": 886,
+   "total_flops": 0,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Victoria",
+   "biggest_spender_consumed": 730,
+   "biggest_spender_rank": 71,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 23,
+    "hoarder": 18,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Ashley",
+     "money": 1275,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Emily",
+     "money": 1332,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jeffrey",
+     "money": 1104,
+     "rank": 9
+    },
+    "spender": {
+     "name": "Victoria",
+     "money": 214,
+     "rank": 71
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Barbara",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1279,
+   "winner_loans": 290,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1570,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.07,
+   "winner_skill_start": 0.93,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 30,
+   "total_consumed": 6619,
+   "total_interest_earned": 662,
+   "total_defaults_lost": 903,
+   "total_lessons_spent": 19452,
+   "winning_margin": 19,
+   "winning_margin_pct": 1.21,
+   "lead_changes": 26,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1856,
+   "total_caught": 1219,
+   "total_flops": 1,
+   "total_bankrupt": 2,
+   "total_deaths": 0,
+   "total_out": 2,
+   "biggest_spender": "Gregory",
+   "biggest_spender_consumed": 685,
+   "biggest_spender_rank": 70,
+   "stance_counts": {
+    "learner": 39,
+    "lender": 10,
+    "hoarder": 26,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Thomas",
+     "money": 1199,
+     "rank": 7
+    },
+    "lender": {
+     "name": "Barbara",
+     "money": 1570,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ronald",
+     "money": 1551,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Gregory",
+     "money": 201,
+     "rank": 70
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Rebecca",
+   "winner_strategy": "gambler",
+   "winner_stance": "learner",
+   "winner_assets": 1408,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1408,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.13,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 13,
+   "total_consumed": 8233,
+   "total_interest_earned": 622,
+   "total_defaults_lost": 1086,
+   "total_lessons_spent": 13824,
+   "winning_margin": 33,
+   "winning_margin_pct": 2.34,
+   "lead_changes": 29,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1408,
+   "total_caught": 955,
+   "total_flops": 0,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Betty",
+   "biggest_spender_consumed": 727,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 12,
+    "hoarder": 32,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Rebecca",
+     "money": 1408,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Donald",
+     "money": 1124,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Thomas",
+     "money": 1358,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Betty",
+     "money": 213,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Debra",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1142,
+   "winner_loans": 317,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1460,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.15,
+   "winner_skill_start": 0.85,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 12,
+   "total_consumed": 6985,
+   "total_interest_earned": 1196,
+   "total_defaults_lost": 1759,
+   "total_lessons_spent": 16154,
+   "winning_margin": 29,
+   "winning_margin_pct": 1.97,
+   "lead_changes": 27,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 4,
+   "total_lies": 1396,
+   "total_caught": 881,
+   "total_flops": 4,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Jessica",
+   "biggest_spender_consumed": 689,
+   "biggest_spender_rank": 71,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 23,
+    "hoarder": 20,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Stephen",
+     "money": 1260,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Debra",
+     "money": 1460,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jacob",
+     "money": 1175,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Jessica",
+     "money": 202,
+     "rank": 71
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Donald",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1320,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1320,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.313,
+   "winner_skill_start": 0.687,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 9,
+   "total_consumed": 9181,
+   "total_interest_earned": 807,
+   "total_defaults_lost": 1000,
+   "total_lessons_spent": 13834,
+   "winning_margin": 13,
+   "winning_margin_pct": 1.0,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1536,
+   "total_caught": 997,
+   "total_flops": 3,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Victoria",
+   "biggest_spender_consumed": 876,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 14,
+    "hoarder": 25,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Donald",
+     "money": 1320,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Lauren",
+     "money": 1292,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Gary",
+     "money": 1307,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Victoria",
+     "money": 257,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Dennis",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1157,
+   "winner_loans": 282,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1439,
+   "winner_rep": 0.974,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.25,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.01,
+   "winner_skill_start": 0.99,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 30,
+   "total_consumed": 9254,
+   "total_interest_earned": 649,
+   "total_defaults_lost": 873,
+   "total_lessons_spent": 14466,
+   "winning_margin": 134,
+   "winning_margin_pct": 9.33,
+   "lead_changes": 25,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1541,
+   "total_caught": 1011,
+   "total_flops": 4,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "James",
+   "biggest_spender_consumed": 901,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 10,
+    "hoarder": 29,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Sarah",
+     "money": 1205,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Dennis",
+     "money": 1439,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ryan",
+     "money": 1229,
+     "rank": 3
+    },
+    "spender": {
+     "name": "James",
+     "money": 264,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Diane",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1297,
+   "winner_loans": 367,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1664,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.035,
+   "winner_skill_start": 0.965,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 23,
+   "total_consumed": 5127,
+   "total_interest_earned": 707,
+   "total_defaults_lost": 979,
+   "total_lessons_spent": 18855,
+   "winning_margin": 96,
+   "winning_margin_pct": 5.74,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 2,
+   "total_lies": 1535,
+   "total_caught": 998,
+   "total_flops": 4,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Donald",
+   "biggest_spender_consumed": 536,
+   "biggest_spender_rank": 74,
+   "stance_counts": {
+    "learner": 36,
+    "lender": 12,
+    "hoarder": 29,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Alexander",
+     "money": 1272,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Diane",
+     "money": 1664,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Larry",
+     "money": 1569,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Donald",
+     "money": 157,
+     "rank": 74
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Ronald",
+   "winner_strategy": "gambler",
+   "winner_stance": "lender",
+   "winner_assets": 1181,
+   "winner_loans": 332,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1513,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.13,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.917,
+   "winner_skill_end": 0.917,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 20,
+   "total_consumed": 11684,
+   "total_interest_earned": 879,
+   "total_defaults_lost": 1153,
+   "total_lessons_spent": 13571,
+   "winning_margin": 173,
+   "winning_margin_pct": 11.4,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1806,
+   "total_caught": 1110,
+   "total_flops": 3,
+   "total_bankrupt": 3,
+   "total_deaths": 0,
+   "total_out": 3,
+   "biggest_spender": "George",
+   "biggest_spender_consumed": 770,
+   "biggest_spender_rank": 61,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 17,
+    "hoarder": 21,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Stephanie",
+     "money": 1341,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Ronald",
+     "money": 1513,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Janet",
+     "money": 1113,
+     "rank": 5
+    },
+    "spender": {
+     "name": "George",
+     "money": 226,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1182,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1182,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.78,
+   "winner_skill_gain": 0.252,
+   "winner_skill_start": 0.748,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 21,
+   "total_consumed": 6137,
+   "total_interest_earned": 641,
+   "total_defaults_lost": 950,
+   "total_lessons_spent": 16740,
+   "winning_margin": 49,
+   "winning_margin_pct": 4.14,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1190,
+   "total_caught": 830,
+   "total_flops": 3,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_spender": "Thomas",
+   "biggest_spender_consumed": 829,
+   "biggest_spender_rank": 68,
+   "stance_counts": {
+    "learner": 33,
+    "lender": 12,
+    "hoarder": 31,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Kenneth",
+     "money": 1182,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Michael",
+     "money": 1133,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Stephanie",
+     "money": 1027,
+     "rank": 8
+    },
+    "spender": {
+     "name": "Thomas",
+     "money": 243,
+     "rank": 68
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Sarah",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1003,
+   "winner_loans": 317,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1319,
+   "winner_rep": 0.856,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.237,
+   "winner_skill_start": 0.763,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 9,
+   "total_consumed": 7950,
+   "total_interest_earned": 656,
+   "total_defaults_lost": 902,
+   "total_lessons_spent": 13952,
+   "winning_margin": 74,
+   "winning_margin_pct": 5.62,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1647,
+   "total_caught": 1045,
+   "total_flops": 3,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_spender": "Sandra",
+   "biggest_spender_consumed": 1275,
+   "biggest_spender_rank": 55,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 12,
+    "hoarder": 25,
+    "spender": 35
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Steven",
+     "money": 1146,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Sarah",
+     "money": 1319,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jerry",
+     "money": 1167,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Sandra",
+     "money": 374,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "Amanda",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1259,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1259,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.76,
+   "winner_skill_gain": 0.694,
+   "winner_skill_start": 0.306,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 2,
+   "total_consumed": 6289,
+   "total_interest_earned": 954,
+   "total_defaults_lost": 1136,
+   "total_lessons_spent": 16292,
+   "winning_margin": 43,
+   "winning_margin_pct": 3.42,
+   "lead_changes": 27,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1289,
+   "total_caught": 836,
+   "total_flops": 2,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "George",
+   "biggest_spender_consumed": 809,
+   "biggest_spender_rank": 68,
+   "stance_counts": {
+    "learner": 32,
+    "lender": 19,
+    "hoarder": 26,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Steven",
+     "money": 1216,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Alexander",
+     "money": 1161,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Amanda",
+     "money": 1259,
+     "rank": 1
+    },
+    "spender": {
+     "name": "George",
+     "money": 237,
+     "rank": 68
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Diane",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1301,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1301,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.12,
+   "winner_skill_start": 0.88,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 16,
+   "total_consumed": 7718,
+   "total_interest_earned": 434,
+   "total_defaults_lost": 449,
+   "total_lessons_spent": 15149,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.67,
+   "lead_changes": 25,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 4,
+   "total_lies": 1443,
+   "total_caught": 975,
+   "total_flops": 2,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Donald",
+   "biggest_spender_consumed": 960,
+   "biggest_spender_rank": 60,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 9,
+    "hoarder": 31,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Diane",
+     "money": 1301,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Elizabeth",
+     "money": 1231,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Carolyn",
+     "money": 1115,
+     "rank": 6
+    },
+    "spender": {
+     "name": "Donald",
+     "money": 282,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "David",
+   "winner_strategy": "gambler",
+   "winner_stance": "lender",
+   "winner_assets": 1099,
+   "winner_loans": 296,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1394,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.03,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.875,
+   "winner_skill_end": 0.875,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 20,
+   "total_consumed": 7833,
+   "total_interest_earned": 777,
+   "total_defaults_lost": 823,
+   "total_lessons_spent": 14856,
+   "winning_margin": 30,
+   "winning_margin_pct": 2.16,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1446,
+   "total_caught": 940,
+   "total_flops": 3,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Emily",
+   "biggest_spender_consumed": 685,
+   "biggest_spender_rank": 69,
+   "stance_counts": {
+    "learner": 29,
+    "lender": 12,
+    "hoarder": 29,
+    "spender": 30
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Christine",
+     "money": 1364,
+     "rank": 2
+    },
+    "lender": {
+     "name": "David",
+     "money": 1394,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Maria",
+     "money": 1134,
+     "rank": 6
+    },
+    "spender": {
+     "name": "Emily",
+     "money": 201,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1440,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1440,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.346,
+   "winner_skill_start": 0.654,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 22,
+   "total_consumed": 9848,
+   "total_interest_earned": 473,
+   "total_defaults_lost": 873,
+   "total_lessons_spent": 16296,
+   "winning_margin": 157,
+   "winning_margin_pct": 10.88,
+   "lead_changes": 29,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1772,
+   "total_caught": 1198,
+   "total_flops": 3,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Jessica",
+   "biggest_spender_consumed": 818,
+   "biggest_spender_rank": 64,
+   "stance_counts": {
+    "learner": 32,
+    "lender": 10,
+    "hoarder": 25,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Brian",
+     "money": 1440,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Charles",
+     "money": 1103,
+     "rank": 7
+    },
+    "hoarder": {
+     "name": "Michelle",
+     "money": 1175,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Jessica",
+     "money": 240,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Carolyn",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1536,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1536,
+   "winner_rep": 0.921,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.749,
+   "winner_skill_start": 0.251,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 7,
+   "total_consumed": 8077,
+   "total_interest_earned": 718,
+   "total_defaults_lost": 1101,
+   "total_lessons_spent": 12847,
+   "winning_margin": 173,
+   "winning_margin_pct": 11.26,
+   "lead_changes": 22,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1394,
+   "total_caught": 947,
+   "total_flops": 5,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Tyler",
+   "biggest_spender_consumed": 977,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 24,
+    "lender": 15,
+    "hoarder": 33,
+    "spender": 28
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Raymond",
+     "money": 1363,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Michelle",
+     "money": 1281,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Carolyn",
+     "money": 1536,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Tyler",
+     "money": 286,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Mary",
+   "winner_strategy": "gambler",
+   "winner_stance": "learner",
+   "winner_assets": 1383,
+   "winner_loans": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1383,
+   "winner_rep": 0.874,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 0.75,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 1.29,
+   "winner_skill_gain": 0.038,
+   "winner_skill_start": 0.962,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 27,
+   "total_consumed": 9866,
+   "total_interest_earned": 655,
+   "total_defaults_lost": 878,
+   "total_lessons_spent": 12311,
+   "winning_margin": 81,
+   "winning_margin_pct": 5.88,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1792,
+   "total_caught": 1060,
+   "total_flops": 6,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Stephen",
+   "biggest_spender_consumed": 630,
+   "biggest_spender_rank": 51,
+   "stance_counts": {
+    "learner": 23,
+    "lender": 12,
+    "hoarder": 26,
+    "spender": 39
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Mary",
+     "money": 1383,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Raymond",
+     "money": 1186,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Kathryn",
+     "money": 1277,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Stephen",
+     "money": 185,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Catherine",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1072,
+   "winner_loans": 299,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1372,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.101,
+   "winner_skill_start": 0.899,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 11,
+   "total_consumed": 8505,
+   "total_interest_earned": 765,
+   "total_defaults_lost": 815,
+   "total_lessons_spent": 13551,
+   "winning_margin": 82,
+   "winning_margin_pct": 5.98,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1584,
+   "total_caught": 980,
+   "total_flops": 2,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Kathryn",
+   "biggest_spender_consumed": 615,
+   "biggest_spender_rank": 56,
+   "stance_counts": {
+    "learner": 27,
+    "lender": 13,
+    "hoarder": 24,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Benjamin",
+     "money": 1173,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Catherine",
+     "money": 1372,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Sarah",
+     "money": 1101,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Kathryn",
+     "money": 180,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Sarah",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1227,
+   "winner_loans": 318,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1544,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.045,
+   "winner_skill_start": 0.955,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 28,
+   "total_consumed": 4941,
+   "total_interest_earned": 729,
+   "total_defaults_lost": 1138,
+   "total_lessons_spent": 16679,
+   "winning_margin": 62,
+   "winning_margin_pct": 4.01,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1487,
+   "total_caught": 1005,
+   "total_flops": 2,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Brandon",
+   "biggest_spender_consumed": 656,
+   "biggest_spender_rank": 73,
+   "stance_counts": {
+    "learner": 32,
+    "lender": 15,
+    "hoarder": 31,
+    "spender": 22
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Dennis",
+     "money": 1482,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Sarah",
+     "money": 1544,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Emily",
+     "money": 1401,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Brandon",
+     "money": 192,
+     "rank": 73
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1337,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1337,
+   "winner_rep": 0.882,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.796,
+   "winner_skill_start": 0.204,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 12,
+   "winner_days_led_money": 5,
+   "total_consumed": 4671,
+   "total_interest_earned": 515,
+   "total_defaults_lost": 901,
+   "total_lessons_spent": 18429,
+   "winning_margin": 72,
+   "winning_margin_pct": 5.36,
+   "lead_changes": 29,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1282,
+   "total_caught": 855,
+   "total_flops": 2,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Karen",
+   "biggest_spender_consumed": 801,
+   "biggest_spender_rank": 69,
+   "stance_counts": {
+    "learner": 37,
+    "lender": 11,
+    "hoarder": 30,
+    "spender": 22
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Mary",
+     "money": 1265,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Michelle",
+     "money": 1229,
+     "rank": 4
+    },
+    "hoarder": {
+     "name": "Cheryl",
+     "money": 1337,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Karen",
+     "money": 235,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Christine",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1180,
+   "winner_loans": 316,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1497,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.034,
+   "winner_skill_start": 0.966,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 25,
+   "total_consumed": 10049,
+   "total_interest_earned": 869,
+   "total_defaults_lost": 954,
+   "total_lessons_spent": 13692,
+   "winning_margin": 189,
+   "winning_margin_pct": 12.61,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1582,
+   "total_caught": 1037,
+   "total_flops": 3,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Lauren",
+   "biggest_spender_consumed": 879,
+   "biggest_spender_rank": 60,
+   "stance_counts": {
+    "learner": 25,
+    "lender": 15,
+    "hoarder": 23,
+    "spender": 37
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Ann",
+     "money": 1308,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Christine",
+     "money": 1497,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Aaron",
+     "money": 1250,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Lauren",
+     "money": 258,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Steven",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1169,
+   "winner_loans": 336,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1506,
+   "winner_rep": 0.92,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.026,
+   "winner_skill_start": 0.974,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 30,
+   "total_consumed": 5996,
+   "total_interest_earned": 448,
+   "total_defaults_lost": 775,
+   "total_lessons_spent": 18048,
+   "winning_margin": 264,
+   "winning_margin_pct": 17.54,
+   "lead_changes": 27,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1609,
+   "total_caught": 1020,
+   "total_flops": 0,
+   "total_bankrupt": 7,
+   "total_deaths": 0,
+   "total_out": 7,
+   "biggest_spender": "Janet",
+   "biggest_spender_consumed": 583,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 7,
+    "hoarder": 31,
+    "spender": 28
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Gary",
+     "money": 1241,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Steven",
+     "money": 1506,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jonathan",
+     "money": 1124,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Janet",
+     "money": 171,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Ann",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 980,
+   "winner_loans": 301,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1281,
+   "winner_rep": 0.915,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.208,
+   "winner_skill_start": 0.792,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 4,
+   "total_consumed": 10603,
+   "total_interest_earned": 1107,
+   "total_defaults_lost": 1323,
+   "total_lessons_spent": 15716,
+   "winning_margin": 27,
+   "winning_margin_pct": 2.08,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1777,
+   "total_caught": 1227,
+   "total_flops": 1,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Diane",
+   "biggest_spender_consumed": 875,
+   "biggest_spender_rank": 63,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 17,
+    "hoarder": 21,
+    "spender": 31
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Nancy",
+     "money": 1254,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Ann",
+     "money": 1281,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Michelle",
+     "money": 1231,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Diane",
+     "money": 257,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Kenneth",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1175,
+   "winner_loans": 348,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1523,
+   "winner_rep": 0.93,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.275,
+   "winner_skill_start": 0.725,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 23,
+   "total_consumed": 10484,
+   "total_interest_earned": 703,
+   "total_defaults_lost": 633,
+   "total_lessons_spent": 13840,
+   "winning_margin": 220,
+   "winning_margin_pct": 14.46,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1693,
+   "total_caught": 1094,
+   "total_flops": 4,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Lawrence",
+   "biggest_spender_consumed": 948,
+   "biggest_spender_rank": 56,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 13,
+    "hoarder": 23,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jerry",
+     "money": 1302,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Kenneth",
+     "money": 1523,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jack",
+     "money": 1061,
+     "rank": 6
+    },
+    "spender": {
+     "name": "Lawrence",
+     "money": 278,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1240,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1240,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.43,
+   "winner_skill_start": 0.57,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 19,
+   "total_consumed": 9524,
+   "total_interest_earned": 632,
+   "total_defaults_lost": 990,
+   "total_lessons_spent": 11665,
+   "winning_margin": 36,
+   "winning_margin_pct": 2.91,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1516,
+   "total_caught": 1000,
+   "total_flops": 3,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Carolyn",
+   "biggest_spender_consumed": 778,
+   "biggest_spender_rank": 57,
+   "stance_counts": {
+    "learner": 23,
+    "lender": 15,
+    "hoarder": 26,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Robert",
+     "money": 1240,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Kimberly",
+     "money": 1204,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Stephanie",
+     "money": 1148,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Carolyn",
+     "money": 228,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Deborah",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1241,
+   "winner_loans": 304,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1545,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.124,
+   "winner_skill_start": 0.876,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 21,
+   "total_consumed": 10046,
+   "total_interest_earned": 1041,
+   "total_defaults_lost": 1230,
+   "total_lessons_spent": 11572,
+   "winning_margin": 196,
+   "winning_margin_pct": 12.68,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1224,
+   "total_caught": 832,
+   "total_flops": 8,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "James",
+   "biggest_spender_consumed": 792,
+   "biggest_spender_rank": 60,
+   "stance_counts": {
+    "learner": 23,
+    "lender": 17,
+    "hoarder": 24,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Brian",
+     "money": 1322,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Deborah",
+     "money": 1545,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Anthony",
+     "money": 1259,
+     "rank": 5
+    },
+    "spender": {
+     "name": "James",
+     "money": 232,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Donald",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1477,
+   "winner_loans": 403,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1881,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.2,
+   "winner_skill_gain": 0.047,
+   "winner_skill_start": 0.953,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 28,
+   "total_consumed": 11067,
+   "total_interest_earned": 889,
+   "total_defaults_lost": 1084,
+   "total_lessons_spent": 12452,
+   "winning_margin": 473,
+   "winning_margin_pct": 25.14,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1781,
+   "total_caught": 1100,
+   "total_flops": 8,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Deborah",
+   "biggest_spender_consumed": 758,
+   "biggest_spender_rank": 59,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 16,
+    "hoarder": 23,
+    "spender": 35
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Lisa",
+     "money": 1064,
+     "rank": 8
+    },
+    "lender": {
+     "name": "Donald",
+     "money": 1881,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Brandon",
+     "money": 1408,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Deborah",
+     "money": 222,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Tyler",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1365,
+   "winner_loans": 393,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1757,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.087,
+   "winner_skill_start": 0.913,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 29,
+   "total_consumed": 6580,
+   "total_interest_earned": 518,
+   "total_defaults_lost": 704,
+   "total_lessons_spent": 19602,
+   "winning_margin": 433,
+   "winning_margin_pct": 24.61,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1374,
+   "total_caught": 939,
+   "total_flops": 4,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Lawrence",
+   "biggest_spender_consumed": 1094,
+   "biggest_spender_rank": 65,
+   "stance_counts": {
+    "learner": 39,
+    "lender": 8,
+    "hoarder": 28,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Steven",
+     "money": 1325,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Tyler",
+     "money": 1757,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Teresa",
+     "money": 1056,
+     "rank": 9
+    },
+    "spender": {
+     "name": "Lawrence",
+     "money": 321,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Donald",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1232,
+   "winner_loans": 299,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1531,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.169,
+   "winner_skill_start": 0.831,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 27,
+   "total_consumed": 6830,
+   "total_interest_earned": 967,
+   "total_defaults_lost": 1162,
+   "total_lessons_spent": 15157,
+   "winning_margin": 83,
+   "winning_margin_pct": 5.45,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1349,
+   "total_caught": 925,
+   "total_flops": 2,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Ashley",
+   "biggest_spender_consumed": 752,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 31,
+    "lender": 16,
+    "hoarder": 24,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Michael",
+     "money": 1283,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Donald",
+     "money": 1531,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Victoria",
+     "money": 1304,
+     "rank": 3
+    },
+    "spender": {
+     "name": "Ashley",
+     "money": 221,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1317,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1317,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.02,
+   "winner_skill_start": 0.98,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 16,
+   "total_consumed": 5829,
+   "total_interest_earned": 1064,
+   "total_defaults_lost": 1480,
+   "total_lessons_spent": 14749,
+   "winning_margin": 31,
+   "winning_margin_pct": 2.39,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1427,
+   "total_caught": 902,
+   "total_flops": 5,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Scott",
+   "biggest_spender_consumed": 643,
+   "biggest_spender_rank": 68,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 19,
+    "hoarder": 27,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Stephanie",
+     "money": 1317,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Karen",
+     "money": 1206,
+     "rank": 7
+    },
+    "hoarder": {
+     "name": "Teresa",
+     "money": 1286,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Scott",
+     "money": 189,
+     "rank": 68
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1445,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1445,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.66,
+   "winner_skill_start": 0.34,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 1,
+   "total_consumed": 7260,
+   "total_interest_earned": 886,
+   "total_defaults_lost": 877,
+   "total_lessons_spent": 19036,
+   "winning_margin": 36,
+   "winning_margin_pct": 2.49,
+   "lead_changes": 28,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1564,
+   "total_caught": 1045,
+   "total_flops": 2,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Matthew",
+   "biggest_spender_consumed": 854,
+   "biggest_spender_rank": 70,
+   "stance_counts": {
+    "learner": 37,
+    "lender": 12,
+    "hoarder": 27,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Elizabeth",
+     "money": 1329,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Jacob",
+     "money": 1409,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Kenneth",
+     "money": 1445,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Matthew",
+     "money": 250,
+     "rank": 70
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1660,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1660,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.667,
+   "winner_skill_start": 0.333,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 5,
+   "total_consumed": 6958,
+   "total_interest_earned": 766,
+   "total_defaults_lost": 878,
+   "total_lessons_spent": 15598,
+   "winning_margin": 73,
+   "winning_margin_pct": 4.39,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1409,
+   "total_caught": 937,
+   "total_flops": 5,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Carolyn",
+   "biggest_spender_consumed": 788,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 13,
+    "hoarder": 32,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Joshua",
+     "money": 1238,
+     "rank": 4
+    },
+    "lender": {
+     "name": "Ryan",
+     "money": 1588,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "Mark",
+     "money": 1660,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Carolyn",
+     "money": 231,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Dorothy",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1109,
+   "winner_loans": 268,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1377,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.91,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.08,
+   "winner_skill_gain": 0.096,
+   "winner_skill_start": 0.904,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 19,
+   "total_consumed": 9276,
+   "total_interest_earned": 1122,
+   "total_defaults_lost": 1481,
+   "total_lessons_spent": 13908,
+   "winning_margin": 11,
+   "winning_margin_pct": 0.77,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1671,
+   "total_caught": 1056,
+   "total_flops": 2,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Lawrence",
+   "biggest_spender_consumed": 1216,
+   "biggest_spender_rank": 56,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 17,
+    "hoarder": 21,
+    "spender": 34
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Jeffrey",
+     "money": 1150,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Dorothy",
+     "money": 1377,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Jessica",
+     "money": 1184,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Lawrence",
+     "money": 357,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Brian",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1317,
+   "winner_loans": 383,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1700,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.16,
+   "winner_skill_gain": 0.204,
+   "winner_skill_start": 0.796,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 20,
+   "total_consumed": 8577,
+   "total_interest_earned": 758,
+   "total_defaults_lost": 907,
+   "total_lessons_spent": 16853,
+   "winning_margin": 360,
+   "winning_margin_pct": 21.2,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1514,
+   "total_caught": 1020,
+   "total_flops": 3,
+   "total_bankrupt": 10,
+   "total_deaths": 0,
+   "total_out": 10,
+   "biggest_spender": "Kimberly",
+   "biggest_spender_consumed": 753,
+   "biggest_spender_rank": 59,
+   "stance_counts": {
+    "learner": 32,
+    "lender": 14,
+    "hoarder": 20,
+    "spender": 34
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Nancy",
+     "money": 1340,
+     "rank": 2
+    },
+    "lender": {
+     "name": "Brian",
+     "money": 1700,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Ryan",
+     "money": 1078,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Kimberly",
+     "money": 221,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Kenneth",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1093,
+   "winner_loans": 304,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1398,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.97,
+   "winner_skill_gain": 0.073,
+   "winner_skill_start": 0.927,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 15,
+   "total_consumed": 9793,
+   "total_interest_earned": 871,
+   "total_defaults_lost": 896,
+   "total_lessons_spent": 12157,
+   "winning_margin": 89,
+   "winning_margin_pct": 6.4,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 6,
+   "total_lies": 1337,
+   "total_caught": 849,
+   "total_flops": 8,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Stephanie",
+   "biggest_spender_consumed": 963,
+   "biggest_spender_rank": 50,
+   "stance_counts": {
+    "learner": 24,
+    "lender": 15,
+    "hoarder": 22,
+    "spender": 39
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Steven",
+     "money": 1300,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Kenneth",
+     "money": 1398,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "David",
+     "money": 1112,
+     "rank": 7
+    },
+    "spender": {
+     "name": "Stephanie",
+     "money": 282,
+     "rank": 50
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "Raymond",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1267,
+   "winner_loans": 327,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1594,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 21,
+   "total_consumed": 11939,
+   "total_interest_earned": 609,
+   "total_defaults_lost": 767,
+   "total_lessons_spent": 15982,
+   "winning_margin": 34,
+   "winning_margin_pct": 2.15,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1604,
+   "total_caught": 1022,
+   "total_flops": 6,
+   "total_bankrupt": 5,
+   "total_deaths": 0,
+   "total_out": 5,
+   "biggest_spender": "Kenneth",
+   "biggest_spender_consumed": 1000,
+   "biggest_spender_rank": 55,
+   "stance_counts": {
+    "learner": 30,
+    "lender": 10,
+    "hoarder": 25,
+    "spender": 35
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "David",
+     "money": 1328,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Raymond",
+     "money": 1594,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Karen",
+     "money": 1560,
+     "rank": 2
+    },
+    "spender": {
+     "name": "Kenneth",
+     "money": 293,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_stance": "learner",
+   "winner_assets": 1415,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1415,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.12,
+   "winner_skill_gain": 0.067,
+   "winner_skill_start": 0.933,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 15,
+   "total_consumed": 8212,
+   "total_interest_earned": 778,
+   "total_defaults_lost": 1096,
+   "total_lessons_spent": 13271,
+   "winning_margin": 13,
+   "winning_margin_pct": 0.94,
+   "lead_changes": 27,
+   "money_lead_changes": 12,
+   "distinct_money_leaders": 3,
+   "total_lies": 1606,
+   "total_caught": 1058,
+   "total_flops": 2,
+   "total_bankrupt": 9,
+   "total_deaths": 0,
+   "total_out": 9,
+   "biggest_spender": "Kimberly",
+   "biggest_spender_consumed": 738,
+   "biggest_spender_rank": 59,
+   "stance_counts": {
+    "learner": 27,
+    "lender": 16,
+    "hoarder": 23,
+    "spender": 34
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Janet",
+     "money": 1415,
+     "rank": 1
+    },
+    "lender": {
+     "name": "Richard",
+     "money": 1324,
+     "rank": 3
+    },
+    "hoarder": {
+     "name": "Sarah",
+     "money": 1214,
+     "rank": 4
+    },
+    "spender": {
+     "name": "Kimberly",
+     "money": 217,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Carolyn",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1433,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1433,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.16,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.733,
+   "winner_skill_start": 0.267,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 4,
+   "total_consumed": 11146,
+   "total_interest_earned": 808,
+   "total_defaults_lost": 1147,
+   "total_lessons_spent": 12420,
+   "winning_margin": 123,
+   "winning_margin_pct": 8.6,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1600,
+   "total_caught": 1020,
+   "total_flops": 1,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Lisa",
+   "biggest_spender_consumed": 891,
+   "biggest_spender_rank": 58,
+   "stance_counts": {
+    "learner": 25,
+    "lender": 15,
+    "hoarder": 24,
+    "spender": 36
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Dennis",
+     "money": 1270,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Jack",
+     "money": 1057,
+     "rank": 6
+    },
+    "hoarder": {
+     "name": "Carolyn",
+     "money": 1433,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Lisa",
+     "money": 261,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Janet",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1248,
+   "winner_loans": 366,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1614,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.116,
+   "winner_skill_start": 0.884,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 28,
+   "total_consumed": 7505,
+   "total_interest_earned": 863,
+   "total_defaults_lost": 1357,
+   "total_lessons_spent": 14208,
+   "winning_margin": 318,
+   "winning_margin_pct": 19.67,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1554,
+   "total_caught": 1004,
+   "total_flops": 4,
+   "total_bankrupt": 4,
+   "total_deaths": 0,
+   "total_out": 4,
+   "biggest_spender": "Kenneth",
+   "biggest_spender_consumed": 515,
+   "biggest_spender_rank": 66,
+   "stance_counts": {
+    "learner": 28,
+    "lender": 15,
+    "hoarder": 25,
+    "spender": 32
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Larry",
+     "money": 1240,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Janet",
+     "money": 1614,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Rachel",
+     "money": 1159,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Kenneth",
+     "money": 151,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "Teresa",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1236,
+   "winner_loans": 347,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1582,
+   "winner_rep": 0.933,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.043,
+   "winner_skill_start": 0.957,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 18,
+   "total_consumed": 7776,
+   "total_interest_earned": 855,
+   "total_defaults_lost": 1492,
+   "total_lessons_spent": 17967,
+   "winning_margin": 262,
+   "winning_margin_pct": 16.58,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1402,
+   "total_caught": 952,
+   "total_flops": 0,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Jacqueline",
+   "biggest_spender_consumed": 767,
+   "biggest_spender_rank": 70,
+   "stance_counts": {
+    "learner": 35,
+    "lender": 19,
+    "hoarder": 24,
+    "spender": 22
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Rachel",
+     "money": 1262,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Teresa",
+     "money": 1582,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Sandra",
+     "money": 1194,
+     "rank": 5
+    },
+    "spender": {
+     "name": "Jacqueline",
+     "money": 225,
+     "rank": 70
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1535,
+   "winner_loans": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1535,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.67,
+   "winner_skill_start": 0.33,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 9,
+   "total_consumed": 6592,
+   "total_interest_earned": 523,
+   "total_defaults_lost": 874,
+   "total_lessons_spent": 18579,
+   "winning_margin": 68,
+   "winning_margin_pct": 4.41,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1470,
+   "total_caught": 932,
+   "total_flops": 4,
+   "total_bankrupt": 11,
+   "total_deaths": 0,
+   "total_out": 11,
+   "biggest_spender": "Carolyn",
+   "biggest_spender_consumed": 595,
+   "biggest_spender_rank": 62,
+   "stance_counts": {
+    "learner": 38,
+    "lender": 11,
+    "hoarder": 22,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Catherine",
+     "money": 1317,
+     "rank": 3
+    },
+    "lender": {
+     "name": "William",
+     "money": 1131,
+     "rank": 8
+    },
+    "hoarder": {
+     "name": "Benjamin",
+     "money": 1535,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Carolyn",
+     "money": 175,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Linda",
+   "winner_strategy": "scholar",
+   "winner_stance": "lender",
+   "winner_assets": 1060,
+   "winner_loans": 288,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1348,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.09,
+   "winner_skill_gain": 0.269,
+   "winner_skill_start": 0.731,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 16,
+   "total_consumed": 9266,
+   "total_interest_earned": 807,
+   "total_defaults_lost": 843,
+   "total_lessons_spent": 13372,
+   "winning_margin": 72,
+   "winning_margin_pct": 5.32,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1584,
+   "total_caught": 960,
+   "total_flops": 3,
+   "total_bankrupt": 8,
+   "total_deaths": 0,
+   "total_out": 8,
+   "biggest_spender": "Sandra",
+   "biggest_spender_consumed": 728,
+   "biggest_spender_rank": 56,
+   "stance_counts": {
+    "learner": 26,
+    "lender": 14,
+    "hoarder": 26,
+    "spender": 34
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Joshua",
+     "money": 1237,
+     "rank": 3
+    },
+    "lender": {
+     "name": "Linda",
+     "money": 1348,
+     "rank": 1
+    },
+    "hoarder": {
+     "name": "Nancy",
+     "money": 992,
+     "rank": 11
+    },
+    "spender": {
+     "name": "Sandra",
+     "money": 214,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "George",
+   "winner_strategy": "grinder",
+   "winner_stance": "hoarder",
+   "winner_assets": 1490,
+   "winner_loans": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1490,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.05,
+   "winner_skill_gain": 0.767,
+   "winner_skill_start": 0.233,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 10,
+   "total_consumed": 8185,
+   "total_interest_earned": 770,
+   "total_defaults_lost": 953,
+   "total_lessons_spent": 15956,
+   "winning_margin": 251,
+   "winning_margin_pct": 16.85,
+   "lead_changes": 29,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1572,
+   "total_caught": 1000,
+   "total_flops": 4,
+   "total_bankrupt": 6,
+   "total_deaths": 0,
+   "total_out": 6,
+   "biggest_spender": "Edward",
+   "biggest_spender_consumed": 616,
+   "biggest_spender_rank": 65,
+   "stance_counts": {
+    "learner": 34,
+    "lender": 13,
+    "hoarder": 20,
+    "spender": 33
+   },
+   "best_by_stance": {
+    "learner": {
+     "name": "Scott",
+     "money": 1118,
+     "rank": 5
+    },
+    "lender": {
+     "name": "Margaret",
+     "money": 1239,
+     "rank": 2
+    },
+    "hoarder": {
+     "name": "George",
+     "money": 1490,
+     "rank": 1
+    },
+    "spender": {
+     "name": "Edward",
+     "money": 181,
+     "rank": 65
+    }
+   }
+  }
+ ]
+}
