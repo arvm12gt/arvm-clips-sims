@@ -1,0 +1,7109 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed 194 not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 21,
+  "grit": 45,
+  "risk": 0,
+  "honesty": 30,
+  "luck": 4
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 3,
+  "schemer": 0,
+  "grinder": 94,
+  "scholar": 3,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_stance": {
+  "stockpiler": 96,
+  "chaser": 4,
+  "saver": 0,
+  "spender": 0
+ },
+ "stance_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "stockpiler": 96,
+   "chaser": 4,
+   "saver": 0,
+   "spender": 0
+  },
+  "median_best_finisher_money": {
+   "stockpiler": 1751,
+   "chaser": 1188,
+   "saver": 246,
+   "spender": 19
+  },
+  "median_best_finisher_rank": {
+   "stockpiler": 1.0,
+   "chaser": 7.0,
+   "saver": 48.0,
+   "spender": 62.0
+  },
+  "median_best_finisher_rep": {
+   "stockpiler": 1.0,
+   "chaser": 0.73,
+   "saver": 1.0,
+   "spender": 0.065
+  }
+ },
+ "inflation": {
+  "biggest_stockpiler_won_runs": 95,
+  "richest_cash_won_runs": 0,
+  "top_stockpiler_won_runs": 96,
+  "top_chaser_won_runs": 4,
+  "top_saver_won_runs": 0,
+  "top_spender_won_runs": 0,
+  "median_winner_bought_real": 1996,
+  "median_winner_goods_real": 1736,
+  "median_winner_cash_nominal": 240,
+  "median_town_bought_real": 46142,
+  "median_town_consumed_real": 4494,
+  "median_richest_cash_nominal": 3950,
+  "median_richest_cash_rank": 47.0,
+  "median_top_saver_rank": 48.0,
+  "median_winner_days_led_money": 21.5
+ },
+ "winner_learn": {
+  "median_winner_learn_per_day": 3.0,
+  "median_town_avg_learn_per_day": 1.04,
+  "winner_learned_more_than_town_avg_runs": 97
+ },
+ "winner_waste": {
+  "median_winner_waste_per_day": 0.0,
+  "median_town_avg_waste_per_day": 0.86,
+  "winner_wasted_less_than_town_avg_runs": 97
+ },
+ "winner_skill_gain": {
+  "median_winner_skill_gain": 0.186
+ },
+ "winner_reputation": {
+  "median_winner_rep": 1.0,
+  "distribution_buckets": {
+   ">=0.9": 93,
+   "0.7-0.9": 4,
+   "0.5-0.7": 3,
+   "<0.5": 0
+  }
+ },
+ "median_winning_margin": 121,
+ "median_winning_margin_pct": 6.88,
+ "winner_is_final_leader_runs": 11,
+ "median_lead_changes": 25.0,
+ "median_money_lead_changes": 3.0,
+ "median_winner_followers_peak": 21.0,
+ "median_bankrupt_per_town": 32.0,
+ "mean_lies_per_town": 1379,
+ "mean_caught_per_town": 901,
+ "mean_flops_per_town": 5.2,
+ "mean_final_mean_rep": 0.318,
+ "mean_final_mean_skill": 0.822,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Teresa",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2040,
+   "winner_goods_real": 1766,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1781,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.12,
+   "winner_skill_start": 0.88,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 23,
+   "total_bought_real": 45611,
+   "total_consumed_real": 4578,
+   "winning_margin": 179,
+   "winning_margin_pct": 10.04,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1351,
+   "total_caught": 868,
+   "total_flops": 5,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Teresa",
+   "biggest_stockpiler_bought_real": 2040,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "George",
+   "richest_cash_nominal": 5121,
+   "richest_cash_rank": 44,
+   "top_saver_rank": 44,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 37,
+    "saver": 18,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Teresa",
+     "money": 1781,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Ronald",
+     "money": 1522,
+     "rank": 3
+    },
+    "saver": {
+     "name": "George",
+     "money": 320,
+     "rank": 44
+    },
+    "spender": {
+     "name": "Jacob",
+     "money": 20,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2358,
+   "winner_goods_real": 2038,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2053,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.107,
+   "winner_skill_start": 0.893,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 26,
+   "total_bought_real": 49228,
+   "total_consumed_real": 3137,
+   "winning_margin": 691,
+   "winning_margin_pct": 33.65,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1644,
+   "total_caught": 1091,
+   "total_flops": 8,
+   "total_bankrupt": 25,
+   "total_deaths": 0,
+   "total_out": 25,
+   "biggest_stockpiler": "Mark",
+   "biggest_stockpiler_bought_real": 2358,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Cheryl",
+   "richest_cash_nominal": 5038,
+   "richest_cash_rank": 48,
+   "top_saver_rank": 48,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 41,
+    "saver": 15,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Mark",
+     "money": 2053,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Aaron",
+     "money": 1103,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Cheryl",
+     "money": 315,
+     "rank": 48
+    },
+    "spender": {
+     "name": "George",
+     "money": 16,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Jonathan",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1922,
+   "winner_goods_real": 1668,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1683,
+   "winner_rep": 0.94,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.347,
+   "winner_skill_start": 0.653,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 19,
+   "total_bought_real": 48457,
+   "total_consumed_real": 5000,
+   "winning_margin": 198,
+   "winning_margin_pct": 11.75,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1469,
+   "total_caught": 931,
+   "total_flops": 8,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Jonathan",
+   "biggest_stockpiler_bought_real": 1922,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Mark",
+   "richest_cash_nominal": 3863,
+   "richest_cash_rank": 51,
+   "top_saver_rank": 51,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 35,
+    "saver": 22,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jonathan",
+     "money": 1683,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Charles",
+     "money": 1127,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Mark",
+     "money": 241,
+     "rank": 51
+    },
+    "spender": {
+     "name": "Gary",
+     "money": 19,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Amanda",
+   "winner_strategy": "grinder",
+   "winner_stance": "chaser",
+   "winner_bought_real": 1458,
+   "winner_goods_real": 1281,
+   "winner_cash_nominal": 1207,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1356,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.478,
+   "winner_skill_start": 0.522,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 2,
+   "total_bought_real": 42414,
+   "total_consumed_real": 6812,
+   "winning_margin": 15,
+   "winning_margin_pct": 1.14,
+   "lead_changes": 22,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1554,
+   "total_caught": 1058,
+   "total_flops": 2,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Daniel",
+   "biggest_stockpiler_bought_real": 1545,
+   "biggest_stockpiler_rank": 2,
+   "richest_cash": "Ann",
+   "richest_cash_nominal": 4561,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 22,
+    "chaser": 33,
+    "saver": 27,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Daniel",
+     "money": 1341,
+     "rank": 2
+    },
+    "chaser": {
+     "name": "Amanda",
+     "money": 1356,
+     "rank": 1
+    },
+    "saver": {
+     "name": "Ann",
+     "money": 285,
+     "rank": 43
+    },
+    "spender": {
+     "name": "Kenneth",
+     "money": 19,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Timothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1990,
+   "winner_goods_real": 1738,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1753,
+   "winner_rep": 0.853,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.44,
+   "winner_skill_start": 0.56,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 10,
+   "total_bought_real": 52746,
+   "total_consumed_real": 2956,
+   "winning_margin": 41,
+   "winning_margin_pct": 2.35,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1358,
+   "total_caught": 888,
+   "total_flops": 4,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Timothy",
+   "biggest_stockpiler_bought_real": 1990,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Scott",
+   "richest_cash_nominal": 3925,
+   "richest_cash_rank": 53,
+   "top_saver_rank": 53,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 30,
+    "saver": 25,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Timothy",
+     "money": 1753,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jerry",
+     "money": 1144,
+     "rank": 16
+    },
+    "saver": {
+     "name": "Scott",
+     "money": 245,
+     "rank": 53
+    },
+    "spender": {
+     "name": "Jennifer",
+     "money": 17,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1897,
+   "winner_goods_real": 1640,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1655,
+   "winner_rep": 0.926,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.201,
+   "winner_skill_start": 0.799,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 18,
+   "total_bought_real": 47699,
+   "total_consumed_real": 5253,
+   "winning_margin": 83,
+   "winning_margin_pct": 5.0,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1413,
+   "total_caught": 900,
+   "total_flops": 6,
+   "total_bankrupt": 31,
+   "total_deaths": 0,
+   "total_out": 31,
+   "biggest_stockpiler": "Elizabeth",
+   "biggest_stockpiler_bought_real": 1897,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Lisa",
+   "richest_cash_nominal": 4473,
+   "richest_cash_rank": 51,
+   "top_saver_rank": 51,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 35,
+    "saver": 21,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Elizabeth",
+     "money": 1655,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "James",
+     "money": 1406,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Lisa",
+     "money": 280,
+     "rank": 51
+    },
+    "spender": {
+     "name": "Joyce",
+     "money": 21,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1979,
+   "winner_goods_real": 1707,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1722,
+   "winner_rep": 0.944,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.212,
+   "winner_skill_start": 0.788,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 12,
+   "total_bought_real": 52083,
+   "total_consumed_real": 1833,
+   "winning_margin": 17,
+   "winning_margin_pct": 0.97,
+   "lead_changes": 24,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 4,
+   "total_lies": 1394,
+   "total_caught": 864,
+   "total_flops": 4,
+   "total_bankrupt": 37,
+   "total_deaths": 0,
+   "total_out": 37,
+   "biggest_stockpiler": "Dorothy",
+   "biggest_stockpiler_bought_real": 1979,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Kenneth",
+   "richest_cash_nominal": 2646,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 36,
+    "saver": 24,
+    "spender": 12
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Dorothy",
+     "money": 1722,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Deborah",
+     "money": 1354,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Kenneth",
+     "money": 165,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Sarah",
+     "money": 17,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "Teresa",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2260,
+   "winner_goods_real": 1961,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1976,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.27,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.7,
+   "winner_skill_gain": 0.204,
+   "winner_skill_start": 0.796,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 23,
+   "total_bought_real": 57709,
+   "total_consumed_real": 3971,
+   "winning_margin": 226,
+   "winning_margin_pct": 11.46,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1310,
+   "total_caught": 917,
+   "total_flops": 4,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Teresa",
+   "biggest_stockpiler_bought_real": 2260,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Steven",
+   "richest_cash_nominal": 1182,
+   "richest_cash_rank": 12,
+   "top_saver_rank": 69,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 38,
+    "saver": 16,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Teresa",
+     "money": 1976,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Aaron",
+     "money": 1227,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Timothy",
+     "money": 14,
+     "rank": 69
+    },
+    "spender": {
+     "name": "Dorothy",
+     "money": 21,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2159,
+   "winner_goods_real": 1871,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1886,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.98,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.303,
+   "winner_skill_start": 0.697,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 28,
+   "total_bought_real": 42239,
+   "total_consumed_real": 5673,
+   "winning_margin": 271,
+   "winning_margin_pct": 14.36,
+   "lead_changes": 24,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1297,
+   "total_caught": 856,
+   "total_flops": 5,
+   "total_bankrupt": 37,
+   "total_deaths": 0,
+   "total_out": 37,
+   "biggest_stockpiler": "Tyler",
+   "biggest_stockpiler_bought_real": 2159,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Richard",
+   "richest_cash_nominal": 3108,
+   "richest_cash_rank": 48,
+   "top_saver_rank": 48,
+   "stance_counts": {
+    "stockpiler": 21,
+    "chaser": 37,
+    "saver": 19,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Tyler",
+     "money": 1886,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Emily",
+     "money": 1186,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Richard",
+     "money": 194,
+     "rank": 48
+    },
+    "spender": {
+     "name": "Sarah",
+     "money": 21,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1973,
+   "winner_goods_real": 1713,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1728,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.79,
+   "winner_skill_gain": 0.404,
+   "winner_skill_start": 0.596,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 22,
+   "total_bought_real": 43894,
+   "total_consumed_real": 4008,
+   "winning_margin": 68,
+   "winning_margin_pct": 3.92,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1293,
+   "total_caught": 859,
+   "total_flops": 7,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Robert",
+   "biggest_stockpiler_bought_real": 1973,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Joyce",
+   "richest_cash_nominal": 3242,
+   "richest_cash_rank": 49,
+   "top_saver_rank": 49,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 31,
+    "saver": 21,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Robert",
+     "money": 1728,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Stephen",
+     "money": 1270,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Joyce",
+     "money": 203,
+     "rank": 49
+    },
+    "spender": {
+     "name": "Jennifer",
+     "money": 17,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1972,
+   "winner_goods_real": 1702,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1717,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.189,
+   "winner_skill_start": 0.811,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 9,
+   "total_bought_real": 41944,
+   "total_consumed_real": 5779,
+   "winning_margin": 82,
+   "winning_margin_pct": 4.75,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1518,
+   "total_caught": 980,
+   "total_flops": 5,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Raymond",
+   "biggest_stockpiler_bought_real": 1972,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Gloria",
+   "richest_cash_nominal": 4879,
+   "richest_cash_rank": 37,
+   "top_saver_rank": 37,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 36,
+    "saver": 15,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Raymond",
+     "money": 1717,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jennifer",
+     "money": 1635,
+     "rank": 2
+    },
+    "saver": {
+     "name": "Gloria",
+     "money": 305,
+     "rank": 37
+    },
+    "spender": {
+     "name": "Kelly",
+     "money": 19,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Jack",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1898,
+   "winner_goods_real": 1639,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1654,
+   "winner_rep": 0.93,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.092,
+   "winner_skill_start": 0.908,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 30,
+   "total_bought_real": 35643,
+   "total_consumed_real": 6907,
+   "winning_margin": 409,
+   "winning_margin_pct": 24.74,
+   "lead_changes": 27,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1594,
+   "total_caught": 1029,
+   "total_flops": 3,
+   "total_bankrupt": 36,
+   "total_deaths": 0,
+   "total_out": 36,
+   "biggest_stockpiler": "Jack",
+   "biggest_stockpiler_bought_real": 1898,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Victoria",
+   "richest_cash_nominal": 5334,
+   "richest_cash_rank": 36,
+   "top_saver_rank": 36,
+   "stance_counts": {
+    "stockpiler": 22,
+    "chaser": 30,
+    "saver": 20,
+    "spender": 28
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jack",
+     "money": 1654,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Joyce",
+     "money": 1245,
+     "rank": 2
+    },
+    "saver": {
+     "name": "Victoria",
+     "money": 333,
+     "rank": 36
+    },
+    "spender": {
+     "name": "Steven",
+     "money": 20,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "Richard",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2000,
+   "winner_goods_real": 1739,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1754,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.83,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.02,
+   "winner_skill_gain": 0.301,
+   "winner_skill_start": 0.699,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 21,
+   "total_bought_real": 44684,
+   "total_consumed_real": 5873,
+   "winning_margin": 288,
+   "winning_margin_pct": 16.44,
+   "lead_changes": 27,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1492,
+   "total_caught": 988,
+   "total_flops": 6,
+   "total_bankrupt": 35,
+   "total_deaths": 0,
+   "total_out": 35,
+   "biggest_stockpiler": "Richard",
+   "biggest_stockpiler_bought_real": 2000,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Justin",
+   "richest_cash_nominal": 6057,
+   "richest_cash_rank": 42,
+   "top_saver_rank": 42,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 32,
+    "saver": 18,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Richard",
+     "money": 1754,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "John",
+     "money": 1364,
+     "rank": 3
+    },
+    "saver": {
+     "name": "Justin",
+     "money": 379,
+     "rank": 42
+    },
+    "spender": {
+     "name": "Hannah",
+     "money": 20,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1659,
+   "winner_goods_real": 1444,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1459,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.73,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.304,
+   "winner_skill_start": 0.696,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 17,
+   "total_bought_real": 37578,
+   "total_consumed_real": 4097,
+   "winning_margin": 127,
+   "winning_margin_pct": 8.68,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1359,
+   "total_caught": 855,
+   "total_flops": 10,
+   "total_bankrupt": 40,
+   "total_deaths": 0,
+   "total_out": 40,
+   "biggest_stockpiler": "Nancy",
+   "biggest_stockpiler_bought_real": 1659,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Christine",
+   "richest_cash_nominal": 3106,
+   "richest_cash_rank": 40,
+   "top_saver_rank": 40,
+   "stance_counts": {
+    "stockpiler": 21,
+    "chaser": 41,
+    "saver": 22,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Nancy",
+     "money": 1459,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Betty",
+     "money": 1181,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Christine",
+     "money": 194,
+     "rank": 40
+    },
+    "spender": {
+     "name": "Deborah",
+     "money": 20,
+     "rank": 53
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1951,
+   "winner_goods_real": 1682,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1697,
+   "winner_rep": 0.921,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.81,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 27,
+   "total_bought_real": 35751,
+   "total_consumed_real": 6675,
+   "winning_margin": 326,
+   "winning_margin_pct": 19.18,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1463,
+   "total_caught": 962,
+   "total_flops": 8,
+   "total_bankrupt": 43,
+   "total_deaths": 0,
+   "total_out": 43,
+   "biggest_stockpiler": "Benjamin",
+   "biggest_stockpiler_bought_real": 1951,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Ashley",
+   "richest_cash_nominal": 5487,
+   "richest_cash_rank": 33,
+   "top_saver_rank": 33,
+   "stance_counts": {
+    "stockpiler": 18,
+    "chaser": 31,
+    "saver": 28,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Benjamin",
+     "money": 1697,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Betty",
+     "money": 1153,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Ashley",
+     "money": 343,
+     "rank": 33
+    },
+    "spender": {
+     "name": "Sandra",
+     "money": 28,
+     "rank": 46
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "John",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1698,
+   "winner_goods_real": 1484,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1499,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.75,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.266,
+   "winner_skill_start": 0.734,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 1,
+   "total_bought_real": 48405,
+   "total_consumed_real": 4513,
+   "winning_margin": 15,
+   "winning_margin_pct": 1.02,
+   "lead_changes": 25,
+   "money_lead_changes": 11,
+   "distinct_money_leaders": 5,
+   "total_lies": 1531,
+   "total_caught": 1029,
+   "total_flops": 5,
+   "total_bankrupt": 37,
+   "total_deaths": 0,
+   "total_out": 37,
+   "biggest_stockpiler": "John",
+   "biggest_stockpiler_bought_real": 1698,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Jerry",
+   "richest_cash_nominal": 1084,
+   "richest_cash_rank": 21,
+   "top_saver_rank": 61,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 37,
+    "saver": 18,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "John",
+     "money": 1499,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Olivia",
+     "money": 1391,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Nancy",
+     "money": 8,
+     "rank": 61
+    },
+    "spender": {
+     "name": "Catherine",
+     "money": 19,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1969,
+   "winner_goods_real": 1710,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1725,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.97,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.36,
+   "winner_skill_start": 0.64,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 16,
+   "total_bought_real": 39719,
+   "total_consumed_real": 3853,
+   "winning_margin": 156,
+   "winning_margin_pct": 9.04,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1650,
+   "total_caught": 1059,
+   "total_flops": 6,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Karen",
+   "biggest_stockpiler_bought_real": 1969,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Ann",
+   "richest_cash_nominal": 5217,
+   "richest_cash_rank": 42,
+   "top_saver_rank": 42,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 38,
+    "saver": 22,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Karen",
+     "money": 1725,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Michelle",
+     "money": 1133,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Ann",
+     "money": 326,
+     "rank": 42
+    },
+    "spender": {
+     "name": "Richard",
+     "money": 21,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2085,
+   "winner_goods_real": 1803,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1818,
+   "winner_rep": 0.98,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 19,
+   "total_bought_real": 54004,
+   "total_consumed_real": 4917,
+   "winning_margin": 152,
+   "winning_margin_pct": 8.37,
+   "lead_changes": 28,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1413,
+   "total_caught": 870,
+   "total_flops": 5,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Raymond",
+   "biggest_stockpiler_bought_real": 2085,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Kelly",
+   "richest_cash_nominal": 4939,
+   "richest_cash_rank": 49,
+   "top_saver_rank": 49,
+   "stance_counts": {
+    "stockpiler": 33,
+    "chaser": 33,
+    "saver": 11,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Raymond",
+     "money": 1818,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Brandon",
+     "money": 1167,
+     "rank": 14
+    },
+    "saver": {
+     "name": "Kelly",
+     "money": 309,
+     "rank": 49
+    },
+    "spender": {
+     "name": "Debra",
+     "money": 18,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "Ann",
+   "winner_strategy": "scholar",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1876,
+   "winner_goods_real": 1617,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1632,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.006,
+   "winner_skill_start": 0.994,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 24,
+   "total_bought_real": 41101,
+   "total_consumed_real": 4926,
+   "winning_margin": 288,
+   "winning_margin_pct": 17.66,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1229,
+   "total_caught": 825,
+   "total_flops": 6,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Ann",
+   "biggest_stockpiler_bought_real": 1876,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "William",
+   "richest_cash_nominal": 4330,
+   "richest_cash_rank": 41,
+   "top_saver_rank": 41,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 32,
+    "saver": 17,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Ann",
+     "money": 1632,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Michelle",
+     "money": 1174,
+     "rank": 7
+    },
+    "saver": {
+     "name": "William",
+     "money": 271,
+     "rank": 41
+    },
+    "spender": {
+     "name": "Sarah",
+     "money": 17,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1963,
+   "winner_goods_real": 1687,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1702,
+   "winner_rep": 0.926,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.014,
+   "winner_skill_start": 0.986,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 30,
+   "total_bought_real": 47018,
+   "total_consumed_real": 5539,
+   "winning_margin": 217,
+   "winning_margin_pct": 12.75,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1359,
+   "total_caught": 853,
+   "total_flops": 4,
+   "total_bankrupt": 36,
+   "total_deaths": 0,
+   "total_out": 36,
+   "biggest_stockpiler": "Karen",
+   "biggest_stockpiler_bought_real": 1963,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Joshua",
+   "richest_cash_nominal": 2983,
+   "richest_cash_rank": 50,
+   "top_saver_rank": 50,
+   "stance_counts": {
+    "stockpiler": 32,
+    "chaser": 26,
+    "saver": 16,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Karen",
+     "money": 1702,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Benjamin",
+     "money": 1079,
+     "rank": 12
+    },
+    "saver": {
+     "name": "Joshua",
+     "money": 186,
+     "rank": 50
+    },
+    "spender": {
+     "name": "Mary",
+     "money": 21,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Debra",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1778,
+   "winner_goods_real": 1547,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1562,
+   "winner_rep": 0.955,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.88,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.421,
+   "winner_skill_start": 0.579,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 7,
+   "total_bought_real": 40370,
+   "total_consumed_real": 4539,
+   "winning_margin": 16,
+   "winning_margin_pct": 1.03,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1577,
+   "total_caught": 1075,
+   "total_flops": 10,
+   "total_bankrupt": 38,
+   "total_deaths": 0,
+   "total_out": 38,
+   "biggest_stockpiler": "Debra",
+   "biggest_stockpiler_bought_real": 1778,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Nancy",
+   "richest_cash_nominal": 5531,
+   "richest_cash_rank": 39,
+   "top_saver_rank": 39,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 36,
+    "saver": 17,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Debra",
+     "money": 1562,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Richard",
+     "money": 1403,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Nancy",
+     "money": 346,
+     "rank": 39
+    },
+    "spender": {
+     "name": "Paul",
+     "money": 17,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2134,
+   "winner_goods_real": 1837,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1852,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.033,
+   "winner_skill_start": 0.967,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 23,
+   "total_bought_real": 39593,
+   "total_consumed_real": 5760,
+   "winning_margin": 158,
+   "winning_margin_pct": 8.53,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1292,
+   "total_caught": 861,
+   "total_flops": 5,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Nancy",
+   "biggest_stockpiler_bought_real": 2134,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Daniel",
+   "richest_cash_nominal": 4611,
+   "richest_cash_rank": 42,
+   "top_saver_rank": 42,
+   "stance_counts": {
+    "stockpiler": 22,
+    "chaser": 32,
+    "saver": 23,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Nancy",
+     "money": 1852,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Alexander",
+     "money": 1119,
+     "rank": 9
+    },
+    "saver": {
+     "name": "Daniel",
+     "money": 288,
+     "rank": 42
+    },
+    "spender": {
+     "name": "Ronald",
+     "money": 22,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1966,
+   "winner_goods_real": 1715,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1730,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.449,
+   "winner_skill_start": 0.551,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 12,
+   "total_bought_real": 38939,
+   "total_consumed_real": 5940,
+   "winning_margin": 78,
+   "winning_margin_pct": 4.49,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1381,
+   "total_caught": 890,
+   "total_flops": 9,
+   "total_bankrupt": 35,
+   "total_deaths": 0,
+   "total_out": 35,
+   "biggest_stockpiler": "Mark",
+   "biggest_stockpiler_bought_real": 1966,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "James",
+   "richest_cash_nominal": 4268,
+   "richest_cash_rank": 42,
+   "top_saver_rank": 42,
+   "stance_counts": {
+    "stockpiler": 20,
+    "chaser": 36,
+    "saver": 19,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Mark",
+     "money": 1730,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Joseph",
+     "money": 1160,
+     "rank": 8
+    },
+    "saver": {
+     "name": "James",
+     "money": 267,
+     "rank": 42
+    },
+    "spender": {
+     "name": "Daniel",
+     "money": 20,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Rebecca",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2212,
+   "winner_goods_real": 1907,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1922,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.82,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.004,
+   "winner_skill_start": 0.996,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 30,
+   "winner_days_led_money": 27,
+   "total_bought_real": 38827,
+   "total_consumed_real": 6354,
+   "winning_margin": 67,
+   "winning_margin_pct": 3.5,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1534,
+   "total_caught": 942,
+   "total_flops": 7,
+   "total_bankrupt": 41,
+   "total_deaths": 0,
+   "total_out": 41,
+   "biggest_stockpiler": "Rebecca",
+   "biggest_stockpiler_bought_real": 2212,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "John",
+   "richest_cash_nominal": 4546,
+   "richest_cash_rank": 38,
+   "top_saver_rank": 38,
+   "stance_counts": {
+    "stockpiler": 17,
+    "chaser": 37,
+    "saver": 19,
+    "spender": 27
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Rebecca",
+     "money": 1922,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Richard",
+     "money": 1060,
+     "rank": 11
+    },
+    "saver": {
+     "name": "John",
+     "money": 284,
+     "rank": 38
+    },
+    "spender": {
+     "name": "Mary",
+     "money": 21,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2094,
+   "winner_goods_real": 1806,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1821,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 25,
+   "total_bought_real": 46596,
+   "total_consumed_real": 4829,
+   "winning_margin": 147,
+   "winning_margin_pct": 8.07,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1423,
+   "total_caught": 956,
+   "total_flops": 1,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Stephen",
+   "biggest_stockpiler_bought_real": 2094,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Paul",
+   "richest_cash_nominal": 3474,
+   "richest_cash_rank": 49,
+   "top_saver_rank": 49,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 32,
+    "saver": 24,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Stephen",
+     "money": 1821,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Lawrence",
+     "money": 1166,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Paul",
+     "money": 217,
+     "rank": 49
+    },
+    "spender": {
+     "name": "Kelly",
+     "money": 19,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Susan",
+   "winner_strategy": "scholar",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1467,
+   "winner_goods_real": 1264,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1279,
+   "winner_rep": 0.962,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.007,
+   "winner_skill_start": 0.993,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 12,
+   "total_bought_real": 32122,
+   "total_consumed_real": 4250,
+   "winning_margin": 22,
+   "winning_margin_pct": 1.73,
+   "lead_changes": 26,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 4,
+   "total_lies": 1280,
+   "total_caught": 838,
+   "total_flops": 7,
+   "total_bankrupt": 36,
+   "total_deaths": 0,
+   "total_out": 36,
+   "biggest_stockpiler": "Susan",
+   "biggest_stockpiler_bought_real": 1467,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Nancy",
+   "richest_cash_nominal": 5060,
+   "richest_cash_rank": 35,
+   "top_saver_rank": 35,
+   "stance_counts": {
+    "stockpiler": 19,
+    "chaser": 31,
+    "saver": 27,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Susan",
+     "money": 1279,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Andrew",
+     "money": 1008,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Nancy",
+     "money": 316,
+     "rank": 35
+    },
+    "spender": {
+     "name": "Dorothy",
+     "money": 17,
+     "rank": 56
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Ashley",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2150,
+   "winner_goods_real": 1858,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1873,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.17,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.79,
+   "winner_skill_gain": 0.041,
+   "winner_skill_start": 0.959,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 25,
+   "total_bought_real": 40203,
+   "total_consumed_real": 4719,
+   "winning_margin": 389,
+   "winning_margin_pct": 20.74,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1387,
+   "total_caught": 936,
+   "total_flops": 7,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Ashley",
+   "biggest_stockpiler_bought_real": 2150,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Frank",
+   "richest_cash_nominal": 3786,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 23,
+    "chaser": 39,
+    "saver": 19,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Ashley",
+     "money": 1873,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Rebecca",
+     "money": 1193,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Frank",
+     "money": 237,
+     "rank": 43
+    },
+    "spender": {
+     "name": "Robert",
+     "money": 18,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1909,
+   "winner_goods_real": 1633,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1648,
+   "winner_rep": 0.7,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.72,
+   "winner_skill_gain": 0.051,
+   "winner_skill_start": 0.949,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 26,
+   "total_bought_real": 44377,
+   "total_consumed_real": 2334,
+   "winning_margin": 77,
+   "winning_margin_pct": 4.64,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1277,
+   "total_caught": 822,
+   "total_flops": 5,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Kimberly",
+   "biggest_stockpiler_bought_real": 1909,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Stephen",
+   "richest_cash_nominal": 3983,
+   "richest_cash_rank": 50,
+   "top_saver_rank": 50,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 29,
+    "saver": 24,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kimberly",
+     "money": 1648,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Brandon",
+     "money": 1265,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Stephen",
+     "money": 249,
+     "rank": 50
+    },
+    "spender": {
+     "name": "Amanda",
+     "money": 17,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Olivia",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2267,
+   "winner_goods_real": 1961,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1976,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.77,
+   "winner_skill_gain": 0.213,
+   "winner_skill_start": 0.787,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 30,
+   "total_bought_real": 46283,
+   "total_consumed_real": 3893,
+   "winning_margin": 283,
+   "winning_margin_pct": 14.31,
+   "lead_changes": 21,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1290,
+   "total_caught": 861,
+   "total_flops": 5,
+   "total_bankrupt": 37,
+   "total_deaths": 0,
+   "total_out": 37,
+   "biggest_stockpiler": "Olivia",
+   "biggest_stockpiler_bought_real": 2267,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Gloria",
+   "richest_cash_nominal": 2899,
+   "richest_cash_rank": 52,
+   "top_saver_rank": 52,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 30,
+    "saver": 28,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Olivia",
+     "money": 1976,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jack",
+     "money": 1235,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Gloria",
+     "money": 181,
+     "rank": 52
+    },
+    "spender": {
+     "name": "Stephen",
+     "money": 27,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2055,
+   "winner_goods_real": 1783,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1798,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.86,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.161,
+   "winner_skill_start": 0.839,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 26,
+   "total_bought_real": 40708,
+   "total_consumed_real": 8367,
+   "winning_margin": 190,
+   "winning_margin_pct": 10.57,
+   "lead_changes": 22,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1373,
+   "total_caught": 891,
+   "total_flops": 7,
+   "total_bankrupt": 31,
+   "total_deaths": 0,
+   "total_out": 31,
+   "biggest_stockpiler": "Kimberly",
+   "biggest_stockpiler_bought_real": 2055,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Susan",
+   "richest_cash_nominal": 4003,
+   "richest_cash_rank": 41,
+   "top_saver_rank": 41,
+   "stance_counts": {
+    "stockpiler": 18,
+    "chaser": 33,
+    "saver": 24,
+    "spender": 25
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kimberly",
+     "money": 1798,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Steven",
+     "money": 1075,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Susan",
+     "money": 250,
+     "rank": 41
+    },
+    "spender": {
+     "name": "Linda",
+     "money": 23,
+     "rank": 52
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1859,
+   "winner_goods_real": 1611,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1626,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.079,
+   "winner_skill_start": 0.921,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 6,
+   "total_bought_real": 48701,
+   "total_consumed_real": 5024,
+   "winning_margin": 0,
+   "winning_margin_pct": 0.0,
+   "lead_changes": 23,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 3,
+   "total_lies": 1625,
+   "total_caught": 1057,
+   "total_flops": 7,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Mary",
+   "biggest_stockpiler_bought_real": 1875,
+   "biggest_stockpiler_rank": 2,
+   "richest_cash": "Heather",
+   "richest_cash_nominal": 3733,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 37,
+    "saver": 12,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Mary",
+     "money": 1626,
+     "rank": 2
+    },
+    "chaser": {
+     "name": "William",
+     "money": 1111,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Heather",
+     "money": 233,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Joyce",
+     "money": 20,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1903,
+   "winner_goods_real": 1636,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1651,
+   "winner_rep": 0.911,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.69,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 20,
+   "total_bought_real": 53867,
+   "total_consumed_real": 2805,
+   "winning_margin": 37,
+   "winning_margin_pct": 2.25,
+   "lead_changes": 27,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1423,
+   "total_caught": 930,
+   "total_flops": 3,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Nancy",
+   "biggest_stockpiler_bought_real": 1903,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Deborah",
+   "richest_cash_nominal": 3465,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 34,
+    "saver": 22,
+    "spender": 14
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Nancy",
+     "money": 1651,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Andrew",
+     "money": 1521,
+     "rank": 3
+    },
+    "saver": {
+     "name": "Deborah",
+     "money": 217,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Olivia",
+     "money": 19,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "Nicholas",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1949,
+   "winner_goods_real": 1679,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1694,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 30,
+   "total_bought_real": 43976,
+   "total_consumed_real": 3812,
+   "winning_margin": 348,
+   "winning_margin_pct": 20.53,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1473,
+   "total_caught": 950,
+   "total_flops": 6,
+   "total_bankrupt": 31,
+   "total_deaths": 0,
+   "total_out": 31,
+   "biggest_stockpiler": "Nicholas",
+   "biggest_stockpiler_bought_real": 1949,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Brian",
+   "richest_cash_nominal": 4140,
+   "richest_cash_rank": 45,
+   "top_saver_rank": 45,
+   "stance_counts": {
+    "stockpiler": 33,
+    "chaser": 27,
+    "saver": 20,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Nicholas",
+     "money": 1694,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Timothy",
+     "money": 1128,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Brian",
+     "money": 259,
+     "rank": 45
+    },
+    "spender": {
+     "name": "Maria",
+     "money": 19,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Victoria",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1654,
+   "winner_goods_real": 1415,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1430,
+   "winner_rep": 0.643,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.78,
+   "winner_skill_gain": 0.187,
+   "winner_skill_start": 0.813,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 11,
+   "winner_days_led_money": 29,
+   "total_bought_real": 43984,
+   "total_consumed_real": 4281,
+   "winning_margin": 125,
+   "winning_margin_pct": 8.71,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1279,
+   "total_caught": 842,
+   "total_flops": 4,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Victoria",
+   "biggest_stockpiler_bought_real": 1654,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Amanda",
+   "richest_cash_nominal": 4391,
+   "richest_cash_rank": 50,
+   "top_saver_rank": 50,
+   "stance_counts": {
+    "stockpiler": 34,
+    "chaser": 26,
+    "saver": 19,
+    "spender": 21
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Victoria",
+     "money": 1430,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Kathryn",
+     "money": 1196,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Amanda",
+     "money": 274,
+     "rank": 50
+    },
+    "spender": {
+     "name": "Ryan",
+     "money": 16,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2098,
+   "winner_goods_real": 1828,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1843,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.94,
+   "winner_skill_gain": 0.223,
+   "winner_skill_start": 0.777,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 18,
+   "total_bought_real": 49217,
+   "total_consumed_real": 4975,
+   "winning_margin": 421,
+   "winning_margin_pct": 22.81,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1538,
+   "total_caught": 1019,
+   "total_flops": 5,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Kimberly",
+   "biggest_stockpiler_bought_real": 2098,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Eric",
+   "richest_cash_nominal": 1177,
+   "richest_cash_rank": 8,
+   "top_saver_rank": 59,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 39,
+    "saver": 15,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kimberly",
+     "money": 1843,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Victoria",
+     "money": 1423,
+     "rank": 2
+    },
+    "saver": {
+     "name": "Dennis",
+     "money": 67,
+     "rank": 59
+    },
+    "spender": {
+     "name": "Alexander",
+     "money": 18,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "Jonathan",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1948,
+   "winner_goods_real": 1683,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1698,
+   "winner_rep": 0.927,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.76,
+   "winner_skill_gain": 0.249,
+   "winner_skill_start": 0.751,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 6,
+   "total_bought_real": 42922,
+   "total_consumed_real": 4427,
+   "winning_margin": 39,
+   "winning_margin_pct": 2.32,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1241,
+   "total_caught": 798,
+   "total_flops": 9,
+   "total_bankrupt": 34,
+   "total_deaths": 0,
+   "total_out": 34,
+   "biggest_stockpiler": "Jonathan",
+   "biggest_stockpiler_bought_real": 1948,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Julie",
+   "richest_cash_nominal": 4136,
+   "richest_cash_rank": 45,
+   "top_saver_rank": 45,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 33,
+    "saver": 16,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jonathan",
+     "money": 1698,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Rebecca",
+     "money": 1237,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Julie",
+     "money": 259,
+     "rank": 45
+    },
+    "spender": {
+     "name": "Matthew",
+     "money": 20,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "Margaret",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2218,
+   "winner_goods_real": 1911,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1926,
+   "winner_rep": 0.905,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.27,
+   "winner_skill_start": 0.73,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 30,
+   "total_bought_real": 41780,
+   "total_consumed_real": 5458,
+   "winning_margin": 453,
+   "winning_margin_pct": 23.53,
+   "lead_changes": 22,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1328,
+   "total_caught": 892,
+   "total_flops": 6,
+   "total_bankrupt": 31,
+   "total_deaths": 0,
+   "total_out": 31,
+   "biggest_stockpiler": "Margaret",
+   "biggest_stockpiler_bought_real": 2218,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "George",
+   "richest_cash_nominal": 5187,
+   "richest_cash_rank": 44,
+   "top_saver_rank": 44,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 29,
+    "saver": 26,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Margaret",
+     "money": 1926,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Michael",
+     "money": 1271,
+     "rank": 5
+    },
+    "saver": {
+     "name": "George",
+     "money": 324,
+     "rank": 44
+    },
+    "spender": {
+     "name": "Hannah",
+     "money": 23,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Timothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1959,
+   "winner_goods_real": 1687,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1702,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.71,
+   "winner_skill_gain": 0.007,
+   "winner_skill_start": 0.993,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 28,
+   "total_bought_real": 51894,
+   "total_consumed_real": 4316,
+   "winning_margin": 39,
+   "winning_margin_pct": 2.31,
+   "lead_changes": 20,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1220,
+   "total_caught": 784,
+   "total_flops": 0,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Timothy",
+   "biggest_stockpiler_bought_real": 1959,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Sarah",
+   "richest_cash_nominal": 4815,
+   "richest_cash_rank": 48,
+   "top_saver_rank": 48,
+   "stance_counts": {
+    "stockpiler": 34,
+    "chaser": 26,
+    "saver": 24,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Timothy",
+     "money": 1702,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Ashley",
+     "money": 1129,
+     "rank": 13
+    },
+    "saver": {
+     "name": "Sarah",
+     "money": 301,
+     "rank": 48
+    },
+    "spender": {
+     "name": "Richard",
+     "money": 25,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Kathryn",
+   "winner_strategy": "gambler",
+   "winner_stance": "chaser",
+   "winner_bought_real": 1767,
+   "winner_goods_real": 1530,
+   "winner_cash_nominal": 1056,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1596,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 0.866,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 20,
+   "total_bought_real": 43405,
+   "total_consumed_real": 3631,
+   "winning_margin": 196,
+   "winning_margin_pct": 12.26,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1332,
+   "total_caught": 899,
+   "total_flops": 8,
+   "total_bankrupt": 31,
+   "total_deaths": 0,
+   "total_out": 31,
+   "biggest_stockpiler": "Kathryn",
+   "biggest_stockpiler_bought_real": 1767,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Anthony",
+   "richest_cash_nominal": 5386,
+   "richest_cash_rank": 45,
+   "top_saver_rank": 45,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 34,
+    "saver": 23,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Thomas",
+     "money": 1401,
+     "rank": 2
+    },
+    "chaser": {
+     "name": "Kathryn",
+     "money": 1596,
+     "rank": 1
+    },
+    "saver": {
+     "name": "Anthony",
+     "money": 337,
+     "rank": 45
+    },
+    "spender": {
+     "name": "Jennifer",
+     "money": 18,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Charles",
+   "winner_strategy": "gambler",
+   "winner_stance": "chaser",
+   "winner_bought_real": 1941,
+   "winner_goods_real": 1684,
+   "winner_cash_nominal": 1141,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1756,
+   "winner_rep": 0.947,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.991,
+   "winner_skill_end": 0.991,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 16,
+   "total_bought_real": 48827,
+   "total_consumed_real": 5372,
+   "winning_margin": 56,
+   "winning_margin_pct": 3.17,
+   "lead_changes": 25,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1473,
+   "total_caught": 934,
+   "total_flops": 8,
+   "total_bankrupt": 40,
+   "total_deaths": 0,
+   "total_out": 40,
+   "biggest_stockpiler": "Elizabeth",
+   "biggest_stockpiler_bought_real": 1955,
+   "biggest_stockpiler_rank": 2,
+   "richest_cash": "Melissa",
+   "richest_cash_nominal": 3514,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 32,
+    "saver": 16,
+    "spender": 26
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Elizabeth",
+     "money": 1700,
+     "rank": 2
+    },
+    "chaser": {
+     "name": "Charles",
+     "money": 1756,
+     "rank": 1
+    },
+    "saver": {
+     "name": "Melissa",
+     "money": 220,
+     "rank": 47
+    },
+    "spender": {
+     "name": "Victoria",
+     "money": 22,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1791,
+   "winner_goods_real": 1528,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1543,
+   "winner_rep": 0.652,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.81,
+   "winner_skill_gain": 0.182,
+   "winner_skill_start": 0.818,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 10,
+   "winner_days_led_money": 30,
+   "total_bought_real": 50756,
+   "total_consumed_real": 3632,
+   "winning_margin": 73,
+   "winning_margin_pct": 4.73,
+   "lead_changes": 27,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1365,
+   "total_caught": 875,
+   "total_flops": 7,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Robert",
+   "biggest_stockpiler_bought_real": 1791,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Eric",
+   "richest_cash_nominal": 3735,
+   "richest_cash_rank": 49,
+   "top_saver_rank": 49,
+   "stance_counts": {
+    "stockpiler": 31,
+    "chaser": 34,
+    "saver": 19,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Robert",
+     "money": 1543,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Diane",
+     "money": 1321,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Eric",
+     "money": 233,
+     "rank": 49
+    },
+    "spender": {
+     "name": "Kathryn",
+     "money": 21,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Jerry",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2059,
+   "winner_goods_real": 1776,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1791,
+   "winner_rep": 0.984,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.072,
+   "winner_skill_start": 0.928,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 25,
+   "total_bought_real": 43627,
+   "total_consumed_real": 3803,
+   "winning_margin": 232,
+   "winning_margin_pct": 12.97,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1285,
+   "total_caught": 848,
+   "total_flops": 4,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Jerry",
+   "biggest_stockpiler_bought_real": 2059,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Amanda",
+   "richest_cash_nominal": 4049,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 23,
+    "chaser": 35,
+    "saver": 28,
+    "spender": 14
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jerry",
+     "money": 1791,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Anthony",
+     "money": 1294,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Amanda",
+     "money": 253,
+     "rank": 47
+    },
+    "spender": {
+     "name": "Linda",
+     "money": 21,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "John",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1995,
+   "winner_goods_real": 1725,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1740,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.262,
+   "winner_skill_start": 0.738,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 21,
+   "total_bought_real": 54217,
+   "total_consumed_real": 4423,
+   "winning_margin": 83,
+   "winning_margin_pct": 4.76,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1255,
+   "total_caught": 803,
+   "total_flops": 3,
+   "total_bankrupt": 25,
+   "total_deaths": 0,
+   "total_out": 25,
+   "biggest_stockpiler": "John",
+   "biggest_stockpiler_bought_real": 1995,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Jacqueline",
+   "richest_cash_nominal": 3079,
+   "richest_cash_rank": 55,
+   "top_saver_rank": 55,
+   "stance_counts": {
+    "stockpiler": 32,
+    "chaser": 31,
+    "saver": 21,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "John",
+     "money": 1740,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Gary",
+     "money": 1320,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Jacqueline",
+     "money": 192,
+     "rank": 55
+    },
+    "spender": {
+     "name": "Frank",
+     "money": 22,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2271,
+   "winner_goods_real": 1957,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1972,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.76,
+   "winner_skill_gain": 0.094,
+   "winner_skill_start": 0.906,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 30,
+   "total_bought_real": 38641,
+   "total_consumed_real": 6073,
+   "winning_margin": 587,
+   "winning_margin_pct": 29.76,
+   "lead_changes": 26,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1187,
+   "total_caught": 783,
+   "total_flops": 5,
+   "total_bankrupt": 39,
+   "total_deaths": 0,
+   "total_out": 39,
+   "biggest_stockpiler": "Jennifer",
+   "biggest_stockpiler_bought_real": 2271,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Jessica",
+   "richest_cash_nominal": 3382,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 22,
+    "saver": 32,
+    "spender": 21
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jennifer",
+     "money": 1972,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Dorothy",
+     "money": 971,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Jessica",
+     "money": 211,
+     "rank": 43
+    },
+    "spender": {
+     "name": "Patrick",
+     "money": 23,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2161,
+   "winner_goods_real": 1887,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1902,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.402,
+   "winner_skill_start": 0.598,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 25,
+   "total_bought_real": 45496,
+   "total_consumed_real": 6104,
+   "winning_margin": 321,
+   "winning_margin_pct": 16.9,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1396,
+   "total_caught": 949,
+   "total_flops": 2,
+   "total_bankrupt": 36,
+   "total_deaths": 0,
+   "total_out": 36,
+   "biggest_stockpiler": "Dorothy",
+   "biggest_stockpiler_bought_real": 2161,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Jack",
+   "richest_cash_nominal": 6302,
+   "richest_cash_rank": 42,
+   "top_saver_rank": 42,
+   "stance_counts": {
+    "stockpiler": 23,
+    "chaser": 29,
+    "saver": 17,
+    "spender": 31
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Dorothy",
+     "money": 1902,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Mary",
+     "money": 1295,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Jack",
+     "money": 394,
+     "rank": 42
+    },
+    "spender": {
+     "name": "Anthony",
+     "money": 19,
+     "rank": 55
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "Joseph",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1976,
+   "winner_goods_real": 1711,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1726,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.0,
+   "winner_skill_gain": 0.052,
+   "winner_skill_start": 0.948,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 26,
+   "total_bought_real": 42385,
+   "total_consumed_real": 6745,
+   "winning_margin": 118,
+   "winning_margin_pct": 6.84,
+   "lead_changes": 17,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1650,
+   "total_caught": 1057,
+   "total_flops": 12,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Joseph",
+   "biggest_stockpiler_bought_real": 1976,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Michelle",
+   "richest_cash_nominal": 2814,
+   "richest_cash_rank": 50,
+   "top_saver_rank": 50,
+   "stance_counts": {
+    "stockpiler": 22,
+    "chaser": 39,
+    "saver": 16,
+    "spender": 23
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Joseph",
+     "money": 1726,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Melissa",
+     "money": 1388,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Michelle",
+     "money": 176,
+     "rank": 50
+    },
+    "spender": {
+     "name": "Joshua",
+     "money": 22,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1951,
+   "winner_goods_real": 1688,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1703,
+   "winner_rep": 0.929,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.35,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.74,
+   "winner_skill_gain": 0.238,
+   "winner_skill_start": 0.762,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 14,
+   "total_bought_real": 50436,
+   "total_consumed_real": 4685,
+   "winning_margin": 5,
+   "winning_margin_pct": 0.29,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1221,
+   "total_caught": 826,
+   "total_flops": 2,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Jennifer",
+   "biggest_stockpiler_bought_real": 1951,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Alexander",
+   "richest_cash_nominal": 3737,
+   "richest_cash_rank": 49,
+   "top_saver_rank": 49,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 31,
+    "saver": 24,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jennifer",
+     "money": 1703,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Kevin",
+     "money": 1123,
+     "rank": 14
+    },
+    "saver": {
+     "name": "Alexander",
+     "money": 234,
+     "rank": 49
+    },
+    "spender": {
+     "name": "William",
+     "money": 18,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2106,
+   "winner_goods_real": 1845,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1860,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.77,
+   "winner_skill_gain": 0.266,
+   "winner_skill_start": 0.734,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 7,
+   "total_bought_real": 47873,
+   "total_consumed_real": 3319,
+   "winning_margin": 197,
+   "winning_margin_pct": 10.61,
+   "lead_changes": 19,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1134,
+   "total_caught": 787,
+   "total_flops": 7,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Benjamin",
+   "biggest_stockpiler_bought_real": 2106,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Maria",
+   "richest_cash_nominal": 3975,
+   "richest_cash_rank": 46,
+   "top_saver_rank": 46,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 33,
+    "saver": 19,
+    "spender": 22
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Benjamin",
+     "money": 1860,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Olivia",
+     "money": 1271,
+     "rank": 9
+    },
+    "saver": {
+     "name": "Maria",
+     "money": 248,
+     "rank": 46
+    },
+    "spender": {
+     "name": "Ashley",
+     "money": 17,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1897,
+   "winner_goods_real": 1622,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1637,
+   "winner_rep": 0.756,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.033,
+   "winner_skill_start": 0.967,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 29,
+   "total_bought_real": 42686,
+   "total_consumed_real": 3712,
+   "winning_margin": 91,
+   "winning_margin_pct": 5.53,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1342,
+   "total_caught": 878,
+   "total_flops": 2,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Jennifer",
+   "biggest_stockpiler_bought_real": 1897,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Dorothy",
+   "richest_cash_nominal": 4674,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 33,
+    "saver": 22,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jennifer",
+     "money": 1637,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Raymond",
+     "money": 1112,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Dorothy",
+     "money": 292,
+     "rank": 43
+    },
+    "spender": {
+     "name": "Tyler",
+     "money": 20,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Rachel",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2294,
+   "winner_goods_real": 1992,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2007,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.0,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 3,
+   "total_bought_real": 48303,
+   "total_consumed_real": 3210,
+   "winning_margin": 60,
+   "winning_margin_pct": 2.97,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1417,
+   "total_caught": 978,
+   "total_flops": 3,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Rachel",
+   "biggest_stockpiler_bought_real": 2294,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Joshua",
+   "richest_cash_nominal": 3596,
+   "richest_cash_rank": 50,
+   "top_saver_rank": 50,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 38,
+    "saver": 21,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Rachel",
+     "money": 2007,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jacqueline",
+     "money": 1109,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Joshua",
+     "money": 225,
+     "rank": 50
+    },
+    "spender": {
+     "name": "Sandra",
+     "money": 19,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2156,
+   "winner_goods_real": 1874,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1889,
+   "winner_rep": 0.95,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.94,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.242,
+   "winner_skill_start": 0.758,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 24,
+   "total_bought_real": 49785,
+   "total_consumed_real": 4379,
+   "winning_margin": 192,
+   "winning_margin_pct": 10.17,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1182,
+   "total_caught": 758,
+   "total_flops": 4,
+   "total_bankrupt": 38,
+   "total_deaths": 0,
+   "total_out": 38,
+   "biggest_stockpiler": "Linda",
+   "biggest_stockpiler_bought_real": 2156,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Kelly",
+   "richest_cash_nominal": 1352,
+   "richest_cash_rank": 55,
+   "top_saver_rank": 55,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 32,
+    "saver": 19,
+    "spender": 21
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Linda",
+     "money": 1889,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Michael",
+     "money": 1147,
+     "rank": 13
+    },
+    "saver": {
+     "name": "Kelly",
+     "money": 85,
+     "rank": 55
+    },
+    "spender": {
+     "name": "Jennifer",
+     "money": 26,
+     "rank": 58
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Aaron",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2108,
+   "winner_goods_real": 1828,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1843,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.81,
+   "winner_skill_gain": 0.231,
+   "winner_skill_start": 0.769,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 20,
+   "total_bought_real": 51391,
+   "total_consumed_real": 3744,
+   "winning_margin": 63,
+   "winning_margin_pct": 3.4,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1491,
+   "total_caught": 945,
+   "total_flops": 4,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Aaron",
+   "biggest_stockpiler_bought_real": 2108,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Brian",
+   "richest_cash_nominal": 1005,
+   "richest_cash_rank": 24,
+   "top_saver_rank": 68,
+   "stance_counts": {
+    "stockpiler": 32,
+    "chaser": 33,
+    "saver": 22,
+    "spender": 13
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Aaron",
+     "money": 1843,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Patrick",
+     "money": 1215,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Stephanie",
+     "money": 11,
+     "rank": 68
+    },
+    "spender": {
+     "name": "Betty",
+     "money": 19,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Lawrence",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1804,
+   "winner_goods_real": 1554,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1569,
+   "winner_rep": 0.932,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.73,
+   "winner_skill_gain": 0.007,
+   "winner_skill_start": 0.993,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 26,
+   "total_bought_real": 55499,
+   "total_consumed_real": 3003,
+   "winning_margin": 37,
+   "winning_margin_pct": 2.33,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1203,
+   "total_caught": 821,
+   "total_flops": 9,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Lawrence",
+   "biggest_stockpiler_bought_real": 1804,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Justin",
+   "richest_cash_nominal": 5313,
+   "richest_cash_rank": 52,
+   "top_saver_rank": 52,
+   "stance_counts": {
+    "stockpiler": 36,
+    "chaser": 26,
+    "saver": 22,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Lawrence",
+     "money": 1569,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Matthew",
+     "money": 1268,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Justin",
+     "money": 332,
+     "rank": 52
+    },
+    "spender": {
+     "name": "Scott",
+     "money": 16,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1914,
+   "winner_goods_real": 1644,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1659,
+   "winner_rep": 0.68,
+   "winner_lies_told": 8,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.88,
+   "winner_skill_gain": 0.117,
+   "winner_skill_start": 0.883,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 28,
+   "total_bought_real": 41559,
+   "total_consumed_real": 6792,
+   "winning_margin": 112,
+   "winning_margin_pct": 6.75,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 2,
+   "total_lies": 1405,
+   "total_caught": 947,
+   "total_flops": 4,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Jeffrey",
+   "biggest_stockpiler_bought_real": 1914,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Benjamin",
+   "richest_cash_nominal": 4866,
+   "richest_cash_rank": 41,
+   "top_saver_rank": 41,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 31,
+    "saver": 25,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jeffrey",
+     "money": 1659,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Frank",
+     "money": 978,
+     "rank": 14
+    },
+    "saver": {
+     "name": "Benjamin",
+     "money": 304,
+     "rank": 41
+    },
+    "spender": {
+     "name": "Nancy",
+     "money": 26,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "William",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2170,
+   "winner_goods_real": 1882,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1897,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.093,
+   "winner_skill_start": 0.907,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 29,
+   "total_bought_real": 50086,
+   "total_consumed_real": 3385,
+   "winning_margin": 337,
+   "winning_margin_pct": 17.77,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1444,
+   "total_caught": 915,
+   "total_flops": 6,
+   "total_bankrupt": 38,
+   "total_deaths": 0,
+   "total_out": 38,
+   "biggest_stockpiler": "William",
+   "biggest_stockpiler_bought_real": 2170,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Daniel",
+   "richest_cash_nominal": 4554,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 22,
+    "chaser": 38,
+    "saver": 23,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "William",
+     "money": 1897,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Debra",
+     "money": 1372,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Daniel",
+     "money": 285,
+     "rank": 47
+    },
+    "spender": {
+     "name": "Jessica",
+     "money": 21,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2405,
+   "winner_goods_real": 2085,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2100,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.87,
+   "winner_skill_gain": 0.058,
+   "winner_skill_start": 0.942,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 30,
+   "total_bought_real": 58086,
+   "total_consumed_real": 1890,
+   "winning_margin": 499,
+   "winning_margin_pct": 23.78,
+   "lead_changes": 25,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1417,
+   "total_caught": 934,
+   "total_flops": 2,
+   "total_bankrupt": 21,
+   "total_deaths": 0,
+   "total_out": 21,
+   "biggest_stockpiler": "Kenneth",
+   "biggest_stockpiler_bought_real": 2405,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Robert",
+   "richest_cash_nominal": 2511,
+   "richest_cash_rank": 70,
+   "top_saver_rank": 70,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 43,
+    "saver": 18,
+    "spender": 10
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kenneth",
+     "money": 2100,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Debra",
+     "money": 1243,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Robert",
+     "money": 157,
+     "rank": 70
+    },
+    "spender": {
+     "name": "Joyce",
+     "money": 16,
+     "rank": 77
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1908,
+   "winner_goods_real": 1641,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1656,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.82,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.1,
+   "winner_skill_gain": 0.008,
+   "winner_skill_start": 0.992,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 30,
+   "total_bought_real": 45204,
+   "total_consumed_real": 5906,
+   "winning_margin": 133,
+   "winning_margin_pct": 8.04,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1702,
+   "total_caught": 1062,
+   "total_flops": 11,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Sarah",
+   "biggest_stockpiler_bought_real": 1908,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Jonathan",
+   "richest_cash_nominal": 4649,
+   "richest_cash_rank": 50,
+   "top_saver_rank": 50,
+   "stance_counts": {
+    "stockpiler": 20,
+    "chaser": 44,
+    "saver": 15,
+    "spender": 21
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Sarah",
+     "money": 1656,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Brandon",
+     "money": 1143,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Jonathan",
+     "money": 291,
+     "rank": 50
+    },
+    "spender": {
+     "name": "Daniel",
+     "money": 25,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2156,
+   "winner_goods_real": 1879,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1894,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.84,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.418,
+   "winner_skill_start": 0.582,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 21,
+   "total_bought_real": 43214,
+   "total_consumed_real": 1989,
+   "winning_margin": 217,
+   "winning_margin_pct": 11.47,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1309,
+   "total_caught": 848,
+   "total_flops": 8,
+   "total_bankrupt": 41,
+   "total_deaths": 0,
+   "total_out": 41,
+   "biggest_stockpiler": "Justin",
+   "biggest_stockpiler_bought_real": 2156,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Sandra",
+   "richest_cash_nominal": 2890,
+   "richest_cash_rank": 48,
+   "top_saver_rank": 48,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 34,
+    "saver": 26,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Justin",
+     "money": 1894,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Dorothy",
+     "money": 1059,
+     "rank": 9
+    },
+    "saver": {
+     "name": "Sandra",
+     "money": 181,
+     "rank": 48
+    },
+    "spender": {
+     "name": "Jerry",
+     "money": 1,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Andrew",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1877,
+   "winner_goods_real": 1624,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1639,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.91,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.98,
+   "winner_skill_gain": 0.186,
+   "winner_skill_start": 0.814,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 22,
+   "total_bought_real": 53557,
+   "total_consumed_real": 5724,
+   "winning_margin": 88,
+   "winning_margin_pct": 5.34,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1217,
+   "total_caught": 764,
+   "total_flops": 2,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Andrew",
+   "biggest_stockpiler_bought_real": 1877,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Brian",
+   "richest_cash_nominal": 1991,
+   "richest_cash_rank": 58,
+   "top_saver_rank": 58,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 38,
+    "saver": 13,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Andrew",
+     "money": 1639,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Ashley",
+     "money": 1236,
+     "rank": 9
+    },
+    "saver": {
+     "name": "Brian",
+     "money": 124,
+     "rank": 58
+    },
+    "spender": {
+     "name": "Victoria",
+     "money": 22,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1966,
+   "winner_goods_real": 1706,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1721,
+   "winner_rep": 0.92,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.354,
+   "winner_skill_start": 0.646,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 5,
+   "total_bought_real": 58787,
+   "total_consumed_real": 2540,
+   "winning_margin": 54,
+   "winning_margin_pct": 3.16,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1659,
+   "total_caught": 1108,
+   "total_flops": 1,
+   "total_bankrupt": 24,
+   "total_deaths": 0,
+   "total_out": 24,
+   "biggest_stockpiler": "Karen",
+   "biggest_stockpiler_bought_real": 1966,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Amanda",
+   "richest_cash_nominal": 4785,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 31,
+    "chaser": 39,
+    "saver": 17,
+    "spender": 13
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Karen",
+     "money": 1721,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Joseph",
+     "money": 1199,
+     "rank": 13
+    },
+    "saver": {
+     "name": "Amanda",
+     "money": 299,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Patrick",
+     "money": 18,
+     "rank": 71
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Gloria",
+   "winner_strategy": "gambler",
+   "winner_stance": "chaser",
+   "winner_bought_real": 1972,
+   "winner_goods_real": 1706,
+   "winner_cash_nominal": 1119,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1776,
+   "winner_rep": 0.903,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 0.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 2.0,
+   "town_avg_waste_per_day": 0.85,
+   "winner_skill_gain": 0.0,
+   "winner_skill_start": 0.99,
+   "winner_skill_end": 0.99,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 26,
+   "total_bought_real": 48041,
+   "total_consumed_real": 3866,
+   "winning_margin": 224,
+   "winning_margin_pct": 12.61,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1313,
+   "total_caught": 902,
+   "total_flops": 2,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Gloria",
+   "biggest_stockpiler_bought_real": 1972,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Gary",
+   "richest_cash_nominal": 3553,
+   "richest_cash_rank": 53,
+   "top_saver_rank": 53,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 38,
+    "saver": 18,
+    "spender": 15
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Sarah",
+     "money": 1516,
+     "rank": 3
+    },
+    "chaser": {
+     "name": "Gloria",
+     "money": 1776,
+     "rank": 1
+    },
+    "saver": {
+     "name": "Gary",
+     "money": 222,
+     "rank": 53
+    },
+    "spender": {
+     "name": "Donald",
+     "money": 21,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2148,
+   "winner_goods_real": 1847,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1862,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.1,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.13,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 30,
+   "total_bought_real": 46839,
+   "total_consumed_real": 4861,
+   "winning_margin": 195,
+   "winning_margin_pct": 10.49,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1273,
+   "total_caught": 799,
+   "total_flops": 2,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Stephen",
+   "biggest_stockpiler_bought_real": 2148,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Gary",
+   "richest_cash_nominal": 4709,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 28,
+    "chaser": 28,
+    "saver": 25,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Stephen",
+     "money": 1862,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "John",
+     "money": 1181,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Gary",
+     "money": 294,
+     "rank": 47
+    },
+    "spender": {
+     "name": "Kathryn",
+     "money": 18,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Donald",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1998,
+   "winner_goods_real": 1740,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1755,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.15,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.313,
+   "winner_skill_start": 0.687,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 2,
+   "total_bought_real": 51011,
+   "total_consumed_real": 3266,
+   "winning_margin": 16,
+   "winning_margin_pct": 0.93,
+   "lead_changes": 24,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1389,
+   "total_caught": 915,
+   "total_flops": 3,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Donald",
+   "biggest_stockpiler_bought_real": 1998,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Gary",
+   "richest_cash_nominal": 3577,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 37,
+    "chaser": 28,
+    "saver": 21,
+    "spender": 14
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Donald",
+     "money": 1755,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Margaret",
+     "money": 1084,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Gary",
+     "money": 224,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Jacob",
+     "money": 21,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1915,
+   "winner_goods_real": 1631,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1646,
+   "winner_rep": 0.854,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.2,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.77,
+   "winner_skill_gain": 0.046,
+   "winner_skill_start": 0.954,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 30,
+   "total_bought_real": 49822,
+   "total_consumed_real": 2208,
+   "winning_margin": 34,
+   "winning_margin_pct": 2.08,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1414,
+   "total_caught": 941,
+   "total_flops": 3,
+   "total_bankrupt": 25,
+   "total_deaths": 0,
+   "total_out": 25,
+   "biggest_stockpiler": "Sarah",
+   "biggest_stockpiler_bought_real": 1915,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Catherine",
+   "richest_cash_nominal": 4062,
+   "richest_cash_rank": 55,
+   "top_saver_rank": 55,
+   "stance_counts": {
+    "stockpiler": 31,
+    "chaser": 37,
+    "saver": 18,
+    "spender": 14
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Sarah",
+     "money": 1646,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Michelle",
+     "money": 1166,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Catherine",
+     "money": 254,
+     "rank": 55
+    },
+    "spender": {
+     "name": "Daniel",
+     "money": 17,
+     "rank": 72
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Sandra",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2094,
+   "winner_goods_real": 1806,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1821,
+   "winner_rep": 0.99,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.13,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.018,
+   "winner_skill_start": 0.982,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 18,
+   "total_bought_real": 59203,
+   "total_consumed_real": 1399,
+   "winning_margin": 144,
+   "winning_margin_pct": 7.88,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1400,
+   "total_caught": 894,
+   "total_flops": 2,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Sandra",
+   "biggest_stockpiler_bought_real": 2094,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "John",
+   "richest_cash_nominal": 3244,
+   "richest_cash_rank": 59,
+   "top_saver_rank": 59,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 41,
+    "saver": 18,
+    "spender": 11
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Sandra",
+     "money": 1821,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Nicholas",
+     "money": 1170,
+     "rank": 10
+    },
+    "saver": {
+     "name": "John",
+     "money": 203,
+     "rank": 59
+    },
+    "spender": {
+     "name": "Charles",
+     "money": 0,
+     "rank": 76
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2152,
+   "winner_goods_real": 1864,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1879,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.95,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.802,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 6,
+   "total_bought_real": 47060,
+   "total_consumed_real": 7225,
+   "winning_margin": 18,
+   "winning_margin_pct": 0.95,
+   "lead_changes": 24,
+   "money_lead_changes": 9,
+   "distinct_money_leaders": 4,
+   "total_lies": 1617,
+   "total_caught": 1005,
+   "total_flops": 5,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Stephanie",
+   "biggest_stockpiler_bought_real": 2152,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "John",
+   "richest_cash_nominal": 2119,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 43,
+    "saver": 14,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Stephanie",
+     "money": 1879,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jennifer",
+     "money": 1115,
+     "rank": 9
+    },
+    "saver": {
+     "name": "John",
+     "money": 132,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Daniel",
+     "money": 21,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1943,
+   "winner_goods_real": 1691,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1706,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.33,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.66,
+   "winner_skill_gain": 0.252,
+   "winner_skill_start": 0.748,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 19,
+   "total_bought_real": 51383,
+   "total_consumed_real": 2258,
+   "winning_margin": 224,
+   "winning_margin_pct": 13.11,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1038,
+   "total_caught": 684,
+   "total_flops": 3,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Kenneth",
+   "biggest_stockpiler_bought_real": 1943,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Edward",
+   "richest_cash_nominal": 4135,
+   "richest_cash_rank": 58,
+   "top_saver_rank": 58,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 41,
+    "saver": 16,
+    "spender": 14
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kenneth",
+     "money": 1706,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Frank",
+     "money": 1079,
+     "rank": 13
+    },
+    "saver": {
+     "name": "Edward",
+     "money": 258,
+     "rank": 58
+    },
+    "spender": {
+     "name": "Charles",
+     "money": 17,
+     "rank": 69
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Melissa",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1934,
+   "winner_goods_real": 1682,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1697,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.262,
+   "winner_skill_start": 0.738,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 2,
+   "total_bought_real": 40861,
+   "total_consumed_real": 4930,
+   "winning_margin": 15,
+   "winning_margin_pct": 0.91,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1483,
+   "total_caught": 955,
+   "total_flops": 5,
+   "total_bankrupt": 40,
+   "total_deaths": 0,
+   "total_out": 40,
+   "biggest_stockpiler": "Melissa",
+   "biggest_stockpiler_bought_real": 1934,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Karen",
+   "richest_cash_nominal": 3298,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 29,
+    "saver": 24,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Melissa",
+     "money": 1697,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Sandra",
+     "money": 1325,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Karen",
+     "money": 206,
+     "rank": 47
+    },
+    "spender": {
+     "name": "Donald",
+     "money": 21,
+     "rank": 54
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2127,
+   "winner_goods_real": 1830,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1845,
+   "winner_rep": 0.949,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.64,
+   "winner_skill_gain": 0.13,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 25,
+   "total_bought_real": 50009,
+   "total_consumed_real": 3439,
+   "winning_margin": 304,
+   "winning_margin_pct": 16.49,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1182,
+   "total_caught": 784,
+   "total_flops": 3,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Steven",
+   "biggest_stockpiler_bought_real": 2127,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "William",
+   "richest_cash_nominal": 3921,
+   "richest_cash_rank": 53,
+   "top_saver_rank": 53,
+   "stance_counts": {
+    "stockpiler": 34,
+    "chaser": 26,
+    "saver": 21,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Steven",
+     "money": 1845,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Andrew",
+     "money": 1261,
+     "rank": 6
+    },
+    "saver": {
+     "name": "William",
+     "money": 245,
+     "rank": 53
+    },
+    "spender": {
+     "name": "Mary",
+     "money": 18,
+     "rank": 68
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2107,
+   "winner_goods_real": 1820,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1835,
+   "winner_rep": 0.934,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.19,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.72,
+   "winner_skill_gain": 0.166,
+   "winner_skill_start": 0.834,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 18,
+   "total_bought_real": 51425,
+   "total_consumed_real": 3265,
+   "winning_margin": 50,
+   "winning_margin_pct": 2.73,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 2,
+   "total_lies": 1239,
+   "total_caught": 864,
+   "total_flops": 4,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Scott",
+   "biggest_stockpiler_bought_real": 2107,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Matthew",
+   "richest_cash_nominal": 1097,
+   "richest_cash_rank": 21,
+   "top_saver_rank": 66,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 35,
+    "saver": 17,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Scott",
+     "money": 1835,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Donald",
+     "money": 1075,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Jerry",
+     "money": 2,
+     "rank": 66
+    },
+    "spender": {
+     "name": "Lisa",
+     "money": 19,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2001,
+   "winner_goods_real": 1750,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1765,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.396,
+   "winner_skill_start": 0.604,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 16,
+   "total_bought_real": 48122,
+   "total_consumed_real": 4606,
+   "winning_margin": 114,
+   "winning_margin_pct": 6.43,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1252,
+   "total_caught": 813,
+   "total_flops": 5,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Christine",
+   "biggest_stockpiler_bought_real": 2001,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Mark",
+   "richest_cash_nominal": 5645,
+   "richest_cash_rank": 45,
+   "top_saver_rank": 45,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 35,
+    "saver": 18,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Christine",
+     "money": 1765,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "George",
+     "money": 1207,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Mark",
+     "money": 353,
+     "rank": 45
+    },
+    "spender": {
+     "name": "Paul",
+     "money": 18,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2099,
+   "winner_goods_real": 1831,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1846,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.03,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.346,
+   "winner_skill_start": 0.654,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 5,
+   "total_bought_real": 48419,
+   "total_consumed_real": 4528,
+   "winning_margin": 23,
+   "winning_margin_pct": 1.27,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1613,
+   "total_caught": 1060,
+   "total_flops": 6,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Brian",
+   "biggest_stockpiler_bought_real": 2099,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Carolyn",
+   "richest_cash_nominal": 3523,
+   "richest_cash_rank": 53,
+   "top_saver_rank": 53,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 34,
+    "saver": 16,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Brian",
+     "money": 1846,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Scott",
+     "money": 1042,
+     "rank": 14
+    },
+    "saver": {
+     "name": "Carolyn",
+     "money": 220,
+     "rank": 53
+    },
+    "spender": {
+     "name": "Linda",
+     "money": 17,
+     "rank": 66
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Raymond",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2270,
+   "winner_goods_real": 1959,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1974,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.09,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.81,
+   "winner_skill_gain": 0.074,
+   "winner_skill_start": 0.926,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 30,
+   "total_bought_real": 44468,
+   "total_consumed_real": 3622,
+   "winning_margin": 458,
+   "winning_margin_pct": 23.22,
+   "lead_changes": 24,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1191,
+   "total_caught": 814,
+   "total_flops": 6,
+   "total_bankrupt": 35,
+   "total_deaths": 0,
+   "total_out": 35,
+   "biggest_stockpiler": "Raymond",
+   "biggest_stockpiler_bought_real": 2270,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Carolyn",
+   "richest_cash_nominal": 3785,
+   "richest_cash_rank": 45,
+   "top_saver_rank": 45,
+   "stance_counts": {
+    "stockpiler": 31,
+    "chaser": 25,
+    "saver": 27,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Raymond",
+     "money": 1974,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Thomas",
+     "money": 1153,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Carolyn",
+     "money": 237,
+     "rank": 45
+    },
+    "spender": {
+     "name": "Linda",
+     "money": 19,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1971,
+   "winner_goods_real": 1720,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1735,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.66,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.07,
+   "winner_skill_gain": 0.34,
+   "winner_skill_start": 0.66,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 2,
+   "total_bought_real": 31056,
+   "total_consumed_real": 7402,
+   "winning_margin": 20,
+   "winning_margin_pct": 1.16,
+   "lead_changes": 23,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1535,
+   "total_caught": 888,
+   "total_flops": 12,
+   "total_bankrupt": 45,
+   "total_deaths": 0,
+   "total_out": 45,
+   "biggest_stockpiler": "Kenneth",
+   "biggest_stockpiler_bought_real": 1971,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Kathryn",
+   "richest_cash_nominal": 3058,
+   "richest_cash_rank": 33,
+   "top_saver_rank": 33,
+   "stance_counts": {
+    "stockpiler": 17,
+    "chaser": 26,
+    "saver": 28,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kenneth",
+     "money": 1735,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Mary",
+     "money": 1715,
+     "rank": 2
+    },
+    "saver": {
+     "name": "Kathryn",
+     "money": 191,
+     "rank": 33
+    },
+    "spender": {
+     "name": "Stephen",
+     "money": 20,
+     "rank": 41
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1890,
+   "winner_goods_real": 1643,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1658,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.86,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.89,
+   "winner_skill_gain": 0.282,
+   "winner_skill_start": 0.718,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 22,
+   "total_bought_real": 38113,
+   "total_consumed_real": 7656,
+   "winning_margin": 126,
+   "winning_margin_pct": 7.6,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1290,
+   "total_caught": 837,
+   "total_flops": 3,
+   "total_bankrupt": 39,
+   "total_deaths": 0,
+   "total_out": 39,
+   "biggest_stockpiler": "Benjamin",
+   "biggest_stockpiler_bought_real": 1890,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "David",
+   "richest_cash_nominal": 972,
+   "richest_cash_rank": 8,
+   "top_saver_rank": 46,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 23,
+    "saver": 23,
+    "spender": 29
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Benjamin",
+     "money": 1658,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "David",
+     "money": 1150,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Joyce",
+     "money": 24,
+     "rank": 46
+    },
+    "spender": {
+     "name": "Daniel",
+     "money": 22,
+     "rank": 48
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Rachel",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2045,
+   "winner_goods_real": 1773,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1788,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.92,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.95,
+   "winner_skill_gain": 0.271,
+   "winner_skill_start": 0.729,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 23,
+   "total_bought_real": 42695,
+   "total_consumed_real": 4239,
+   "winning_margin": 345,
+   "winning_margin_pct": 19.31,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1340,
+   "total_caught": 886,
+   "total_flops": 8,
+   "total_bankrupt": 34,
+   "total_deaths": 0,
+   "total_out": 34,
+   "biggest_stockpiler": "Rachel",
+   "biggest_stockpiler_bought_real": 2045,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Sandra",
+   "richest_cash_nominal": 4993,
+   "richest_cash_rank": 44,
+   "top_saver_rank": 44,
+   "stance_counts": {
+    "stockpiler": 20,
+    "chaser": 37,
+    "saver": 27,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Rachel",
+     "money": 1788,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Dennis",
+     "money": 1443,
+     "rank": 2
+    },
+    "saver": {
+     "name": "Sandra",
+     "money": 312,
+     "rank": 44
+    },
+    "spender": {
+     "name": "Kevin",
+     "money": 22,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "Kathryn",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1807,
+   "winner_goods_real": 1560,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1575,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.145,
+   "winner_skill_start": 0.855,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 23,
+   "total_bought_real": 40336,
+   "total_consumed_real": 5038,
+   "winning_margin": 127,
+   "winning_margin_pct": 8.03,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1192,
+   "total_caught": 774,
+   "total_flops": 7,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Kathryn",
+   "biggest_stockpiler_bought_real": 1807,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Gloria",
+   "richest_cash_nominal": 3976,
+   "richest_cash_rank": 46,
+   "top_saver_rank": 46,
+   "stance_counts": {
+    "stockpiler": 20,
+    "chaser": 33,
+    "saver": 28,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Kathryn",
+     "money": 1575,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Stephanie",
+     "money": 1425,
+     "rank": 3
+    },
+    "saver": {
+     "name": "Gloria",
+     "money": 248,
+     "rank": 46
+    },
+    "spender": {
+     "name": "George",
+     "money": 19,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2070,
+   "winner_goods_real": 1777,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1792,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.085,
+   "winner_skill_start": 0.915,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 27,
+   "total_bought_real": 48411,
+   "total_consumed_real": 3235,
+   "winning_margin": 124,
+   "winning_margin_pct": 6.93,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1368,
+   "total_caught": 917,
+   "total_flops": 4,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Tyler",
+   "biggest_stockpiler_bought_real": 2070,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Joshua",
+   "richest_cash_nominal": 5012,
+   "richest_cash_rank": 46,
+   "top_saver_rank": 46,
+   "stance_counts": {
+    "stockpiler": 35,
+    "chaser": 29,
+    "saver": 17,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Tyler",
+     "money": 1792,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Kevin",
+     "money": 1038,
+     "rank": 15
+    },
+    "saver": {
+     "name": "Joshua",
+     "money": 313,
+     "rank": 46
+    },
+    "spender": {
+     "name": "Olivia",
+     "money": 16,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Gary",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2152,
+   "winner_goods_real": 1869,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1884,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.23,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.75,
+   "winner_skill_gain": 0.186,
+   "winner_skill_start": 0.814,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 25,
+   "total_bought_real": 55476,
+   "total_consumed_real": 3257,
+   "winning_margin": 83,
+   "winning_margin_pct": 4.42,
+   "lead_changes": 29,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1367,
+   "total_caught": 916,
+   "total_flops": 3,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Gary",
+   "biggest_stockpiler_bought_real": 2152,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Alexander",
+   "richest_cash_nominal": 1730,
+   "richest_cash_rank": 57,
+   "top_saver_rank": 57,
+   "stance_counts": {
+    "stockpiler": 31,
+    "chaser": 35,
+    "saver": 17,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Gary",
+     "money": 1884,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jack",
+     "money": 1154,
+     "rank": 12
+    },
+    "saver": {
+     "name": "Alexander",
+     "money": 108,
+     "rank": 57
+    },
+    "spender": {
+     "name": "Janet",
+     "money": 17,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Gregory",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1758,
+   "winner_goods_real": 1528,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1543,
+   "winner_rep": 0.945,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.99,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.01,
+   "winner_skill_gain": 0.297,
+   "winner_skill_start": 0.703,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 1,
+   "total_bought_real": 54468,
+   "total_consumed_real": 8802,
+   "winning_margin": 4,
+   "winning_margin_pct": 0.27,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1700,
+   "total_caught": 1160,
+   "total_flops": 1,
+   "total_bankrupt": 21,
+   "total_deaths": 0,
+   "total_out": 21,
+   "biggest_stockpiler": "Janet",
+   "biggest_stockpiler_bought_real": 1784,
+   "biggest_stockpiler_rank": 2,
+   "richest_cash": "Donald",
+   "richest_cash_nominal": 1733,
+   "richest_cash_rank": 58,
+   "top_saver_rank": 58,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 34,
+    "saver": 13,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Gregory",
+     "money": 1543,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Martha",
+     "money": 1199,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Donald",
+     "money": 108,
+     "rank": 58
+    },
+    "spender": {
+     "name": "Ronald",
+     "money": 24,
+     "rank": 63
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Olivia",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2017,
+   "winner_goods_real": 1752,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1767,
+   "winner_rep": 0.922,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.08,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.9,
+   "winner_skill_gain": 0.341,
+   "winner_skill_start": 0.659,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 11,
+   "total_bought_real": 43141,
+   "total_consumed_real": 1817,
+   "winning_margin": 114,
+   "winning_margin_pct": 6.45,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1533,
+   "total_caught": 1005,
+   "total_flops": 3,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Olivia",
+   "biggest_stockpiler_bought_real": 2017,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Jerry",
+   "richest_cash_nominal": 5418,
+   "richest_cash_rank": 42,
+   "top_saver_rank": 42,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 36,
+    "saver": 24,
+    "spender": 10
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Olivia",
+     "money": 1767,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Aaron",
+     "money": 1056,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Jerry",
+     "money": 339,
+     "rank": 42
+    },
+    "spender": {
+     "name": "Lisa",
+     "money": 12,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Ann",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2086,
+   "winner_goods_real": 1798,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1813,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.07,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.138,
+   "winner_skill_start": 0.862,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 8,
+   "total_bought_real": 46000,
+   "total_consumed_real": 3073,
+   "winning_margin": 11,
+   "winning_margin_pct": 0.63,
+   "lead_changes": 28,
+   "money_lead_changes": 11,
+   "distinct_money_leaders": 3,
+   "total_lies": 1354,
+   "total_caught": 906,
+   "total_flops": 2,
+   "total_bankrupt": 36,
+   "total_deaths": 0,
+   "total_out": 36,
+   "biggest_stockpiler": "Ann",
+   "biggest_stockpiler_bought_real": 2086,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Stephanie",
+   "richest_cash_nominal": 2980,
+   "richest_cash_rank": 51,
+   "top_saver_rank": 51,
+   "stance_counts": {
+    "stockpiler": 33,
+    "chaser": 35,
+    "saver": 18,
+    "spender": 14
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Ann",
+     "money": 1813,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Julie",
+     "money": 1310,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Stephanie",
+     "money": 186,
+     "rank": 51
+    },
+    "spender": {
+     "name": "Christine",
+     "money": 19,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2015,
+   "winner_goods_real": 1751,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1766,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.22,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.7,
+   "winner_skill_gain": 0.274,
+   "winner_skill_start": 0.726,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 12,
+   "total_bought_real": 47947,
+   "total_consumed_real": 4607,
+   "winning_margin": 98,
+   "winning_margin_pct": 5.55,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1140,
+   "total_caught": 788,
+   "total_flops": 5,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Brian",
+   "biggest_stockpiler_bought_real": 2015,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Raymond",
+   "richest_cash_nominal": 4003,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 34,
+    "chaser": 24,
+    "saver": 24,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Brian",
+     "money": 1766,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "George",
+     "money": 1139,
+     "rank": 11
+    },
+    "saver": {
+     "name": "Raymond",
+     "money": 250,
+     "rank": 47
+    },
+    "spender": {
+     "name": "Lawrence",
+     "money": 20,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Donald",
+   "winner_strategy": "scholar",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1634,
+   "winner_goods_real": 1402,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1417,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 0.82,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 1.06,
+   "winner_skill_gain": 0.047,
+   "winner_skill_start": 0.953,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 27,
+   "total_bought_real": 36119,
+   "total_consumed_real": 5040,
+   "winning_margin": 217,
+   "winning_margin_pct": 15.32,
+   "lead_changes": 17,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1647,
+   "total_caught": 1018,
+   "total_flops": 5,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Donald",
+   "biggest_stockpiler_bought_real": 1634,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Kimberly",
+   "richest_cash_nominal": 4284,
+   "richest_cash_rank": 38,
+   "top_saver_rank": 38,
+   "stance_counts": {
+    "stockpiler": 16,
+    "chaser": 42,
+    "saver": 23,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Donald",
+     "money": 1417,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Ronald",
+     "money": 1072,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Kimberly",
+     "money": 268,
+     "rank": 38
+    },
+    "spender": {
+     "name": "Samuel",
+     "money": 20,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2246,
+   "winner_goods_real": 1945,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1960,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.18,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.83,
+   "winner_skill_gain": 0.245,
+   "winner_skill_start": 0.755,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 23,
+   "total_bought_real": 57428,
+   "total_consumed_real": 1939,
+   "winning_margin": 264,
+   "winning_margin_pct": 13.45,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1273,
+   "total_caught": 846,
+   "total_flops": 7,
+   "total_bankrupt": 26,
+   "total_deaths": 0,
+   "total_out": 26,
+   "biggest_stockpiler": "Steven",
+   "biggest_stockpiler_bought_real": 2246,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Scott",
+   "richest_cash_nominal": 2067,
+   "richest_cash_rank": 62,
+   "top_saver_rank": 62,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 47,
+    "saver": 17,
+    "spender": 10
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Steven",
+     "money": 1960,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Dorothy",
+     "money": 1217,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Scott",
+     "money": 129,
+     "rank": 62
+    },
+    "spender": {
+     "name": "William",
+     "money": 16,
+     "rank": 72
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Samuel",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2029,
+   "winner_goods_real": 1759,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1774,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.04,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.79,
+   "winner_skill_gain": 0.302,
+   "winner_skill_start": 0.698,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 18,
+   "total_bought_real": 45650,
+   "total_consumed_real": 3881,
+   "winning_margin": 81,
+   "winning_margin_pct": 4.57,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1110,
+   "total_caught": 759,
+   "total_flops": 4,
+   "total_bankrupt": 38,
+   "total_deaths": 0,
+   "total_out": 38,
+   "biggest_stockpiler": "Samuel",
+   "biggest_stockpiler_bought_real": 2029,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Carolyn",
+   "richest_cash_nominal": 2600,
+   "richest_cash_rank": 51,
+   "top_saver_rank": 51,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 27,
+    "saver": 22,
+    "spender": 22
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Samuel",
+     "money": 1774,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Brian",
+     "money": 1060,
+     "rank": 13
+    },
+    "saver": {
+     "name": "Carolyn",
+     "money": 162,
+     "rank": 51
+    },
+    "spender": {
+     "name": "Deborah",
+     "money": 18,
+     "rank": 59
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2117,
+   "winner_goods_real": 1826,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1841,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.84,
+   "winner_skill_gain": 0.02,
+   "winner_skill_start": 0.98,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 25,
+   "total_bought_real": 45857,
+   "total_consumed_real": 4925,
+   "winning_margin": 28,
+   "winning_margin_pct": 1.52,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1380,
+   "total_caught": 860,
+   "total_flops": 5,
+   "total_bankrupt": 29,
+   "total_deaths": 0,
+   "total_out": 29,
+   "biggest_stockpiler": "Stephanie",
+   "biggest_stockpiler_bought_real": 2117,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Ryan",
+   "richest_cash_nominal": 3707,
+   "richest_cash_rank": 51,
+   "top_saver_rank": 51,
+   "stance_counts": {
+    "stockpiler": 26,
+    "chaser": 34,
+    "saver": 24,
+    "spender": 16
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Stephanie",
+     "money": 1841,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Rachel",
+     "money": 1163,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Ryan",
+     "money": 232,
+     "rank": 51
+    },
+    "spender": {
+     "name": "Timothy",
+     "money": 20,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2291,
+   "winner_goods_real": 1970,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1985,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.02,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.96,
+   "winner_skill_gain": 0.063,
+   "winner_skill_start": 0.937,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 30,
+   "total_bought_real": 52228,
+   "total_consumed_real": 4637,
+   "winning_margin": 634,
+   "winning_margin_pct": 31.92,
+   "lead_changes": 22,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1434,
+   "total_caught": 915,
+   "total_flops": 5,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Elizabeth",
+   "biggest_stockpiler_bought_real": 2291,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Kenneth",
+   "richest_cash_nominal": 4040,
+   "richest_cash_rank": 55,
+   "top_saver_rank": 55,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 42,
+    "saver": 19,
+    "spender": 15
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Elizabeth",
+     "money": 1985,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Tyler",
+     "money": 1207,
+     "rank": 5
+    },
+    "saver": {
+     "name": "Kenneth",
+     "money": 252,
+     "rank": 55
+    },
+    "spender": {
+     "name": "Jacob",
+     "money": 22,
+     "rank": 67
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Joshua",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1946,
+   "winner_goods_real": 1690,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1705,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.14,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.8,
+   "winner_skill_gain": 0.277,
+   "winner_skill_start": 0.723,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 17,
+   "total_bought_real": 47293,
+   "total_consumed_real": 4738,
+   "winning_margin": 130,
+   "winning_margin_pct": 7.62,
+   "lead_changes": 29,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1213,
+   "total_caught": 824,
+   "total_flops": 7,
+   "total_bankrupt": 28,
+   "total_deaths": 0,
+   "total_out": 28,
+   "biggest_stockpiler": "Joshua",
+   "biggest_stockpiler_bought_real": 1946,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Mark",
+   "richest_cash_nominal": 4993,
+   "richest_cash_rank": 48,
+   "top_saver_rank": 48,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 27,
+    "saver": 23,
+    "spender": 21
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Joshua",
+     "money": 1705,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Stephanie",
+     "money": 1392,
+     "rank": 4
+    },
+    "saver": {
+     "name": "Mark",
+     "money": 312,
+     "rank": 48
+    },
+    "spender": {
+     "name": "Julie",
+     "money": 23,
+     "rank": 62
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2000,
+   "winner_goods_real": 1734,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1749,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.86,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.275,
+   "winner_skill_start": 0.725,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 24,
+   "total_bought_real": 43293,
+   "total_consumed_real": 3573,
+   "winning_margin": 423,
+   "winning_margin_pct": 24.19,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1518,
+   "total_caught": 940,
+   "total_flops": 8,
+   "total_bankrupt": 34,
+   "total_deaths": 0,
+   "total_out": 34,
+   "biggest_stockpiler": "Jeffrey",
+   "biggest_stockpiler_bought_real": 2000,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Elizabeth",
+   "richest_cash_nominal": 4286,
+   "richest_cash_rank": 48,
+   "top_saver_rank": 48,
+   "stance_counts": {
+    "stockpiler": 19,
+    "chaser": 44,
+    "saver": 19,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jeffrey",
+     "money": 1749,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Lawrence",
+     "money": 1321,
+     "rank": 3
+    },
+    "saver": {
+     "name": "Elizabeth",
+     "money": 268,
+     "rank": 48
+    },
+    "spender": {
+     "name": "Gary",
+     "money": 18,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Lisa",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2056,
+   "winner_goods_real": 1778,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1793,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.78,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.114,
+   "winner_skill_start": 0.886,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 9,
+   "total_bought_real": 43872,
+   "total_consumed_real": 4629,
+   "winning_margin": 7,
+   "winning_margin_pct": 0.39,
+   "lead_changes": 22,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1325,
+   "total_caught": 866,
+   "total_flops": 10,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Lisa",
+   "biggest_stockpiler_bought_real": 2056,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Ryan",
+   "richest_cash_nominal": 3262,
+   "richest_cash_rank": 47,
+   "top_saver_rank": 47,
+   "stance_counts": {
+    "stockpiler": 22,
+    "chaser": 35,
+    "saver": 21,
+    "spender": 22
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Lisa",
+     "money": 1793,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Nancy",
+     "money": 1786,
+     "rank": 2
+    },
+    "saver": {
+     "name": "Ryan",
+     "money": 204,
+     "rank": 47
+    },
+    "spender": {
+     "name": "George",
+     "money": 18,
+     "rank": 61
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1944,
+   "winner_goods_real": 1682,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1697,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.05,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.74,
+   "winner_skill_gain": 0.082,
+   "winner_skill_start": 0.918,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 5,
+   "total_bought_real": 41375,
+   "total_consumed_real": 5270,
+   "winning_margin": 50,
+   "winning_margin_pct": 2.96,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1157,
+   "total_caught": 757,
+   "total_flops": 9,
+   "total_bankrupt": 43,
+   "total_deaths": 0,
+   "total_out": 43,
+   "biggest_stockpiler": "Benjamin",
+   "biggest_stockpiler_bought_real": 1944,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Eric",
+   "richest_cash_nominal": 5302,
+   "richest_cash_rank": 37,
+   "top_saver_rank": 37,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 27,
+    "saver": 22,
+    "spender": 24
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Benjamin",
+     "money": 1697,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Jessica",
+     "money": 1125,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Eric",
+     "money": 331,
+     "rank": 37
+    },
+    "spender": {
+     "name": "Samuel",
+     "money": 19,
+     "rank": 51
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "Lawrence",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2098,
+   "winner_goods_real": 1826,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1841,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.92,
+   "winner_skill_gain": 0.273,
+   "winner_skill_start": 0.727,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 16,
+   "total_bought_real": 46546,
+   "total_consumed_real": 5476,
+   "winning_margin": 71,
+   "winning_margin_pct": 3.87,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1400,
+   "total_caught": 912,
+   "total_flops": 9,
+   "total_bankrupt": 32,
+   "total_deaths": 0,
+   "total_out": 32,
+   "biggest_stockpiler": "Lawrence",
+   "biggest_stockpiler_bought_real": 2098,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Karen",
+   "richest_cash_nominal": 4374,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 25,
+    "chaser": 33,
+    "saver": 24,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Lawrence",
+     "money": 1841,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Donald",
+     "money": 1190,
+     "rank": 9
+    },
+    "saver": {
+     "name": "Karen",
+     "money": 273,
+     "rank": 43
+    },
+    "spender": {
+     "name": "William",
+     "money": 20,
+     "rank": 60
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2178,
+   "winner_goods_real": 1886,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1901,
+   "winner_rep": 0.988,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.89,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.99,
+   "winner_skill_gain": 0.067,
+   "winner_skill_start": 0.933,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 23,
+   "total_bought_real": 43492,
+   "total_consumed_real": 4475,
+   "winning_margin": 36,
+   "winning_margin_pct": 1.9,
+   "lead_changes": 24,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 3,
+   "total_lies": 1452,
+   "total_caught": 967,
+   "total_flops": 3,
+   "total_bankrupt": 35,
+   "total_deaths": 0,
+   "total_out": 35,
+   "biggest_stockpiler": "Janet",
+   "biggest_stockpiler_bought_real": 2178,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Julie",
+   "richest_cash_nominal": 3752,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 35,
+    "saver": 22,
+    "spender": 19
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Janet",
+     "money": 1901,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Margaret",
+     "money": 1069,
+     "rank": 10
+    },
+    "saver": {
+     "name": "Julie",
+     "money": 234,
+     "rank": 43
+    },
+    "spender": {
+     "name": "Ashley",
+     "money": 20,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Victoria",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1741,
+   "winner_goods_real": 1514,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1529,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.82,
+   "winner_skill_gain": 0.296,
+   "winner_skill_start": 0.704,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 9,
+   "total_bought_real": 48389,
+   "total_consumed_real": 4950,
+   "winning_margin": 11,
+   "winning_margin_pct": 0.74,
+   "lead_changes": 21,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1374,
+   "total_caught": 905,
+   "total_flops": 1,
+   "total_bankrupt": 30,
+   "total_deaths": 0,
+   "total_out": 30,
+   "biggest_stockpiler": "Karen",
+   "biggest_stockpiler_bought_real": 1742,
+   "biggest_stockpiler_rank": 2,
+   "richest_cash": "Carolyn",
+   "richest_cash_nominal": 2344,
+   "richest_cash_rank": 57,
+   "top_saver_rank": 57,
+   "stance_counts": {
+    "stockpiler": 30,
+    "chaser": 33,
+    "saver": 17,
+    "spender": 20
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Victoria",
+     "money": 1529,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Stephen",
+     "money": 1126,
+     "rank": 9
+    },
+    "saver": {
+     "name": "Carolyn",
+     "money": 146,
+     "rank": 57
+    },
+    "spender": {
+     "name": "Sarah",
+     "money": 20,
+     "rank": 65
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2019,
+   "winner_goods_real": 1747,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1762,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.01,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.93,
+   "winner_skill_gain": 0.223,
+   "winner_skill_start": 0.777,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 21,
+   "total_bought_real": 47958,
+   "total_consumed_real": 3709,
+   "winning_margin": 73,
+   "winning_margin_pct": 4.17,
+   "lead_changes": 21,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1364,
+   "total_caught": 913,
+   "total_flops": 3,
+   "total_bankrupt": 24,
+   "total_deaths": 0,
+   "total_out": 24,
+   "biggest_stockpiler": "Mark",
+   "biggest_stockpiler_bought_real": 2019,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Rachel",
+   "richest_cash_nominal": 2907,
+   "richest_cash_rank": 54,
+   "top_saver_rank": 54,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 37,
+    "saver": 17,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Mark",
+     "money": 1762,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Paul",
+     "money": 1204,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Rachel",
+     "money": 182,
+     "rank": 54
+    },
+    "spender": {
+     "name": "Cheryl",
+     "money": 18,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2228,
+   "winner_goods_real": 1920,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1935,
+   "winner_rep": 0.921,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.73,
+   "winner_skill_gain": 0.158,
+   "winner_skill_start": 0.842,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 29,
+   "total_bought_real": 55704,
+   "total_consumed_real": 4073,
+   "winning_margin": 150,
+   "winning_margin_pct": 7.76,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1281,
+   "total_caught": 858,
+   "total_flops": 1,
+   "total_bankrupt": 27,
+   "total_deaths": 0,
+   "total_out": 27,
+   "biggest_stockpiler": "Jeffrey",
+   "biggest_stockpiler_bought_real": 2228,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Mark",
+   "richest_cash_nominal": 2664,
+   "richest_cash_rank": 58,
+   "top_saver_rank": 58,
+   "stance_counts": {
+    "stockpiler": 29,
+    "chaser": 30,
+    "saver": 23,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jeffrey",
+     "money": 1935,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Janet",
+     "money": 1422,
+     "rank": 6
+    },
+    "saver": {
+     "name": "Mark",
+     "money": 166,
+     "rank": 58
+    },
+    "spender": {
+     "name": "Larry",
+     "money": 19,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Catherine",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1874,
+   "winner_goods_real": 1622,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1637,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.06,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.86,
+   "winner_skill_gain": 0.265,
+   "winner_skill_start": 0.735,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 16,
+   "total_bought_real": 45107,
+   "total_consumed_real": 3529,
+   "winning_margin": 154,
+   "winning_margin_pct": 9.43,
+   "lead_changes": 29,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1252,
+   "total_caught": 774,
+   "total_flops": 6,
+   "total_bankrupt": 33,
+   "total_deaths": 0,
+   "total_out": 33,
+   "biggest_stockpiler": "Catherine",
+   "biggest_stockpiler_bought_real": 1874,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Benjamin",
+   "richest_cash_nominal": 4214,
+   "richest_cash_rank": 46,
+   "top_saver_rank": 46,
+   "stance_counts": {
+    "stockpiler": 24,
+    "chaser": 37,
+    "saver": 22,
+    "spender": 17
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Catherine",
+     "money": 1637,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Ryan",
+     "money": 1187,
+     "rank": 8
+    },
+    "saver": {
+     "name": "Benjamin",
+     "money": 263,
+     "rank": 46
+    },
+    "spender": {
+     "name": "Matthew",
+     "money": 21,
+     "rank": 64
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Jack",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 2008,
+   "winner_goods_real": 1743,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "luck",
+   "winner_money": 1758,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.96,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.328,
+   "winner_skill_start": 0.672,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 17,
+   "total_bought_real": 42020,
+   "total_consumed_real": 3622,
+   "winning_margin": 176,
+   "winning_margin_pct": 10.0,
+   "lead_changes": 23,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1406,
+   "total_caught": 858,
+   "total_flops": 2,
+   "total_bankrupt": 35,
+   "total_deaths": 0,
+   "total_out": 35,
+   "biggest_stockpiler": "Jack",
+   "biggest_stockpiler_bought_real": 2008,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "Lawrence",
+   "richest_cash_nominal": 2237,
+   "richest_cash_rank": 52,
+   "top_saver_rank": 52,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 33,
+    "saver": 22,
+    "spender": 18
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Jack",
+     "money": 1758,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Ronald",
+     "money": 1166,
+     "rank": 7
+    },
+    "saver": {
+     "name": "Lawrence",
+     "money": 140,
+     "rank": 52
+    },
+    "spender": {
+     "name": "Michael",
+     "money": 19,
+     "rank": 57
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "Frank",
+   "winner_strategy": "grinder",
+   "winner_stance": "stockpiler",
+   "winner_bought_real": 1749,
+   "winner_goods_real": 1521,
+   "winner_cash_nominal": 240,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1536,
+   "winner_rep": 0.963,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 0.97,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.91,
+   "winner_skill_gain": 0.179,
+   "winner_skill_start": 0.821,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 8,
+   "winner_days_led_money": 7,
+   "total_bought_real": 41824,
+   "total_consumed_real": 5138,
+   "winning_margin": 79,
+   "winning_margin_pct": 5.13,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1405,
+   "total_caught": 914,
+   "total_flops": 7,
+   "total_bankrupt": 31,
+   "total_deaths": 0,
+   "total_out": 31,
+   "biggest_stockpiler": "Frank",
+   "biggest_stockpiler_bought_real": 1749,
+   "biggest_stockpiler_rank": 1,
+   "richest_cash": "George",
+   "richest_cash_nominal": 4309,
+   "richest_cash_rank": 43,
+   "top_saver_rank": 43,
+   "stance_counts": {
+    "stockpiler": 27,
+    "chaser": 33,
+    "saver": 19,
+    "spender": 21
+   },
+   "best_by_stance": {
+    "stockpiler": {
+     "name": "Frank",
+     "money": 1536,
+     "rank": 1
+    },
+    "chaser": {
+     "name": "Maria",
+     "money": 1169,
+     "rank": 6
+    },
+    "saver": {
+     "name": "George",
+     "money": 269,
+     "rank": 43
+    },
+    "spender": {
+     "name": "Jessica",
+     "money": 19,
+     "rank": 60
+    }
+   }
+  }
+ ]
+}
