@@ -1,0 +1,832 @@
+{
+ "runs": 100,
+ "seed_range": "1000-1099",
+ "stance_wins": {
+  "stockpiler": 7,
+  "lender": 14,
+  "giver": 20,
+  "guardian": 28,
+  "hider": 1,
+  "specialist": 22,
+  "builder": 8
+ },
+ "trait_wins_by_strongest_start_trait": {
+  "skill": 25,
+  "grit": 54,
+  "risk": 0,
+  "honesty": 14,
+  "luck": 7
+ },
+ "returning_champion_wins": 25,
+ "returning_share_of_town_pct": 21,
+ "mean_returning_rank": 46.7,
+ "median_returning_rank": 46.0,
+ "mean_returning_in_top10": 2.35,
+ "median_best_returning_rank": 2.0,
+ "winner_money_median": 2107.0,
+ "winner_money_min": 1917,
+ "winner_money_max": 2878,
+ "margin_median": 78.0,
+ "winners": [
+  {
+   "seed": 1000,
+   "name": "Mary",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2092,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1001,
+   "name": "Melissa",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2254,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1002,
+   "name": "Eric",
+   "stance": "specialist",
+   "returning": true,
+   "money": 2029,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1003,
+   "name": "Kelly",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1989,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1004,
+   "name": "Betty",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2106,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1005,
+   "name": "Samuel",
+   "stance": "giver",
+   "returning": false,
+   "money": 2116,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1006,
+   "name": "Julie",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1978,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1007,
+   "name": "Mary",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2086,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1008,
+   "name": "Andrew",
+   "stance": "giver",
+   "returning": false,
+   "money": 2051,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1009,
+   "name": "Paul",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2118,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1010,
+   "name": "Eric",
+   "stance": "specialist",
+   "returning": true,
+   "money": 2105,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1011,
+   "name": "Charles",
+   "stance": "giver",
+   "returning": false,
+   "money": 1931,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1012,
+   "name": "Martha",
+   "stance": "lender",
+   "returning": true,
+   "money": 2878,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1013,
+   "name": "Justin",
+   "stance": "giver",
+   "returning": false,
+   "money": 1983,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1014,
+   "name": "Barbara",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2343,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1015,
+   "name": "Lawrence",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1917,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1016,
+   "name": "Debra",
+   "stance": "giver",
+   "returning": false,
+   "money": 2204,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1017,
+   "name": "Elizabeth",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2054,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1018,
+   "name": "Rachel",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2151,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1019,
+   "name": "Janice",
+   "stance": "lender",
+   "returning": false,
+   "money": 2095,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1020,
+   "name": "Mary",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2122,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1021,
+   "name": "Jerry",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2005,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1022,
+   "name": "Gloria",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2330,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1023,
+   "name": "Gregory",
+   "stance": "builder",
+   "returning": true,
+   "money": 2209,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1024,
+   "name": "Kimberly",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2066,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1025,
+   "name": "Gloria",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2066,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1026,
+   "name": "Melissa",
+   "stance": "lender",
+   "returning": false,
+   "money": 2287,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1027,
+   "name": "Matthew",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1956,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1028,
+   "name": "Joyce",
+   "stance": "lender",
+   "returning": false,
+   "money": 2509,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1029,
+   "name": "Amanda",
+   "stance": "builder",
+   "returning": true,
+   "money": 2443,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1030,
+   "name": "Nancy",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2136,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1031,
+   "name": "Martha",
+   "stance": "lender",
+   "returning": true,
+   "money": 2349,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1032,
+   "name": "Gregory",
+   "stance": "builder",
+   "returning": true,
+   "money": 2196,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1033,
+   "name": "Thomas",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2180,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1034,
+   "name": "Jessica",
+   "stance": "giver",
+   "returning": false,
+   "money": 2065,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1035,
+   "name": "Amanda",
+   "stance": "builder",
+   "returning": true,
+   "money": 1926,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1036,
+   "name": "Justin",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1953,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1037,
+   "name": "Andrew",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2018,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1038,
+   "name": "Jeffrey",
+   "stance": "hider",
+   "returning": true,
+   "money": 2124,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1039,
+   "name": "Alexander",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2051,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1040,
+   "name": "Betty",
+   "stance": "lender",
+   "returning": false,
+   "money": 2634,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1041,
+   "name": "Stephanie",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2090,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1042,
+   "name": "Elizabeth",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2107,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1043,
+   "name": "Jerry",
+   "stance": "giver",
+   "returning": false,
+   "money": 2105,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1044,
+   "name": "Stephen",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1939,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1045,
+   "name": "Sandra",
+   "stance": "giver",
+   "returning": false,
+   "money": 2061,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1046,
+   "name": "Timothy",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2190,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1047,
+   "name": "Catherine",
+   "stance": "lender",
+   "returning": false,
+   "money": 2263,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1048,
+   "name": "Gloria",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2103,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1049,
+   "name": "Carolyn",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2164,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1050,
+   "name": "Donald",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2171,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1051,
+   "name": "Jacqueline",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2152,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1052,
+   "name": "Andrew",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2167,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1053,
+   "name": "Michelle",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2103,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1054,
+   "name": "David",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2012,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1055,
+   "name": "Margaret",
+   "stance": "giver",
+   "returning": false,
+   "money": 2100,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1056,
+   "name": "Robert",
+   "stance": "guardian",
+   "returning": true,
+   "money": 2052,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1057,
+   "name": "Justin",
+   "stance": "giver",
+   "returning": false,
+   "money": 2063,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1058,
+   "name": "Rebecca",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2210,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1059,
+   "name": "Dorothy",
+   "stance": "builder",
+   "returning": true,
+   "money": 2330,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1060,
+   "name": "Catherine",
+   "stance": "giver",
+   "returning": false,
+   "money": 2091,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1061,
+   "name": "Sarah",
+   "stance": "giver",
+   "returning": false,
+   "money": 2280,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1062,
+   "name": "Scott",
+   "stance": "giver",
+   "returning": false,
+   "money": 2107,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1063,
+   "name": "Alexander",
+   "stance": "lender",
+   "returning": false,
+   "money": 2284,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1064,
+   "name": "David",
+   "stance": "giver",
+   "returning": false,
+   "money": 1999,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1065,
+   "name": "Michelle",
+   "stance": "lender",
+   "returning": false,
+   "money": 2228,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1066,
+   "name": "Gary",
+   "stance": "builder",
+   "returning": true,
+   "money": 1960,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1067,
+   "name": "Michelle",
+   "stance": "giver",
+   "returning": false,
+   "money": 2029,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1068,
+   "name": "Patrick",
+   "stance": "lender",
+   "returning": false,
+   "money": 2387,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1069,
+   "name": "Deborah",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2033,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1070,
+   "name": "Gloria",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2139,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1071,
+   "name": "Deborah",
+   "stance": "giver",
+   "returning": false,
+   "money": 2082,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1072,
+   "name": "Dorothy",
+   "stance": "builder",
+   "returning": true,
+   "money": 2102,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1073,
+   "name": "Elizabeth",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2242,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1074,
+   "name": "Stephen",
+   "stance": "giver",
+   "returning": false,
+   "money": 2010,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1075,
+   "name": "Dorothy",
+   "stance": "builder",
+   "returning": true,
+   "money": 2194,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1076,
+   "name": "Eric",
+   "stance": "specialist",
+   "returning": true,
+   "money": 2037,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1077,
+   "name": "Paul",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2156,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1078,
+   "name": "Victoria",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2097,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1079,
+   "name": "Charles",
+   "stance": "giver",
+   "returning": false,
+   "money": 2074,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1080,
+   "name": "Jacqueline",
+   "stance": "giver",
+   "returning": false,
+   "money": 2036,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1081,
+   "name": "Robert",
+   "stance": "guardian",
+   "returning": true,
+   "money": 2309,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1082,
+   "name": "Larry",
+   "stance": "lender",
+   "returning": false,
+   "money": 2348,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1083,
+   "name": "Diane",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2435,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1084,
+   "name": "Samuel",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2215,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1085,
+   "name": "Jack",
+   "stance": "giver",
+   "returning": false,
+   "money": 2033,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1086,
+   "name": "Teresa",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2250,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1087,
+   "name": "Rebecca",
+   "stance": "stockpiler",
+   "returning": true,
+   "money": 2236,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1088,
+   "name": "Catherine",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2144,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1089,
+   "name": "Diane",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1961,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1090,
+   "name": "Brandon",
+   "stance": "specialist",
+   "returning": false,
+   "money": 1990,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1091,
+   "name": "Raymond",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2052,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1092,
+   "name": "Stephen",
+   "stance": "lender",
+   "returning": false,
+   "money": 2313,
+   "strongest_trait": "luck"
+  },
+  {
+   "seed": 1093,
+   "name": "Aaron",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2373,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1094,
+   "name": "Heather",
+   "stance": "lender",
+   "returning": false,
+   "money": 2372,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1095,
+   "name": "Linda",
+   "stance": "guardian",
+   "returning": false,
+   "money": 2232,
+   "strongest_trait": "skill"
+  },
+  {
+   "seed": 1096,
+   "name": "Michael",
+   "stance": "guardian",
+   "returning": true,
+   "money": 2142,
+   "strongest_trait": "honesty"
+  },
+  {
+   "seed": 1097,
+   "name": "Joseph",
+   "stance": "lender",
+   "returning": false,
+   "money": 2423,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1098,
+   "name": "Linda",
+   "stance": "specialist",
+   "returning": false,
+   "money": 2042,
+   "strongest_trait": "grit"
+  },
+  {
+   "seed": 1099,
+   "name": "Michael",
+   "stance": "guardian",
+   "returning": true,
+   "money": 2306,
+   "strongest_trait": "skill"
+  }
+ ]
+}
