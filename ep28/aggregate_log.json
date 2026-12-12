@@ -1,0 +1,54 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed 463 not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 74,
+  "grit": 18,
+  "risk": 4,
+  "honesty": 2,
+  "luck": 2
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 35,
+  "schemer": 23,
+  "grinder": 42,
+  "scholar": 0,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_stance": {
+  "daredevil": 53,
+  "calculator": 47,
+  "cautious": 0,
+  "policer": 0
+ },
+ "stance_head_to_head": {
+  "median_best_finisher_money": {
+   "daredevil": 1686,
+   "calculator": 1658,
+   "cautious": 501,
+   "policer": 332
+  },
+  "median_best_finisher_rank": {
+   "daredevil": 1.0,
+   "calculator": 2.0,
+   "cautious": 59.5,
+   "policer": 72.0
+  }
+ },
+ "median_winning_margin": 44,
+ "pain": {
+  "median_town_injuries": 109,
+  "median_pain_per_person": 368,
+  "median_peak_burden": 94.0,
+  "median_winner_injuries": 1,
+  "median_winner_days_led": 29.0,
+  "median_daredevils": 40,
+  "median_policers": 10
+ }
+}
