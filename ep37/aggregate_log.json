@@ -1,0 +1,7007 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters to featured run; featured seed 143 not included",
+ "grouping_method": "winner classified by strongest START trait (max of the five; ties in order skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 14,
+  "grit": 41,
+  "risk": 1,
+  "honesty": 42,
+  "luck": 2
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 17,
+  "schemer": 0,
+  "grinder": 81,
+  "scholar": 2,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_stance": {
+  "campaigner": 0,
+  "swing": 61,
+  "builder": 39
+ },
+ "stance_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "campaigner": 0,
+   "swing": 61,
+   "builder": 39
+  },
+  "median_best_finisher_money": {
+   "campaigner": 1224,
+   "swing": 2090,
+   "builder": 1968
+  },
+  "median_best_finisher_rank": {
+   "campaigner": 18.5,
+   "swing": 1.0,
+   "builder": 2.0
+  },
+  "median_best_finisher_rep": {
+   "campaigner": 0.03,
+   "swing": 1.0,
+   "builder": 1.0
+  }
+ },
+ "votes": {
+  "rule_elected_of_400_votes": {
+   "tax": 71,
+   "market": 194,
+   "school": 48,
+   "leader": 60,
+   "casino": 27
+  },
+  "median_rule_changes": 2.0,
+  "median_distinct_rules": 3.0,
+  "towns_changed_every_vote": 37,
+  "towns_never_changed": 0,
+  "top_campaigner_won_runs": 0,
+  "top_swing_won_runs": 61,
+  "top_builder_won_runs": 39,
+  "median_winner_campaign_hours": 0.0,
+  "median_winner_rule_wins": 2.0,
+  "median_town_tax_moved": 0,
+  "median_winner_days_led_money": 20.5
+ },
+ "winner_learn": {
+  "median_winner_learn_per_day": 3.0,
+  "median_town_avg_learn_per_day": 1.48,
+  "winner_learned_more_than_town_avg_runs": 83
+ },
+ "winner_waste": {
+  "median_winner_waste_per_day": 0.0,
+  "median_town_avg_waste_per_day": 0.27,
+  "winner_wasted_less_than_town_avg_runs": 100
+ },
+ "winner_skill_gain": {
+  "median_winner_skill_gain": 0.2
+ },
+ "winner_reputation": {
+  "median_winner_rep": 1.0,
+  "distribution_buckets": {
+   ">=0.9": 94,
+   "0.7-0.9": 5,
+   "0.5-0.7": 1,
+   "<0.5": 0
+  }
+ },
+ "median_winning_margin": 92,
+ "median_winning_margin_pct": 4.38,
+ "winner_is_final_leader_runs": 16,
+ "median_lead_changes": 26.0,
+ "median_money_lead_changes": 3.0,
+ "median_winner_followers_peak": 21.5,
+ "median_bankrupt_per_town": 0.0,
+ "mean_lies_per_town": 1653,
+ "mean_caught_per_town": 1086,
+ "mean_flops_per_town": 5.0,
+ "mean_final_mean_rep": 0.297,
+ "mean_final_mean_skill": 0.738,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Betty",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2462,
+   "winner_rep": 0.992,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.59,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.018,
+   "winner_skill_start": 0.982,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 134,
+   "winning_margin_pct": 5.45,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1508,
+   "total_caught": 1031,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 42,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jennifer",
+     "money": 1272,
+     "rank": 26
+    },
+    "swing": {
+     "name": "Teresa",
+     "money": 2328,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Betty",
+     "money": 2462,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2709,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.48,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.107,
+   "winner_skill_start": 0.893,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 25,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 300,
+   "winning_margin_pct": 11.07,
+   "lead_changes": 22,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1837,
+   "total_caught": 1185,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 38,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Aaron",
+     "money": 1456,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Patrick",
+     "money": 2409,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Mark",
+     "money": 2709,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 4,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2154,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.49,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.599,
+   "winner_skill_start": 0.401,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 17,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 220,
+   "winning_margin_pct": 10.21,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1726,
+   "total_caught": 1128,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 42,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Charles",
+     "money": 1434,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Daniel",
+     "money": 2154,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Kevin",
+     "money": 1822,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2380,
+   "winner_rep": 0.897,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.51,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.321,
+   "winner_skill_start": 0.679,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 154,
+   "winning_margin_pct": 6.48,
+   "lead_changes": 28,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1687,
+   "total_caught": 1148,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 37,
+    "builder": 42
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Dennis",
+     "money": 1385,
+     "rank": 16
+    },
+    "swing": {
+     "name": "Jennifer",
+     "money": 1930,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Daniel",
+     "money": 2380,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Karen",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2439,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.55,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.251,
+   "winner_skill_start": 0.749,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 8,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 210,
+   "winning_margin_pct": 8.62,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1524,
+   "total_caught": 1002,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 46,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Andrew",
+     "money": 1156,
+     "rank": 37
+    },
+    "swing": {
+     "name": "Emily",
+     "money": 2229,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Karen",
+     "money": 2439,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "leader"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2285,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.49,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.201,
+   "winner_skill_start": 0.799,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 15,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 70,
+   "winning_margin_pct": 3.06,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1618,
+   "total_caught": 1073,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 38,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Steven",
+     "money": 1321,
+     "rank": 24
+    },
+    "swing": {
+     "name": "Elizabeth",
+     "money": 2285,
+     "rank": 1
+    },
+    "builder": {
+     "name": "James",
+     "money": 2019,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Matthew",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2305,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.51,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.32,
+   "winner_skill_gain": 0.167,
+   "winner_skill_start": 0.833,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 22,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 4,
+   "winning_margin_pct": 0.19,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1683,
+   "total_caught": 1058,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 37,
+    "builder": 37
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Robert",
+     "money": 1329,
+     "rank": 23
+    },
+    "swing": {
+     "name": "Matthew",
+     "money": 2305,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Dorothy",
+     "money": 2301,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "Teresa",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2555,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.73,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.21,
+   "winner_skill_gain": 0.204,
+   "winner_skill_start": 0.796,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 23,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 88,
+   "winning_margin_pct": 3.43,
+   "lead_changes": 28,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1672,
+   "total_caught": 1102,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 20,
+    "swing": 39,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "George",
+     "money": 1211,
+     "rank": 32
+    },
+    "swing": {
+     "name": "Kathryn",
+     "money": 2468,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Teresa",
+     "money": 2555,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2382,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.45,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.303,
+   "winner_skill_start": 0.697,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 83,
+   "winning_margin_pct": 3.5,
+   "lead_changes": 28,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1647,
+   "total_caught": 1107,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 39,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Betty",
+     "money": 1149,
+     "rank": 26
+    },
+    "swing": {
+     "name": "Tyler",
+     "money": 2382,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Emily",
+     "money": 1812,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1574,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.57,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.404,
+   "winner_skill_start": 0.596,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 19,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8268,
+   "winning_margin": 49,
+   "winning_margin_pct": 3.14,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1520,
+   "total_caught": 1006,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 43,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jonathan",
+     "money": 1024,
+     "rank": 25
+    },
+    "swing": {
+     "name": "Robert",
+     "money": 1574,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Frank",
+     "money": 1390,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Jennifer",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2004,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.33,
+   "winner_skill_gain": 0.09,
+   "winner_skill_start": 0.91,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 23,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8828,
+   "winning_margin": 406,
+   "winning_margin_pct": 20.24,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1940,
+   "total_caught": 1197,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 35,
+    "swing": 37,
+    "builder": 28
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Carolyn",
+     "money": 1083,
+     "rank": 14
+    },
+    "swing": {
+     "name": "Raymond",
+     "money": 1599,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Jennifer",
+     "money": 2004,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Benjamin",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2226,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.34,
+   "winner_skill_gain": 0.235,
+   "winner_skill_start": 0.765,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 18,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "tax",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3878,
+   "winning_margin": 436,
+   "winning_margin_pct": 19.57,
+   "lead_changes": 25,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1972,
+   "total_caught": 1334,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 29,
+    "swing": 33,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jerry",
+     "money": 1224,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Victoria",
+     "money": 1775,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Benjamin",
+     "money": 2226,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "Richard",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2259,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.301,
+   "winner_skill_start": 0.699,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 13,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2524,
+   "winning_margin": 243,
+   "winning_margin_pct": 10.76,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 5,
+   "total_lies": 1790,
+   "total_caught": 1204,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 33,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Amanda",
+     "money": 1501,
+     "rank": 8
+    },
+    "swing": {
+     "name": "Richard",
+     "money": 2259,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Jennifer",
+     "money": 2016,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Nancy",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1282,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.25,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.304,
+   "winner_skill_start": 0.696,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 22,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "tax",
+    "tax"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 10676,
+   "winning_margin": 77,
+   "winning_margin_pct": 6.03,
+   "lead_changes": 24,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1575,
+   "total_caught": 957,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 32,
+    "builder": 46
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Kelly",
+     "money": 1029,
+     "rank": 6
+    },
+    "swing": {
+     "name": "Mary",
+     "money": 1178,
+     "rank": 4
+    },
+    "builder": {
+     "name": "Nancy",
+     "money": 1282,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1959,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 5,
+   "rule_sequence": [
+    "leader",
+    "leader",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 6898,
+   "winning_margin": 45,
+   "winning_margin_pct": 2.31,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1850,
+   "total_caught": 1194,
+   "total_flops": 10,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 25,
+    "swing": 30,
+    "builder": 45
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Brian",
+     "money": 1191,
+     "rank": 10
+    },
+    "swing": {
+     "name": "Diane",
+     "money": 1914,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Benjamin",
+     "money": 1959,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "Frank",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1928,
+   "winner_rep": 0.874,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.32,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 13,
+   "winner_days_led_money": 13,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 4,
+   "total_tax_moved": 4056,
+   "winning_margin": 140,
+   "winning_margin_pct": 7.29,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1679,
+   "total_caught": 1082,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 29,
+    "builder": 45
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Michelle",
+     "money": 1644,
+     "rank": 5
+    },
+    "swing": {
+     "name": "Frank",
+     "money": 1928,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Olivia",
+     "money": 1787,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1667,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.35,
+   "winner_skill_gain": 0.36,
+   "winner_skill_start": 0.64,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 29,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 7896,
+   "winning_margin": 118,
+   "winning_margin_pct": 7.05,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 2,
+   "total_lies": 2057,
+   "total_caught": 1348,
+   "total_flops": 15,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 36,
+    "swing": 36,
+    "builder": 28
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Michelle",
+     "money": 1049,
+     "rank": 8
+    },
+    "swing": {
+     "name": "Karen",
+     "money": 1667,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Jessica",
+     "money": 1357,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2433,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.55,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.153,
+   "winner_skill_start": 0.847,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 4,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 22,
+   "winning_margin_pct": 0.92,
+   "lead_changes": 27,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1727,
+   "total_caught": 1119,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 27,
+    "swing": 35,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Brandon",
+     "money": 1568,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Jeffrey",
+     "money": 2433,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Paul",
+     "money": 2410,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "Frank",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1791,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.59,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.2,
+   "winner_skill_gain": 0.458,
+   "winner_skill_start": 0.542,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 21,
+   "rule_sequence": [
+    "school",
+    "market",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3638,
+   "winning_margin": 14,
+   "winning_margin_pct": 0.77,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1482,
+   "total_caught": 1031,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 17,
+    "swing": 41,
+    "builder": 42
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Robert",
+     "money": 1246,
+     "rank": 17
+    },
+    "swing": {
+     "name": "Frank",
+     "money": 1791,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Michelle",
+     "money": 1777,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2280,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.41,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.23,
+   "winner_skill_gain": 0.014,
+   "winner_skill_start": 0.986,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 14,
+   "winning_margin_pct": 0.62,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1681,
+   "total_caught": 1073,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 25,
+    "swing": 36,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Carolyn",
+     "money": 1299,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Karen",
+     "money": 2280,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Thomas",
+     "money": 2266,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Jerry",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2304,
+   "winner_rep": 0.837,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.007,
+   "winner_skill_start": 0.993,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "casino",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 168,
+   "winning_margin_pct": 7.3,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1894,
+   "total_caught": 1289,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 33,
+    "builder": 44
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jennifer",
+     "money": 1330,
+     "rank": 17
+    },
+    "swing": {
+     "name": "Jerry",
+     "money": 2304,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Richard",
+     "money": 2136,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Timothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2337,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.51,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.029,
+   "winner_skill_start": 0.971,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 69,
+   "winning_margin_pct": 2.97,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1516,
+   "total_caught": 1016,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 19,
+    "swing": 47,
+    "builder": 34
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Linda",
+     "money": 1179,
+     "rank": 21
+    },
+    "swing": {
+     "name": "Timothy",
+     "money": 2337,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Kimberly",
+     "money": 2248,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Donald",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1970,
+   "winner_rep": 0.955,
+   "winner_lies_told": 5,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.3,
+   "winner_skill_gain": 0.258,
+   "winner_skill_start": 0.742,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 22,
+   "rule_sequence": [
+    "leader",
+    "leader",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 7170,
+   "winning_margin": 73,
+   "winning_margin_pct": 3.71,
+   "lead_changes": 25,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1732,
+   "total_caught": 1106,
+   "total_flops": 11,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 24,
+    "swing": 38,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Benjamin",
+     "money": 1020,
+     "rank": 26
+    },
+    "swing": {
+     "name": "Donald",
+     "money": 1970,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Mark",
+     "money": 1719,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2527,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.26,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.32,
+   "winner_skill_gain": 0.191,
+   "winner_skill_start": 0.809,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 13,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 186,
+   "winning_margin_pct": 7.34,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1814,
+   "total_caught": 1142,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 32,
+    "swing": 30,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Robert",
+     "money": 1269,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Christine",
+     "money": 2527,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Rebecca",
+     "money": 2341,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1740,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.5,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 30,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8706,
+   "winning_margin": 147,
+   "winning_margin_pct": 8.47,
+   "lead_changes": 22,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1736,
+   "total_caught": 1160,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 24,
+    "swing": 37,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Gloria",
+     "money": 1086,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Andrew",
+     "money": 1562,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Stephen",
+     "money": 1740,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2081,
+   "winner_rep": 0.955,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.4,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.458,
+   "winner_skill_start": 0.542,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 1,
+   "rule_sequence": [
+    "leader",
+    "leader",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 26,
+   "winning_margin_pct": 1.26,
+   "lead_changes": 21,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 6,
+   "total_lies": 1669,
+   "total_caught": 1075,
+   "total_flops": 9,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 40,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Andrew",
+     "money": 1382,
+     "rank": 12
+    },
+    "swing": {
+     "name": "Justin",
+     "money": 2081,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Heather",
+     "money": 1987,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1696,
+   "winner_rep": 0.917,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.63,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.22,
+   "winner_skill_gain": 0.007,
+   "winner_skill_start": 0.993,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8428,
+   "winning_margin": 265,
+   "winning_margin_pct": 15.6,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1629,
+   "total_caught": 1113,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 17,
+    "swing": 43,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Lisa",
+     "money": 1008,
+     "rank": 32
+    },
+    "swing": {
+     "name": "Kimberly",
+     "money": 1696,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Rebecca",
+     "money": 1431,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Martha",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1865,
+   "winner_rep": 0.901,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.56,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.036,
+   "winner_skill_start": 0.964,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 23,
+   "rule_sequence": [
+    "school",
+    "market",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3723,
+   "winning_margin": 106,
+   "winning_margin_pct": 5.68,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1591,
+   "total_caught": 1023,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 42,
+    "builder": 37
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Benjamin",
+     "money": 1028,
+     "rank": 33
+    },
+    "swing": {
+     "name": "Stephen",
+     "money": 1643,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Martha",
+     "money": 1865,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Olivia",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1593,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.49,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.213,
+   "winner_skill_start": 0.787,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 7,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 9085,
+   "winning_margin": 20,
+   "winning_margin_pct": 1.23,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1661,
+   "total_caught": 1057,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 44,
+    "builder": 34
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jeffrey",
+     "money": 1083,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Olivia",
+     "money": 1593,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Steven",
+     "money": 1418,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Kimberly",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2430,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.39,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.161,
+   "winner_skill_start": 0.839,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 59,
+   "winning_margin_pct": 2.45,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1566,
+   "total_caught": 1019,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 20,
+    "swing": 35,
+    "builder": 45
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Mary",
+     "money": 1366,
+     "rank": 21
+    },
+    "swing": {
+     "name": "Kimberly",
+     "money": 2430,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Steven",
+     "money": 2141,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Mary",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2021,
+   "winner_rep": 0.874,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.42,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.051,
+   "winner_skill_start": 0.949,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "tax",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3850,
+   "winning_margin": 36,
+   "winning_margin_pct": 1.76,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 2,
+   "total_lies": 1823,
+   "total_caught": 1115,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 28,
+    "swing": 35,
+    "builder": 37
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Rebecca",
+     "money": 1290,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Sarah",
+     "money": 1985,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Mary",
+     "money": 2021,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Andrew",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2436,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.69,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.22,
+   "winner_skill_gain": 0.113,
+   "winner_skill_start": 0.887,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 23,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 195,
+   "winning_margin_pct": 8.0,
+   "lead_changes": 26,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1686,
+   "total_caught": 1123,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 46,
+    "builder": 31
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Lauren",
+     "money": 1442,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Justin",
+     "money": 2241,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Andrew",
+     "money": 2436,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "Nicholas",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1918,
+   "winner_rep": 0.928,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.44,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.025,
+   "winner_skill_start": 0.975,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 13,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3575,
+   "winning_margin": 156,
+   "winning_margin_pct": 8.14,
+   "lead_changes": 21,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1799,
+   "total_caught": 1157,
+   "total_flops": 12,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 27,
+    "swing": 44,
+    "builder": 29
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Julie",
+     "money": 1216,
+     "rank": 14
+    },
+    "swing": {
+     "name": "Jonathan",
+     "money": 1693,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Nicholas",
+     "money": 1918,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Victoria",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1457,
+   "winner_rep": 0.77,
+   "winner_lies_told": 6,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.59,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.2,
+   "winner_skill_gain": 0.187,
+   "winner_skill_start": 0.813,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 12,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8127,
+   "winning_margin": 104,
+   "winning_margin_pct": 7.14,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1477,
+   "total_caught": 946,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 15,
+    "swing": 45,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Stephanie",
+     "money": 1024,
+     "rank": 14
+    },
+    "swing": {
+     "name": "Victoria",
+     "money": 1457,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Samuel",
+     "money": 1150,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Eric",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1642,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.788,
+   "winner_skill_start": 0.212,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 31,
+   "winner_days_led_money": 14,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "casino",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8584,
+   "winning_margin": 104,
+   "winning_margin_pct": 6.36,
+   "lead_changes": 23,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 5,
+   "total_lies": 1803,
+   "total_caught": 1211,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 41,
+    "builder": 37
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Susan",
+     "money": 1135,
+     "rank": 10
+    },
+    "swing": {
+     "name": "Kimberly",
+     "money": 1538,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Eric",
+     "money": 1642,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "George",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1759,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.48,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.018,
+   "winner_skill_start": 0.982,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 7,
+   "rule_sequence": [
+    "school",
+    "leader",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 4,
+   "total_tax_moved": 6899,
+   "winning_margin": 63,
+   "winning_margin_pct": 3.6,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1657,
+   "total_caught": 1080,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 43,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "David",
+     "money": 1177,
+     "rank": 12
+    },
+    "swing": {
+     "name": "George",
+     "money": 1759,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Jonathan",
+     "money": 1266,
+     "rank": 8
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "Michael",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2101,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.047,
+   "winner_skill_start": 0.953,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 15,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2485,
+   "winning_margin": 95,
+   "winning_margin_pct": 4.52,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1533,
+   "total_caught": 1030,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 44,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Michelle",
+     "money": 1183,
+     "rank": 21
+    },
+    "swing": {
+     "name": "Raymond",
+     "money": 2006,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Michael",
+     "money": 2101,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Michael",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1603,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.64,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.539,
+   "winner_skill_start": 0.461,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 18,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8803,
+   "winning_margin": 113,
+   "winning_margin_pct": 7.05,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1539,
+   "total_caught": 1046,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 45,
+    "builder": 33
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Paul",
+     "money": 1139,
+     "rank": 15
+    },
+    "swing": {
+     "name": "Michael",
+     "money": 1603,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Michelle",
+     "money": 1440,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Kathryn",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1673,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.44,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.32,
+   "winner_skill_gain": 0.134,
+   "winner_skill_start": 0.866,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 21,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8591,
+   "winning_margin": 192,
+   "winning_margin_pct": 11.46,
+   "lead_changes": 25,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1621,
+   "total_caught": 1080,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 43,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Gregory",
+     "money": 1108,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Stephen",
+     "money": 1430,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Kathryn",
+     "money": 1673,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Joyce",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2647,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.42,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.269,
+   "winner_skill_start": 0.731,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 167,
+   "winning_margin_pct": 6.3,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1917,
+   "total_caught": 1219,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 31,
+    "swing": 36,
+    "builder": 33
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Stephen",
+     "money": 1571,
+     "rank": 10
+    },
+    "swing": {
+     "name": "Joyce",
+     "money": 2647,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Charles",
+     "money": 2480,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Cheryl",
+   "winner_strategy": "scholar",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "leader",
+    "leader",
+    "leader"
+   ],
+   "winner_rule_wins": 0,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1435,
+   "winner_rep": 0.965,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.46,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.024,
+   "winner_skill_start": 0.976,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8802,
+   "winning_margin": 27,
+   "winning_margin_pct": 1.86,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1568,
+   "total_caught": 1007,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 44,
+    "builder": 33
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Heather",
+     "money": 1131,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Cheryl",
+     "money": 1435,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Diane",
+     "money": 1409,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Jerry",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2141,
+   "winner_rep": 0.971,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.45,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.072,
+   "winner_skill_start": 0.928,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 25,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2294,
+   "winning_margin": 199,
+   "winning_margin_pct": 9.3,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1516,
+   "total_caught": 1008,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 41,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Barbara",
+     "money": 1368,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Jerry",
+     "money": 2141,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Anthony",
+     "money": 1853,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "William",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2515,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.56,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.285,
+   "winner_skill_start": 0.715,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 16,
+   "rule_sequence": [
+    "market",
+    "leader",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 89,
+   "winning_margin_pct": 3.54,
+   "lead_changes": 24,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 4,
+   "total_lies": 1553,
+   "total_caught": 1000,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 46,
+    "builder": 32
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Donald",
+     "money": 1537,
+     "rank": 9
+    },
+    "swing": {
+     "name": "William",
+     "money": 2515,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Debra",
+     "money": 1685,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1716,
+   "winner_rep": 0.972,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.48,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.33,
+   "winner_skill_gain": 0.094,
+   "winner_skill_start": 0.906,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 29,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 7951,
+   "winning_margin": 342,
+   "winning_margin_pct": 19.92,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 2,
+   "total_lies": 1439,
+   "total_caught": 996,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 15,
+    "swing": 49,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Daniel",
+     "money": 1056,
+     "rank": 12
+    },
+    "swing": {
+     "name": "Jennifer",
+     "money": 1716,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Joshua",
+     "money": 1115,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Mary",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2716,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.46,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.202,
+   "winner_skill_start": 0.798,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 26,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 452,
+   "winning_margin_pct": 16.65,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1877,
+   "total_caught": 1241,
+   "total_flops": 7,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 25,
+    "swing": 33,
+    "builder": 42
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Janet",
+     "money": 1374,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Dorothy",
+     "money": 2264,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Mary",
+     "money": 2716,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "Rebecca",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "leader"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2257,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.3,
+   "winner_skill_gain": 0.409,
+   "winner_skill_start": 0.591,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 27,
+   "winner_days_led_money": 4,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 85,
+   "winning_margin_pct": 3.75,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1952,
+   "total_caught": 1238,
+   "total_flops": 12,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 33,
+    "swing": 33,
+    "builder": 34
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Samuel",
+     "money": 1565,
+     "rank": 12
+    },
+    "swing": {
+     "name": "Rebecca",
+     "money": 2257,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Joseph",
+     "money": 2008,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Jennifer",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2247,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.74,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.238,
+   "winner_skill_start": 0.762,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 24,
+   "winner_days_led_money": 25,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 3,
+   "winning_margin_pct": 0.15,
+   "lead_changes": 28,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 3,
+   "total_lies": 1478,
+   "total_caught": 1027,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 48,
+    "builder": 34
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Cheryl",
+     "money": 1065,
+     "rank": 40
+    },
+    "swing": {
+     "name": "Jennifer",
+     "money": 2247,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Larry",
+     "money": 1878,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Olivia",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2337,
+   "winner_rep": 0.931,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.6,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.112,
+   "winner_skill_start": 0.888,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 99,
+   "winning_margin_pct": 4.22,
+   "lead_changes": 28,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1432,
+   "total_caught": 976,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 15,
+    "swing": 45,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Lauren",
+     "money": 1149,
+     "rank": 33
+    },
+    "swing": {
+     "name": "Deborah",
+     "money": 2025,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Olivia",
+     "money": 2337,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Dorothy",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "leader"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2271,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.23,
+   "winner_skill_gain": 0.466,
+   "winner_skill_start": 0.534,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 2,
+   "rule_sequence": [
+    "leader",
+    "leader",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 3,
+   "winning_margin_pct": 0.13,
+   "lead_changes": 24,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1728,
+   "total_caught": 1135,
+   "total_flops": 8,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 37,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Michelle",
+     "money": 1215,
+     "rank": 26
+    },
+    "swing": {
+     "name": "Dorothy",
+     "money": 2271,
+     "rank": 1
+    },
+    "builder": {
+     "name": "George",
+     "money": 1960,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Rachel",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2711,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.48,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.22,
+   "winner_skill_gain": 0.062,
+   "winner_skill_start": 0.938,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 17,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 33,
+   "winning_margin_pct": 1.22,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 2,
+   "total_lies": 1723,
+   "total_caught": 1186,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 20,
+    "swing": 38,
+    "builder": 42
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Kathryn",
+     "money": 1148,
+     "rank": 28
+    },
+    "swing": {
+     "name": "Rachel",
+     "money": 2711,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Dorothy",
+     "money": 2194,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Linda",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2220,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.43,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.242,
+   "winner_skill_start": 0.758,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 20,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2645,
+   "winning_margin": 163,
+   "winning_margin_pct": 7.36,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1523,
+   "total_caught": 989,
+   "total_flops": 11,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 20,
+    "swing": 38,
+    "builder": 42
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Mark",
+     "money": 1194,
+     "rank": 22
+    },
+    "swing": {
+     "name": "Linda",
+     "money": 2220,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Debra",
+     "money": 2053,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Aaron",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1665,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.51,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.231,
+   "winner_skill_start": 0.769,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 6,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8719,
+   "winning_margin": 9,
+   "winning_margin_pct": 0.57,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 3,
+   "total_lies": 1701,
+   "total_caught": 1081,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 40,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jeffrey",
+     "money": 1068,
+     "rank": 22
+    },
+    "swing": {
+     "name": "Aaron",
+     "money": 1665,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Patrick",
+     "money": 1560,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Thomas",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1917,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.7,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.427,
+   "winner_skill_start": 0.573,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 8,
+   "rule_sequence": [
+    "market",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 2,
+   "total_tax_moved": 2475,
+   "winning_margin": 69,
+   "winning_margin_pct": 3.58,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1473,
+   "total_caught": 958,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 16,
+    "swing": 44,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Julie",
+     "money": 1204,
+     "rank": 29
+    },
+    "swing": {
+     "name": "Thomas",
+     "money": 1917,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Matthew",
+     "money": 1848,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Jeffrey",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2440,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.49,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.117,
+   "winner_skill_start": 0.883,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 405,
+   "winning_margin_pct": 16.6,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 2,
+   "total_lies": 1631,
+   "total_caught": 1143,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 20,
+    "swing": 42,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Frank",
+     "money": 1249,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Jeffrey",
+     "money": 2440,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Sarah",
+     "money": 1955,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "Daniel",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 4,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2279,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.4,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.586,
+   "winner_skill_start": 0.414,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 9,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 41,
+   "winning_margin_pct": 1.79,
+   "lead_changes": 24,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1829,
+   "total_caught": 1159,
+   "total_flops": 11,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 44,
+    "builder": 30
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Patrick",
+     "money": 1656,
+     "rank": 8
+    },
+    "swing": {
+     "name": "Daniel",
+     "money": 2279,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Debra",
+     "money": 2239,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2420,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.64,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.23,
+   "winner_skill_gain": 0.058,
+   "winner_skill_start": 0.942,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 30,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2633,
+   "winning_margin": 338,
+   "winning_margin_pct": 13.99,
+   "lead_changes": 28,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1568,
+   "total_caught": 1035,
+   "total_flops": 0,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 20,
+    "swing": 39,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Frank",
+     "money": 1164,
+     "rank": 29
+    },
+    "swing": {
+     "name": "Kenneth",
+     "money": 2420,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Debra",
+     "money": 2081,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Sarah",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2554,
+   "winner_rep": 0.93,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.008,
+   "winner_skill_start": 0.992,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 30,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 389,
+   "winning_margin_pct": 15.23,
+   "lead_changes": 23,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1945,
+   "total_caught": 1265,
+   "total_flops": 17,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 28,
+    "swing": 36,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Brandon",
+     "money": 1452,
+     "rank": 12
+    },
+    "swing": {
+     "name": "Sarah",
+     "money": 2554,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Kathryn",
+     "money": 1806,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "Justin",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2593,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.3,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.3,
+   "winner_skill_gain": 0.418,
+   "winner_skill_start": 0.582,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 26,
+   "rule_sequence": [
+    "school",
+    "leader",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 84,
+   "winning_margin_pct": 3.24,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1625,
+   "total_caught": 1074,
+   "total_flops": 9,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 38,
+    "builder": 39
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Samuel",
+     "money": 1416,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Justin",
+     "money": 2593,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Jeffrey",
+     "money": 1987,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Jonathan",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2280,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.18,
+   "winner_skill_gain": 0.158,
+   "winner_skill_start": 0.842,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 9,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 87,
+   "winning_margin_pct": 3.8,
+   "lead_changes": 27,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 6,
+   "total_lies": 1494,
+   "total_caught": 998,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 15,
+    "swing": 33,
+    "builder": 52
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Hannah",
+     "money": 1407,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Mark",
+     "money": 1998,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Jonathan",
+     "money": 2280,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Ronald",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 4,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2341,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.5,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.654,
+   "winner_skill_start": 0.346,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 14,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 224,
+   "winning_margin_pct": 9.58,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1849,
+   "total_caught": 1256,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 25,
+    "swing": 47,
+    "builder": 28
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jack",
+     "money": 1284,
+     "rank": 27
+    },
+    "swing": {
+     "name": "Amanda",
+     "money": 2116,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Ronald",
+     "money": 2341,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Timothy",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2265,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.51,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.2,
+   "winner_skill_gain": 0.165,
+   "winner_skill_start": 0.835,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 22,
+   "rule_sequence": [
+    "school",
+    "market",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3887,
+   "winning_margin": 431,
+   "winning_margin_pct": 19.03,
+   "lead_changes": 26,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1542,
+   "total_caught": 1074,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 16,
+    "swing": 46,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Kenneth",
+     "money": 1197,
+     "rank": 31
+    },
+    "swing": {
+     "name": "Sarah",
+     "money": 1727,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Timothy",
+     "money": 2265,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Stephen",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2340,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.62,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.19,
+   "winner_skill_gain": 0.13,
+   "winner_skill_start": 0.87,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 18,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 4,
+   "total_tax_moved": 2521,
+   "winning_margin": 205,
+   "winning_margin_pct": 8.78,
+   "lead_changes": 28,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1457,
+   "total_caught": 926,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 17,
+    "swing": 37,
+    "builder": 46
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Kevin",
+     "money": 1468,
+     "rank": 11
+    },
+    "swing": {
+     "name": "Stephen",
+     "money": 2340,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Nancy",
+     "money": 2135,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Kathryn",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1710,
+   "winner_rep": 0.953,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.56,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.241,
+   "winner_skill_start": 0.759,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 18,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8751,
+   "winning_margin": 34,
+   "winning_margin_pct": 2.0,
+   "lead_changes": 26,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 5,
+   "total_lies": 1653,
+   "total_caught": 1090,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 41,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Matthew",
+     "money": 1100,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Kathryn",
+     "money": 1710,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Hannah",
+     "money": 1369,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1627,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.65,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.046,
+   "winner_skill_start": 0.954,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 15,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 6753,
+   "winning_margin": 57,
+   "winning_margin_pct": 3.53,
+   "lead_changes": 29,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1745,
+   "total_caught": 1157,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 34,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Amanda",
+     "money": 1043,
+     "rank": 33
+    },
+    "swing": {
+     "name": "Sarah",
+     "money": 1570,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Scott",
+     "money": 1627,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2244,
+   "winner_rep": 0.628,
+   "winner_lies_told": 7,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.5,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.239,
+   "winner_skill_start": 0.761,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 19,
+   "winner_days_led_money": 19,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 59,
+   "winning_margin_pct": 2.65,
+   "lead_changes": 27,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1588,
+   "total_caught": 1020,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 45,
+    "builder": 32
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Victoria",
+     "money": 1443,
+     "rank": 25
+    },
+    "swing": {
+     "name": "Alexander",
+     "money": 2185,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Steven",
+     "money": 2244,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2642,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.34,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.198,
+   "winner_skill_start": 0.802,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 169,
+   "winning_margin_pct": 6.4,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1800,
+   "total_caught": 1160,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 30,
+    "swing": 34,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Sarah",
+     "money": 1333,
+     "rank": 15
+    },
+    "swing": {
+     "name": "Stephanie",
+     "money": 2642,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Ronald",
+     "money": 1898,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Kenneth",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2208,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.82,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.22,
+   "winner_skill_gain": 0.252,
+   "winner_skill_start": 0.748,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 119,
+   "winning_margin_pct": 5.38,
+   "lead_changes": 28,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1366,
+   "total_caught": 905,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 13,
+    "swing": 44,
+    "builder": 43
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Patrick",
+     "money": 1145,
+     "rank": 29
+    },
+    "swing": {
+     "name": "Gloria",
+     "money": 2089,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Kenneth",
+     "money": 2208,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1978,
+   "winner_rep": 0.91,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.245,
+   "winner_skill_start": 0.755,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 4,
+   "rule_sequence": [
+    "leader",
+    "leader",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 3981,
+   "winning_margin": 1,
+   "winning_margin_pct": 0.03,
+   "lead_changes": 26,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 4,
+   "total_lies": 1878,
+   "total_caught": 1197,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 29,
+    "swing": 41,
+    "builder": 30
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Charles",
+     "money": 1176,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Steven",
+     "money": 1978,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Dorothy",
+     "money": 1912,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "David",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1651,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.7,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.093,
+   "winner_skill_start": 0.907,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 20,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 9009,
+   "winning_margin": 151,
+   "winning_margin_pct": 9.17,
+   "lead_changes": 26,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1429,
+   "total_caught": 961,
+   "total_flops": 1,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 47,
+    "builder": 31
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Patrick",
+     "money": 1094,
+     "rank": 24
+    },
+    "swing": {
+     "name": "Aaron",
+     "money": 1420,
+     "rank": 5
+    },
+    "builder": {
+     "name": "David",
+     "money": 1651,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Scott",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1648,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.59,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.166,
+   "winner_skill_start": 0.834,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 3,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8650,
+   "winning_margin": 22,
+   "winning_margin_pct": 1.35,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1465,
+   "total_caught": 966,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 49,
+    "builder": 33
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Eric",
+     "money": 1017,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Scott",
+     "money": 1648,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Jacob",
+     "money": 1626,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "Christine",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1929,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.46,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.396,
+   "winner_skill_start": 0.604,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 30,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 6978,
+   "winning_margin": 136,
+   "winning_margin_pct": 7.03,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1528,
+   "total_caught": 999,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 44,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Robert",
+     "money": 1185,
+     "rank": 15
+    },
+    "swing": {
+     "name": "Christine",
+     "money": 1929,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Sarah",
+     "money": 1356,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "leader"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "skill",
+   "winner_money": 1897,
+   "winner_rep": 0.93,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.36,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.3,
+   "winner_skill_gain": 0.064,
+   "winner_skill_start": 0.936,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 26,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 7026,
+   "winning_margin": 46,
+   "winning_margin_pct": 2.44,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1827,
+   "total_caught": 1196,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 27,
+    "swing": 44,
+    "builder": 29
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Scott",
+     "money": 1155,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Janet",
+     "money": 1897,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Melissa",
+     "money": 1481,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Lauren",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1989,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.54,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.34,
+   "winner_skill_gain": 0.258,
+   "winner_skill_start": 0.742,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 1,
+   "rule_sequence": [
+    "school",
+    "market",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3801,
+   "winning_margin": 1,
+   "winning_margin_pct": 0.06,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1428,
+   "total_caught": 983,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 47,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Thomas",
+     "money": 1287,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Daniel",
+     "money": 1561,
+     "rank": 5
+    },
+    "builder": {
+     "name": "Lauren",
+     "money": 1989,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Patrick",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 0,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1960,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.11,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.4,
+   "winner_skill_gain": 0.444,
+   "winner_skill_start": 0.556,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 18,
+   "rule_sequence": [
+    "school",
+    "casino",
+    "tax",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3659,
+   "winning_margin": 86,
+   "winning_margin_pct": 4.39,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1883,
+   "total_caught": 1153,
+   "total_flops": 14,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 29,
+    "swing": 36,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Joseph",
+     "money": 1185,
+     "rank": 21
+    },
+    "swing": {
+     "name": "Patrick",
+     "money": 1960,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Kenneth",
+     "money": 1874,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Tyler",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "leader",
+    "market",
+    "leader"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1474,
+   "winner_rep": 0.94,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.33,
+   "winner_skill_gain": 0.295,
+   "winner_skill_start": 0.705,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 4,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8674,
+   "winning_margin": 2,
+   "winning_margin_pct": 0.16,
+   "lead_changes": 24,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 5,
+   "total_lies": 1736,
+   "total_caught": 1077,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 25,
+    "swing": 38,
+    "builder": 37
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Brandon",
+     "money": 1068,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Tyler",
+     "money": 1474,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Stephen",
+     "money": 1472,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Dennis",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1976,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.32,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.34,
+   "winner_skill_gain": 0.165,
+   "winner_skill_start": 0.835,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 18,
+   "winner_days_led_money": 22,
+   "rule_sequence": [
+    "school",
+    "market",
+    "tax",
+    "market"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3730,
+   "winning_margin": 79,
+   "winning_margin_pct": 4.0,
+   "lead_changes": 23,
+   "money_lead_changes": 10,
+   "distinct_money_leaders": 3,
+   "total_lies": 1536,
+   "total_caught": 1038,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 18,
+    "swing": 50,
+    "builder": 32
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Stephen",
+     "money": 1249,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Rachel",
+     "money": 1839,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Dennis",
+     "money": 1976,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2233,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.5,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.22,
+   "winner_skill_gain": 0.463,
+   "winner_skill_start": 0.537,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 19,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 215,
+   "winning_margin_pct": 9.63,
+   "lead_changes": 23,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1474,
+   "total_caught": 939,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 19,
+    "swing": 43,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Eric",
+     "money": 1406,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Gloria",
+     "money": 1936,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Stephanie",
+     "money": 2233,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Charles",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "luck",
+   "winner_money": 2176,
+   "winner_rep": 0.972,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.5,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.357,
+   "winner_skill_start": 0.643,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 12,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 73,
+   "winning_margin_pct": 3.36,
+   "lead_changes": 26,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1658,
+   "total_caught": 1109,
+   "total_flops": 9,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 41,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Kevin",
+     "money": 1382,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Joshua",
+     "money": 1965,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Charles",
+     "money": 2176,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Jack",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "risk",
+   "winner_money": 2446,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.57,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.073,
+   "winner_skill_start": 0.927,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 15,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 145,
+   "winning_margin_pct": 5.93,
+   "lead_changes": 26,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1708,
+   "total_caught": 1100,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 28,
+    "swing": 44,
+    "builder": 28
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "John",
+     "money": 1257,
+     "rank": 26
+    },
+    "swing": {
+     "name": "Gary",
+     "money": 2301,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Jack",
+     "money": 2446,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Cheryl",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "skill",
+   "winner_money": 2252,
+   "winner_rep": 0.908,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.4,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.015,
+   "winner_skill_start": 0.985,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 26,
+   "winner_days_led_money": 30,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 272,
+   "winning_margin_pct": 12.06,
+   "lead_changes": 27,
+   "money_lead_changes": 0,
+   "distinct_money_leaders": 1,
+   "total_lies": 1880,
+   "total_caught": 1269,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 29,
+    "swing": 34,
+    "builder": 37
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Brian",
+     "money": 1423,
+     "rank": 16
+    },
+    "swing": {
+     "name": "Cheryl",
+     "money": 2252,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Gregory",
+     "money": 1981,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Olivia",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 1644,
+   "winner_rep": 1.0,
+   "winner_lies_told": 4,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.341,
+   "winner_skill_start": 0.659,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 11,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8246,
+   "winning_margin": 62,
+   "winning_margin_pct": 3.78,
+   "lead_changes": 23,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1706,
+   "total_caught": 1161,
+   "total_flops": 8,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 41,
+    "builder": 33
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jessica",
+     "money": 979,
+     "rank": 17
+    },
+    "swing": {
+     "name": "Olivia",
+     "money": 1644,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Catherine",
+     "money": 1231,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Ann",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2643,
+   "winner_rep": 0.994,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.138,
+   "winner_skill_start": 0.862,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 26,
+   "rule_sequence": [
+    "leader",
+    "leader",
+    "market",
+    "leader"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 252,
+   "winning_margin_pct": 9.52,
+   "lead_changes": 25,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 3,
+   "total_lies": 1640,
+   "total_caught": 1098,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 43,
+    "builder": 34
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Alexander",
+     "money": 1224,
+     "rank": 19
+    },
+    "swing": {
+     "name": "Ann",
+     "money": 2643,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Teresa",
+     "money": 2391,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Brian",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2389,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.75,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.19,
+   "winner_skill_gain": 0.274,
+   "winner_skill_start": 0.726,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 25,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 61,
+   "winning_margin_pct": 2.57,
+   "lead_changes": 29,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1379,
+   "total_caught": 941,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 15,
+    "swing": 38,
+    "builder": 47
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Edward",
+     "money": 962,
+     "rank": 35
+    },
+    "swing": {
+     "name": "Amanda",
+     "money": 2328,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Brian",
+     "money": 2389,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Robert",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "leader",
+    "market",
+    "leader"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2038,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.24,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.31,
+   "winner_skill_gain": 0.566,
+   "winner_skill_start": 0.434,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 3,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "market",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 89,
+   "winning_margin_pct": 4.38,
+   "lead_changes": 27,
+   "money_lead_changes": 3,
+   "distinct_money_leaders": 4,
+   "total_lies": 1882,
+   "total_caught": 1194,
+   "total_flops": 14,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 30,
+    "swing": 34,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Ronald",
+     "money": 1585,
+     "rank": 6
+    },
+    "swing": {
+     "name": "Robert",
+     "money": 2038,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Timothy",
+     "money": 1632,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Steven",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2514,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.64,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.245,
+   "winner_skill_start": 0.755,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 11,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 108,
+   "winning_margin_pct": 4.31,
+   "lead_changes": 23,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 3,
+   "total_lies": 1377,
+   "total_caught": 942,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 19,
+    "swing": 41,
+    "builder": 40
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Susan",
+     "money": 1426,
+     "rank": 17
+    },
+    "swing": {
+     "name": "Steven",
+     "money": 2514,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Tyler",
+     "money": 1945,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Michael",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2328,
+   "winner_rep": 0.965,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.56,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.26,
+   "winner_skill_gain": 0.341,
+   "winner_skill_start": 0.659,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 18,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 211,
+   "winning_margin_pct": 9.08,
+   "lead_changes": 25,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 4,
+   "total_lies": 1404,
+   "total_caught": 983,
+   "total_flops": 4,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 14,
+    "swing": 42,
+    "builder": 44
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Brian",
+     "money": 1343,
+     "rank": 20
+    },
+    "swing": {
+     "name": "Michael",
+     "money": 2328,
+     "rank": 1
+    },
+    "builder": {
+     "name": "William",
+     "money": 2029,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Stephanie",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2375,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.42,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.02,
+   "winner_skill_start": 0.98,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 16,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 392,
+   "winning_margin_pct": 16.49,
+   "lead_changes": 27,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1553,
+   "total_caught": 999,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 43,
+    "builder": 35
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Daniel",
+     "money": 1541,
+     "rank": 12
+    },
+    "swing": {
+     "name": "Stephanie",
+     "money": 2375,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Joyce",
+     "money": 1894,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Elizabeth",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2268,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.49,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.063,
+   "winner_skill_start": 0.937,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 14,
+   "winner_days_led_money": 29,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 314,
+   "winning_margin_pct": 13.84,
+   "lead_changes": 23,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1626,
+   "total_caught": 1077,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 21,
+    "swing": 38,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Patrick",
+     "money": 1513,
+     "rank": 15
+    },
+    "swing": {
+     "name": "Elizabeth",
+     "money": 2268,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Heather",
+     "money": 1954,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Mark",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 4,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2188,
+   "winner_rep": 0.957,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.58,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.667,
+   "winner_skill_start": 0.333,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 7,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 42,
+   "winning_margin_pct": 1.91,
+   "lead_changes": 28,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 4,
+   "total_lies": 1523,
+   "total_caught": 984,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 17,
+    "swing": 45,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Robert",
+     "money": 1139,
+     "rank": 32
+    },
+    "swing": {
+     "name": "Mark",
+     "money": 2188,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Lawrence",
+     "money": 2034,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Lawrence",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1773,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.28,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.3,
+   "winner_skill_gain": 0.655,
+   "winner_skill_start": 0.345,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 13,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "casino",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8376,
+   "winning_margin": 115,
+   "winning_margin_pct": 6.46,
+   "lead_changes": 26,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 4,
+   "total_lies": 1814,
+   "total_caught": 1187,
+   "total_flops": 8,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 29,
+    "swing": 35,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Nancy",
+     "money": 1073,
+     "rank": 16
+    },
+    "swing": {
+     "name": "Jeffrey",
+     "money": 1658,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Lawrence",
+     "money": 1773,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Nancy",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2451,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.29,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.29,
+   "winner_skill_gain": 0.022,
+   "winner_skill_start": 0.978,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2634,
+   "winning_margin": 173,
+   "winning_margin_pct": 7.07,
+   "lead_changes": 25,
+   "money_lead_changes": 1,
+   "distinct_money_leaders": 2,
+   "total_lies": 1654,
+   "total_caught": 1117,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 26,
+    "swing": 29,
+    "builder": 45
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Gregory",
+     "money": 1373,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Lisa",
+     "money": 2278,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Nancy",
+     "money": 2451,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Benjamin",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 3,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2327,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.55,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.082,
+   "winner_skill_start": 0.918,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 13,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 47,
+   "winning_margin_pct": 2.01,
+   "lead_changes": 26,
+   "money_lead_changes": 6,
+   "distinct_money_leaders": 4,
+   "total_lies": 1443,
+   "total_caught": 932,
+   "total_flops": 5,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 17,
+    "swing": 40,
+    "builder": 43
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Martha",
+     "money": 1325,
+     "rank": 17
+    },
+    "swing": {
+     "name": "Benjamin",
+     "money": 2327,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Rebecca",
+     "money": 1539,
+     "rank": 8
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "David",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "luck",
+   "winner_money": 2142,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.45,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.3,
+   "winner_skill_gain": 0.19,
+   "winner_skill_start": 0.81,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 22,
+   "winner_days_led_money": 20,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2397,
+   "winning_margin": 128,
+   "winning_margin_pct": 5.98,
+   "lead_changes": 27,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 2,
+   "total_lies": 1718,
+   "total_caught": 1138,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 25,
+    "swing": 39,
+    "builder": 36
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Frank",
+     "money": 1094,
+     "rank": 31
+    },
+    "swing": {
+     "name": "David",
+     "money": 2142,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Kenneth",
+     "money": 1852,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 0,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2395,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 3.0,
+   "town_avg_learn_per_day": 1.38,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.25,
+   "winner_skill_gain": 0.067,
+   "winner_skill_start": 0.933,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 28,
+   "winner_days_led_money": 27,
+   "rule_sequence": [
+    "leader",
+    "casino",
+    "tax",
+    "casino"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 3953,
+   "winning_margin": 13,
+   "winning_margin_pct": 0.56,
+   "lead_changes": 25,
+   "money_lead_changes": 4,
+   "distinct_money_leaders": 3,
+   "total_lies": 1710,
+   "total_caught": 1135,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 33,
+    "builder": 44
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Donald",
+     "money": 1096,
+     "rank": 25
+    },
+    "swing": {
+     "name": "Janet",
+     "money": 2395,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Matthew",
+     "money": 1564,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Dennis",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1901,
+   "winner_rep": 1.0,
+   "winner_lies_told": 2,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.54,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.27,
+   "winner_skill_gain": 0.19,
+   "winner_skill_start": 0.81,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 28,
+   "rule_sequence": [
+    "leader",
+    "tax",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 2412,
+   "winning_margin": 29,
+   "winning_margin_pct": 1.52,
+   "lead_changes": 22,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1681,
+   "total_caught": 1121,
+   "total_flops": 6,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 39,
+    "builder": 38
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Olivia",
+     "money": 1273,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Victoria",
+     "money": 1810,
+     "rank": 3
+    },
+    "builder": {
+     "name": "Dennis",
+     "money": 1901,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Janet",
+   "winner_strategy": "scholar",
+   "winner_stance": "swing",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "tax",
+    "market",
+    "leader",
+    "leader"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2091,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 2.0,
+   "town_avg_learn_per_day": 1.45,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.24,
+   "winner_skill_gain": 0.116,
+   "winner_skill_start": 0.884,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 25,
+   "winner_days_led_money": 22,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 47,
+   "winning_margin_pct": 2.23,
+   "lead_changes": 21,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1645,
+   "total_caught": 1102,
+   "total_flops": 7,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 23,
+    "swing": 36,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Paul",
+     "money": 1569,
+     "rank": 9
+    },
+    "swing": {
+     "name": "Janet",
+     "money": 2091,
+     "rank": 1
+    },
+    "builder": {
+     "name": "Larry",
+     "money": 2045,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "Janet",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 4,
+   "winner_strongest_trait": "grit",
+   "winner_money": 2241,
+   "winner_rep": 1.0,
+   "winner_lies_told": 1,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.76,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.21,
+   "winner_skill_gain": 0.585,
+   "winner_skill_start": 0.415,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 20,
+   "winner_days_led_money": 4,
+   "rule_sequence": [
+    "school",
+    "market",
+    "market",
+    "market"
+   ],
+   "rule_changes": 1,
+   "distinct_rules": 2,
+   "total_tax_moved": 0,
+   "winning_margin": 16,
+   "winning_margin_pct": 0.73,
+   "lead_changes": 26,
+   "money_lead_changes": 8,
+   "distinct_money_leaders": 5,
+   "total_lies": 1410,
+   "total_caught": 952,
+   "total_flops": 2,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 17,
+    "swing": 42,
+    "builder": 41
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Joyce",
+     "money": 1451,
+     "rank": 18
+    },
+    "swing": {
+     "name": "Emily",
+     "money": 2225,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Janet",
+     "money": 2241,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Catherine",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2410,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.59,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.22,
+   "winner_skill_gain": 0.265,
+   "winner_skill_start": 0.735,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 21,
+   "winner_days_led_money": 24,
+   "rule_sequence": [
+    "leader",
+    "market",
+    "market",
+    "casino"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 142,
+   "winning_margin_pct": 5.91,
+   "lead_changes": 24,
+   "money_lead_changes": 2,
+   "distinct_money_leaders": 3,
+   "total_lies": 1466,
+   "total_caught": 930,
+   "total_flops": 12,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 19,
+    "swing": 35,
+    "builder": 46
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Ryan",
+     "money": 1495,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Richard",
+     "money": 2268,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Catherine",
+     "money": 2410,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Joshua",
+   "winner_strategy": "gambler",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 1,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1490,
+   "winner_rep": 1.0,
+   "winner_lies_told": 0,
+   "winner_learn_per_day": 1.0,
+   "town_avg_learn_per_day": 1.49,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.28,
+   "winner_skill_gain": 0.258,
+   "winner_skill_start": 0.742,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 17,
+   "winner_days_led_money": 6,
+   "rule_sequence": [
+    "school",
+    "tax",
+    "market",
+    "tax"
+   ],
+   "rule_changes": 3,
+   "distinct_rules": 3,
+   "total_tax_moved": 8552,
+   "winning_margin": 31,
+   "winning_margin_pct": 2.1,
+   "lead_changes": 27,
+   "money_lead_changes": 5,
+   "distinct_money_leaders": 4,
+   "total_lies": 1641,
+   "total_caught": 1045,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 33,
+    "builder": 45
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Jerry",
+     "money": 1111,
+     "rank": 13
+    },
+    "swing": {
+     "name": "Jack",
+     "money": 1459,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Joshua",
+     "money": 1490,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "Karen",
+   "winner_strategy": "grinder",
+   "winner_stance": "builder",
+   "winner_campaign_hours": 0,
+   "winner_votes": [
+    "market",
+    "market",
+    "market",
+    "market"
+   ],
+   "winner_rule_wins": 2,
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2145,
+   "winner_rep": 1.0,
+   "winner_lies_told": 3,
+   "winner_learn_per_day": 4.0,
+   "town_avg_learn_per_day": 1.47,
+   "winner_waste_per_day": 0.0,
+   "town_avg_waste_per_day": 0.21,
+   "winner_skill_gain": 0.276,
+   "winner_skill_start": 0.724,
+   "winner_skill_end": 1.0,
+   "winner_followers_peak": 23,
+   "winner_days_led_money": 14,
+   "rule_sequence": [
+    "school",
+    "casino",
+    "market",
+    "market"
+   ],
+   "rule_changes": 2,
+   "distinct_rules": 3,
+   "total_tax_moved": 0,
+   "winning_margin": 82,
+   "winning_margin_pct": 3.83,
+   "lead_changes": 29,
+   "money_lead_changes": 7,
+   "distinct_money_leaders": 2,
+   "total_lies": 1674,
+   "total_caught": 1080,
+   "total_flops": 3,
+   "total_bankrupt": 0,
+   "total_deaths": 0,
+   "total_out": 0,
+   "stance_counts": {
+    "campaigner": 22,
+    "swing": 32,
+    "builder": 46
+   },
+   "best_by_stance": {
+    "campaigner": {
+     "name": "Richard",
+     "money": 1279,
+     "rank": 23
+    },
+    "swing": {
+     "name": "George",
+     "money": 2063,
+     "rank": 2
+    },
+    "builder": {
+     "name": "Karen",
+     "money": 2145,
+     "rank": 1
+    }
+   }
+  }
+ ]
+}
