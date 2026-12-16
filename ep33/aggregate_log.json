@@ -1,0 +1,58 @@
+{
+ "seeds": [
+  1000,
+  1099
+ ],
+ "n_runs": 100,
+ "featured_seed_excluded": 397,
+ "wins_by_strongest_trait": {
+  "skill": 3,
+  "grit": 78,
+  "risk": 6,
+  "honesty": 6,
+  "luck": 7
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 15,
+  "schemer": 30,
+  "grinder": 55,
+  "scholar": 0,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_stance": {
+  "trainer": 30,
+  "farmer": 16,
+  "hermit": 19,
+  "saboteur": 35
+ },
+ "stance_head_to_head": {
+  "median_best_finisher_money": {
+   "trainer": 1171,
+   "farmer": 1124,
+   "hermit": 1154,
+   "saboteur": 1195
+  },
+  "median_best_finisher_rank": {
+   "trainer": 3.0,
+   "farmer": 4.0,
+   "hermit": 3.0,
+   "saboteur": 2.0
+  }
+ },
+ "median_winning_margin": 44,
+ "median_winning_margin_pct": 3.6,
+ "median_winner_money": 1250,
+ "median_final_money": 682,
+ "body_swap": {
+  "median_mean_body_skill_end": 0.693,
+  "median_mean_face_rep_end": 0.103,
+  "median_total_training": 32.165,
+  "median_total_damage": 13.12,
+  "median_winner_bodies_worn": 26.0,
+  "median_winner_own_body_days": 0.0,
+  "median_money_lead_changes": 8.0,
+  "median_lies": 1947.0,
+  "median_lies_caught": 1313.0
+ }
+}
