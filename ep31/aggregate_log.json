@@ -1,0 +1,4362 @@
+{
+ "n_runs": 100,
+ "seeds": [
+  1000,
+  1099
+ ],
+ "model": "sim.py run(seed), identical parameters; featured seed 348 excluded",
+ "grouping_method": "winner classified by strongest START trait (ties: skill, grit, risk, honesty, luck)",
+ "wins_by_strongest_trait": {
+  "skill": 27,
+  "grit": 45,
+  "risk": 0,
+  "honesty": 24,
+  "luck": 4
+ },
+ "wins_by_strategy_raw": {
+  "gambler": 8,
+  "schemer": 0,
+  "grinder": 89,
+  "scholar": 3,
+  "trader": 0,
+  "worker": 0
+ },
+ "wins_by_stance": {
+  "adapter": 51,
+  "specialist": 1,
+  "gamer": 6,
+  "steady": 42
+ },
+ "stance_head_to_head": {
+  "best_finisher_won_town_runs": {
+   "adapter": 51,
+   "specialist": 1,
+   "gamer": 6,
+   "steady": 42
+  },
+  "median_best_finisher_money": {
+   "adapter": 2187,
+   "specialist": 1736,
+   "gamer": 1574,
+   "steady": 2206
+  },
+  "median_best_finisher_rank": {
+   "adapter": 1.0,
+   "specialist": 8.0,
+   "gamer": 11.0,
+   "steady": 2.0
+  }
+ },
+ "median_rule_totals": {
+  "borrowed": 12670,
+  "wiped": 15582,
+  "expired": 3491,
+  "given": 7195
+ },
+ "median_winner_given": 108,
+ "median_winner_expired": 0,
+ "median_winning_margin": 121,
+ "median_winning_margin_pct": 5.2,
+ "runs": [
+  {
+   "seed": 1000,
+   "winner": "Betty",
+   "winner_stance": "adapter",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2483,
+   "winning_margin": 187,
+   "rule_totals": {
+    "borrowed": 12440,
+    "wiped": 15300,
+    "expired": 3900,
+    "given": 7213
+   },
+   "stance_counts": {
+    "adapter": 26,
+    "specialist": 20,
+    "gamer": 38,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Betty",
+     "money": 2483,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Elizabeth",
+     "money": 1731,
+     "rank": 12
+    },
+    "gamer": {
+     "name": "Aaron",
+     "money": 1548,
+     "rank": 17
+    },
+    "steady": {
+     "name": "George",
+     "money": 2074,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1001,
+   "winner": "Mark",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2322,
+   "winning_margin": 248,
+   "rule_totals": {
+    "borrowed": 13600,
+    "wiped": 16726,
+    "expired": 3089,
+    "given": 7832
+   },
+   "stance_counts": {
+    "adapter": 24,
+    "specialist": 12,
+    "gamer": 43,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Ann",
+     "money": 1821,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Jerry",
+     "money": 1706,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Aaron",
+     "money": 1576,
+     "rank": 15
+    },
+    "steady": {
+     "name": "Mark",
+     "money": 2322,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1002,
+   "winner": "Ronald",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2060,
+   "winning_margin": 29,
+   "rule_totals": {
+    "borrowed": 12920,
+    "wiped": 15890,
+    "expired": 3999,
+    "given": 7505
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 16,
+    "gamer": 38,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Ronald",
+     "money": 2060,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Kathryn",
+     "money": 1893,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Charles",
+     "money": 1457,
+     "rank": 20
+    },
+    "steady": {
+     "name": "Jennifer",
+     "money": 1936,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1003,
+   "winner": "Jennifer",
+   "winner_stance": "adapter",
+   "winner_strategy": "scholar",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2029,
+   "winning_margin": 82,
+   "rule_totals": {
+    "borrowed": 12980,
+    "wiped": 15964,
+    "expired": 3728,
+    "given": 7423
+   },
+   "stance_counts": {
+    "adapter": 32,
+    "specialist": 17,
+    "gamer": 38,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jennifer",
+     "money": 2029,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Charles",
+     "money": 1713,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Patrick",
+     "money": 1441,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Daniel",
+     "money": 1947,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1004,
+   "winner": "Nancy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2376,
+   "winning_margin": 77,
+   "rule_totals": {
+    "borrowed": 12700,
+    "wiped": 15619,
+    "expired": 2975,
+    "given": 7647
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 12,
+    "gamer": 34,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Nancy",
+     "money": 2376,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Martha",
+     "money": 1768,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Jerry",
+     "money": 1647,
+     "rank": 15
+    },
+    "steady": {
+     "name": "Betty",
+     "money": 2300,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1005,
+   "winner": "Sandra",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2350,
+   "winning_margin": 92,
+   "rule_totals": {
+    "borrowed": 13160,
+    "wiped": 16185,
+    "expired": 3171,
+    "given": 7461
+   },
+   "stance_counts": {
+    "adapter": 31,
+    "specialist": 13,
+    "gamer": 38,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Julie",
+     "money": 1891,
+     "rank": 5
+    },
+    "specialist": {
+     "name": "Christine",
+     "money": 1842,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Kathryn",
+     "money": 1381,
+     "rank": 19
+    },
+    "steady": {
+     "name": "Sandra",
+     "money": 2350,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1006,
+   "winner": "Dorothy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2424,
+   "winning_margin": 164,
+   "rule_totals": {
+    "borrowed": 12640,
+    "wiped": 15546,
+    "expired": 3317,
+    "given": 6964
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 16,
+    "gamer": 37,
+    "steady": 19
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Dorothy",
+     "money": 2424,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Samuel",
+     "money": 1744,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Deborah",
+     "money": 1699,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Matthew",
+     "money": 2260,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1007,
+   "winner": "Ryan",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2490,
+   "winning_margin": 28,
+   "rule_totals": {
+    "borrowed": 11500,
+    "wiped": 14144,
+    "expired": 6662,
+    "given": 5823
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 26,
+    "gamer": 34,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Teresa",
+     "money": 2462,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Raymond",
+     "money": 1777,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Ashley",
+     "money": 1637,
+     "rank": 13
+    },
+    "steady": {
+     "name": "Ryan",
+     "money": 2490,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1008,
+   "winner": "Tyler",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2332,
+   "winning_margin": 169,
+   "rule_totals": {
+    "borrowed": 13340,
+    "wiped": 16407,
+    "expired": 2717,
+    "given": 7583
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 17,
+    "gamer": 41,
+    "steady": 12
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Lisa",
+     "money": 2163,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Eric",
+     "money": 1775,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Jacob",
+     "money": 1684,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Tyler",
+     "money": 2332,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1009,
+   "winner": "Raymond",
+   "winner_stance": "specialist",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2388,
+   "winning_margin": 195,
+   "rule_totals": {
+    "borrowed": 12160,
+    "wiped": 14955,
+    "expired": 4091,
+    "given": 6848
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 17,
+    "gamer": 34,
+    "steady": 20
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Scott",
+     "money": 2192,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Raymond",
+     "money": 2388,
+     "rank": 1
+    },
+    "gamer": {
+     "name": "Janice",
+     "money": 1363,
+     "rank": 18
+    },
+    "steady": {
+     "name": "Tyler",
+     "money": 2088,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1010,
+   "winner": "Jennifer",
+   "winner_stance": "gamer",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2376,
+   "winning_margin": 172,
+   "rule_totals": {
+    "borrowed": 13740,
+    "wiped": 16898,
+    "expired": 3518,
+    "given": 7628
+   },
+   "stance_counts": {
+    "adapter": 25,
+    "specialist": 16,
+    "gamer": 45,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Larry",
+     "money": 2060,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Nicholas",
+     "money": 1835,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Jennifer",
+     "money": 2376,
+     "rank": 1
+    },
+    "steady": {
+     "name": "Raymond",
+     "money": 2204,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1011,
+   "winner": "Brandon",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2237,
+   "winning_margin": 81,
+   "rule_totals": {
+    "borrowed": 12780,
+    "wiped": 15718,
+    "expired": 3545,
+    "given": 6857
+   },
+   "stance_counts": {
+    "adapter": 24,
+    "specialist": 23,
+    "gamer": 42,
+    "steady": 11
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Brandon",
+     "money": 2237,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Emily",
+     "money": 1585,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Cheryl",
+     "money": 1451,
+     "rank": 14
+    },
+    "steady": {
+     "name": "Jack",
+     "money": 2156,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1012,
+   "winner": "Richard",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2210,
+   "winning_margin": 175,
+   "rule_totals": {
+    "borrowed": 12500,
+    "wiped": 15373,
+    "expired": 5530,
+    "given": 6506
+   },
+   "stance_counts": {
+    "adapter": 20,
+    "specialist": 21,
+    "gamer": 41,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "John",
+     "money": 1878,
+     "rank": 5
+    },
+    "specialist": {
+     "name": "Amanda",
+     "money": 1868,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Jennifer",
+     "money": 1879,
+     "rank": 4
+    },
+    "steady": {
+     "name": "Richard",
+     "money": 2210,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1013,
+   "winner": "Nancy",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 1936,
+   "winning_margin": 92,
+   "rule_totals": {
+    "borrowed": 12980,
+    "wiped": 15964,
+    "expired": 3101,
+    "given": 7186
+   },
+   "stance_counts": {
+    "adapter": 21,
+    "specialist": 14,
+    "gamer": 41,
+    "steady": 24
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Frank",
+     "money": 1732,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Kelly",
+     "money": 1844,
+     "rank": 2
+    },
+    "gamer": {
+     "name": "Sarah",
+     "money": 1600,
+     "rank": 9
+    },
+    "steady": {
+     "name": "Nancy",
+     "money": 1936,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1014,
+   "winner": "Benjamin",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2391,
+   "winning_margin": 371,
+   "rule_totals": {
+    "borrowed": 13360,
+    "wiped": 16431,
+    "expired": 2660,
+    "given": 7007
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 14,
+    "gamer": 40,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Ashley",
+     "money": 2020,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Gregory",
+     "money": 1591,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Betty",
+     "money": 1719,
+     "rank": 6
+    },
+    "steady": {
+     "name": "Benjamin",
+     "money": 2391,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1015,
+   "winner": "Frank",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2425,
+   "winning_margin": 392,
+   "rule_totals": {
+    "borrowed": 14000,
+    "wiped": 17218,
+    "expired": 2853,
+    "given": 7754
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 14,
+    "gamer": 44,
+    "steady": 12
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Frank",
+     "money": 2425,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Dennis",
+     "money": 1675,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Olivia",
+     "money": 1816,
+     "rank": 3
+    },
+    "steady": {
+     "name": "John",
+     "money": 2033,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1016,
+   "winner": "Karen",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2347,
+   "winning_margin": 242,
+   "rule_totals": {
+    "borrowed": 13100,
+    "wiped": 16111,
+    "expired": 3474,
+    "given": 7051
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 16,
+    "gamer": 38,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Karen",
+     "money": 2347,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Rebecca",
+     "money": 1665,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Edward",
+     "money": 1149,
+     "rank": 24
+    },
+    "steady": {
+     "name": "Ann",
+     "money": 1962,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1017,
+   "winner": "Mark",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2317,
+   "winning_margin": 88,
+   "rule_totals": {
+    "borrowed": 14260,
+    "wiped": 17538,
+    "expired": 2512,
+    "given": 8252
+   },
+   "stance_counts": {
+    "adapter": 31,
+    "specialist": 8,
+    "gamer": 43,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Alexander",
+     "money": 1894,
+     "rank": 5
+    },
+    "specialist": {
+     "name": "Jack",
+     "money": 1754,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Anthony",
+     "money": 1546,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Mark",
+     "money": 2317,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1018,
+   "winner": "Ann",
+   "winner_stance": "steady",
+   "winner_strategy": "scholar",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2102,
+   "winning_margin": 90,
+   "rule_totals": {
+    "borrowed": 12800,
+    "wiped": 15742,
+    "expired": 3872,
+    "given": 6982
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 17,
+    "gamer": 38,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Joshua",
+     "money": 1886,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Betty",
+     "money": 1780,
+     "rank": 4
+    },
+    "gamer": {
+     "name": "Rachel",
+     "money": 1342,
+     "rank": 22
+    },
+    "steady": {
+     "name": "Ann",
+     "money": 2102,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1019,
+   "winner": "Karen",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2146,
+   "winning_margin": 31,
+   "rule_totals": {
+    "borrowed": 13540,
+    "wiped": 16652,
+    "expired": 3521,
+    "given": 7408
+   },
+   "stance_counts": {
+    "adapter": 21,
+    "specialist": 18,
+    "gamer": 46,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Rebecca",
+     "money": 2082,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Dorothy",
+     "money": 1603,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Benjamin",
+     "money": 1566,
+     "rank": 12
+    },
+    "steady": {
+     "name": "Karen",
+     "money": 2146,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1020,
+   "winner": "Jerry",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2317,
+   "winning_margin": 142,
+   "rule_totals": {
+    "borrowed": 13360,
+    "wiped": 16431,
+    "expired": 3884,
+    "given": 6948
+   },
+   "stance_counts": {
+    "adapter": 20,
+    "specialist": 20,
+    "gamer": 46,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Debra",
+     "money": 2175,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Joshua",
+     "money": 1774,
+     "rank": 4
+    },
+    "gamer": {
+     "name": "Catherine",
+     "money": 1401,
+     "rank": 19
+    },
+    "steady": {
+     "name": "Jerry",
+     "money": 2317,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1021,
+   "winner": "Timothy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2469,
+   "winning_margin": 140,
+   "rule_totals": {
+    "borrowed": 12160,
+    "wiped": 14955,
+    "expired": 4865,
+    "given": 6527
+   },
+   "stance_counts": {
+    "adapter": 19,
+    "specialist": 23,
+    "gamer": 40,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Timothy",
+     "money": 2469,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Alexander",
+     "money": 1668,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Kimberly",
+     "money": 1458,
+     "rank": 17
+    },
+    "steady": {
+     "name": "Nancy",
+     "money": 2330,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1022,
+   "winner": "Andrew",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2489,
+   "winning_margin": 30,
+   "rule_totals": {
+    "borrowed": 13560,
+    "wiped": 16677,
+    "expired": 3258,
+    "given": 7147
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 17,
+    "gamer": 45,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Andrew",
+     "money": 2489,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Nancy",
+     "money": 1640,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Joseph",
+     "money": 1989,
+     "rank": 5
+    },
+    "steady": {
+     "name": "Donald",
+     "money": 2015,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1023,
+   "winner": "Rebecca",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2494,
+   "winning_margin": 129,
+   "rule_totals": {
+    "borrowed": 14940,
+    "wiped": 18374,
+    "expired": 2990,
+    "given": 7936
+   },
+   "stance_counts": {
+    "adapter": 25,
+    "specialist": 12,
+    "gamer": 51,
+    "steady": 12
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Rebecca",
+     "money": 2494,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Andrew",
+     "money": 1614,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Jerry",
+     "money": 1482,
+     "rank": 14
+    },
+    "steady": {
+     "name": "Larry",
+     "money": 2365,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1024,
+   "winner": "Stephen",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2347,
+   "winning_margin": 179,
+   "rule_totals": {
+    "borrowed": 11740,
+    "wiped": 14439,
+    "expired": 4554,
+    "given": 6745
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 24,
+    "gamer": 34,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Brian",
+     "money": 2168,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Steven",
+     "money": 1790,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Lawrence",
+     "money": 1619,
+     "rank": 12
+    },
+    "steady": {
+     "name": "Stephen",
+     "money": 2347,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1025,
+   "winner": "Nancy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2114,
+   "winning_margin": 58,
+   "rule_totals": {
+    "borrowed": 13500,
+    "wiped": 16603,
+    "expired": 3092,
+    "given": 6661
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 16,
+    "gamer": 42,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Nancy",
+     "money": 2114,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Brandon",
+     "money": 1589,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Rebecca",
+     "money": 1575,
+     "rank": 11
+    },
+    "steady": {
+     "name": "Justin",
+     "money": 2052,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1026,
+   "winner": "Kimberly",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2453,
+   "winning_margin": 136,
+   "rule_totals": {
+    "borrowed": 11920,
+    "wiped": 14660,
+    "expired": 4603,
+    "given": 6598
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 22,
+    "gamer": 34,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kimberly",
+     "money": 2453,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Charles",
+     "money": 1817,
+     "rank": 5
+    },
+    "gamer": {
+     "name": "Kenneth",
+     "money": 1620,
+     "rank": 11
+    },
+    "steady": {
+     "name": "Ashley",
+     "money": 2317,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1027,
+   "winner": "Matthew",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2447,
+   "winning_margin": 292,
+   "rule_totals": {
+    "borrowed": 11920,
+    "wiped": 14660,
+    "expired": 3402,
+    "given": 6618
+   },
+   "stance_counts": {
+    "adapter": 32,
+    "specialist": 16,
+    "gamer": 31,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kimberly",
+     "money": 1996,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "David",
+     "money": 1864,
+     "rank": 5
+    },
+    "gamer": {
+     "name": "Barbara",
+     "money": 1504,
+     "rank": 13
+    },
+    "steady": {
+     "name": "Matthew",
+     "money": 2447,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1028,
+   "winner": "Olivia",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2370,
+   "winning_margin": 165,
+   "rule_totals": {
+    "borrowed": 11880,
+    "wiped": 14611,
+    "expired": 4508,
+    "given": 5858
+   },
+   "stance_counts": {
+    "adapter": 25,
+    "specialist": 23,
+    "gamer": 36,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Olivia",
+     "money": 2370,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Linda",
+     "money": 1954,
+     "rank": 5
+    },
+    "gamer": {
+     "name": "Stephen",
+     "money": 1888,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Richard",
+     "money": 2205,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1029,
+   "winner": "Kimberly",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2335,
+   "winning_margin": 237,
+   "rule_totals": {
+    "borrowed": 13860,
+    "wiped": 17046,
+    "expired": 2876,
+    "given": 7266
+   },
+   "stance_counts": {
+    "adapter": 24,
+    "specialist": 13,
+    "gamer": 45,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Paul",
+     "money": 2003,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Joseph",
+     "money": 1688,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Linda",
+     "money": 1755,
+     "rank": 8
+    },
+    "steady": {
+     "name": "Kimberly",
+     "money": 2335,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1030,
+   "winner": "Mary",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2613,
+   "winning_margin": 266,
+   "rule_totals": {
+    "borrowed": 14320,
+    "wiped": 17612,
+    "expired": 2565,
+    "given": 8258
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 11,
+    "gamer": 46,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Mary",
+     "money": 2613,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Emily",
+     "money": 1406,
+     "rank": 19
+    },
+    "gamer": {
+     "name": "Joyce",
+     "money": 1544,
+     "rank": 13
+    },
+    "steady": {
+     "name": "Julie",
+     "money": 2347,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1031,
+   "winner": "Teresa",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2289,
+   "winning_margin": 69,
+   "rule_totals": {
+    "borrowed": 12060,
+    "wiped": 14832,
+    "expired": 4008,
+    "given": 7349
+   },
+   "stance_counts": {
+    "adapter": 31,
+    "specialist": 18,
+    "gamer": 33,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Teresa",
+     "money": 2289,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Lisa",
+     "money": 1783,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Andrew",
+     "money": 2221,
+     "rank": 2
+    },
+    "steady": {
+     "name": "Justin",
+     "money": 2174,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1032,
+   "winner": "Nicholas",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2105,
+   "winning_margin": 275,
+   "rule_totals": {
+    "borrowed": 12620,
+    "wiped": 15521,
+    "expired": 3860,
+    "given": 7287
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 16,
+    "gamer": 35,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Heather",
+     "money": 1721,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Ronald",
+     "money": 1830,
+     "rank": 2
+    },
+    "gamer": {
+     "name": "Timothy",
+     "money": 1522,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Nicholas",
+     "money": 2105,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1033,
+   "winner": "Victoria",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2066,
+   "winning_margin": 205,
+   "rule_totals": {
+    "borrowed": 12260,
+    "wiped": 15078,
+    "expired": 3068,
+    "given": 7124
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 17,
+    "gamer": 35,
+    "steady": 20
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kenneth",
+     "money": 1856,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Joyce",
+     "money": 1861,
+     "rank": 2
+    },
+    "gamer": {
+     "name": "Steven",
+     "money": 1626,
+     "rank": 8
+    },
+    "steady": {
+     "name": "Victoria",
+     "money": 2066,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1034,
+   "winner": "Victoria",
+   "winner_stance": "gamer",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2359,
+   "winning_margin": 84,
+   "rule_totals": {
+    "borrowed": 12560,
+    "wiped": 15447,
+    "expired": 5596,
+    "given": 6811
+   },
+   "stance_counts": {
+    "adapter": 24,
+    "specialist": 24,
+    "gamer": 41,
+    "steady": 11
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kimberly",
+     "money": 2275,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Mary",
+     "money": 1747,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Victoria",
+     "money": 2359,
+     "rank": 1
+    },
+    "steady": {
+     "name": "Scott",
+     "money": 1937,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1035,
+   "winner": "George",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2320,
+   "winning_margin": 209,
+   "rule_totals": {
+    "borrowed": 12600,
+    "wiped": 15496,
+    "expired": 3188,
+    "given": 6799
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 17,
+    "gamer": 39,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "George",
+     "money": 2320,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Kathryn",
+     "money": 1792,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Steven",
+     "money": 1776,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Ronald",
+     "money": 2111,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1036,
+   "winner": "Michael",
+   "winner_stance": "gamer",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2462,
+   "winning_margin": 218,
+   "rule_totals": {
+    "borrowed": 11500,
+    "wiped": 14144,
+    "expired": 4464,
+    "given": 6582
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 21,
+    "gamer": 31,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Margaret",
+     "money": 2244,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Eric",
+     "money": 1666,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Michael",
+     "money": 2462,
+     "rank": 1
+    },
+    "steady": {
+     "name": "Raymond",
+     "money": 2197,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1037,
+   "winner": "Timothy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2240,
+   "winning_margin": 231,
+   "rule_totals": {
+    "borrowed": 11160,
+    "wiped": 13725,
+    "expired": 4471,
+    "given": 6621
+   },
+   "stance_counts": {
+    "adapter": 26,
+    "specialist": 20,
+    "gamer": 30,
+    "steady": 24
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Timothy",
+     "money": 2240,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Patricia",
+     "money": 1668,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Jacqueline",
+     "money": 1517,
+     "rank": 18
+    },
+    "steady": {
+     "name": "Robert",
+     "money": 1977,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1038,
+   "winner": "Stephen",
+   "winner_stance": "adapter",
+   "winner_strategy": "scholar",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2128,
+   "winning_margin": 111,
+   "rule_totals": {
+    "borrowed": 11960,
+    "wiped": 14709,
+    "expired": 3639,
+    "given": 6948
+   },
+   "stance_counts": {
+    "adapter": 26,
+    "specialist": 20,
+    "gamer": 35,
+    "steady": 19
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Stephen",
+     "money": 2128,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Gary",
+     "money": 1629,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Kathryn",
+     "money": 2017,
+     "rank": 2
+    },
+    "steady": {
+     "name": "Anthony",
+     "money": 1924,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1039,
+   "winner": "Charles",
+   "winner_stance": "gamer",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2644,
+   "winning_margin": 279,
+   "rule_totals": {
+    "borrowed": 12740,
+    "wiped": 15669,
+    "expired": 6874,
+    "given": 6386
+   },
+   "stance_counts": {
+    "adapter": 19,
+    "specialist": 24,
+    "gamer": 44,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Elizabeth",
+     "money": 1990,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Timothy",
+     "money": 1821,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Charles",
+     "money": 2644,
+     "rank": 1
+    },
+    "steady": {
+     "name": "Joyce",
+     "money": 2364,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1040,
+   "winner": "Joyce",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2026,
+   "winning_margin": 11,
+   "rule_totals": {
+    "borrowed": 12620,
+    "wiped": 15521,
+    "expired": 3810,
+    "given": 7250
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 16,
+    "gamer": 35,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Robert",
+     "money": 2015,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Michael",
+     "money": 1874,
+     "rank": 3
+    },
+    "gamer": {
+     "name": "Jessica",
+     "money": 1548,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Joyce",
+     "money": 2026,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1041,
+   "winner": "Jerry",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2259,
+   "winning_margin": 24,
+   "rule_totals": {
+    "borrowed": 11200,
+    "wiped": 13775,
+    "expired": 4436,
+    "given": 6527
+   },
+   "stance_counts": {
+    "adapter": 26,
+    "specialist": 22,
+    "gamer": 31,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Thomas",
+     "money": 1766,
+     "rank": 7
+    },
+    "specialist": {
+     "name": "John",
+     "money": 1608,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Anthony",
+     "money": 2061,
+     "rank": 3
+    },
+    "steady": {
+     "name": "Jerry",
+     "money": 2259,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1042,
+   "winner": "John",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2301,
+   "winning_margin": 49,
+   "rule_totals": {
+    "borrowed": 12640,
+    "wiped": 15546,
+    "expired": 3669,
+    "given": 7510
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 15,
+    "gamer": 37,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Scott",
+     "money": 1754,
+     "rank": 7
+    },
+    "specialist": {
+     "name": "Joseph",
+     "money": 1640,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Donald",
+     "money": 1555,
+     "rank": 15
+    },
+    "steady": {
+     "name": "John",
+     "money": 2301,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1043,
+   "winner": "Jennifer",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2498,
+   "winning_margin": 378,
+   "rule_totals": {
+    "borrowed": 12480,
+    "wiped": 15349,
+    "expired": 3272,
+    "given": 7386
+   },
+   "stance_counts": {
+    "adapter": 38,
+    "specialist": 18,
+    "gamer": 33,
+    "steady": 11
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jennifer",
+     "money": 2498,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Dorothy",
+     "money": 1554,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Patrick",
+     "money": 1280,
+     "rank": 20
+    },
+    "steady": {
+     "name": "Sarah",
+     "money": 1700,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1044,
+   "winner": "Dorothy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2210,
+   "winning_margin": 124,
+   "rule_totals": {
+    "borrowed": 14200,
+    "wiped": 17464,
+    "expired": 3223,
+    "given": 7191
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 13,
+    "gamer": 46,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Dorothy",
+     "money": 2210,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Frank",
+     "money": 1690,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Mary",
+     "money": 2021,
+     "rank": 4
+    },
+    "steady": {
+     "name": "Joseph",
+     "money": 2058,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1045,
+   "winner": "William",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2507,
+   "winning_margin": 6,
+   "rule_totals": {
+    "borrowed": 14220,
+    "wiped": 17489,
+    "expired": 3175,
+    "given": 8000
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 14,
+    "gamer": 48,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "William",
+     "money": 2507,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Ashley",
+     "money": 1696,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Samuel",
+     "money": 1526,
+     "rank": 12
+    },
+    "steady": {
+     "name": "Rebecca",
+     "money": 1992,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1046,
+   "winner": "Jennifer",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2445,
+   "winning_margin": 117,
+   "rule_totals": {
+    "borrowed": 10620,
+    "wiped": 13061,
+    "expired": 5771,
+    "given": 6148
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 26,
+    "gamer": 30,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jennifer",
+     "money": 2445,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Linda",
+     "money": 1647,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Mary",
+     "money": 1334,
+     "rank": 28
+    },
+    "steady": {
+     "name": "Lawrence",
+     "money": 2329,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1047,
+   "winner": "Rebecca",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2330,
+   "winning_margin": 56,
+   "rule_totals": {
+    "borrowed": 12640,
+    "wiped": 15546,
+    "expired": 2958,
+    "given": 7025
+   },
+   "stance_counts": {
+    "adapter": 35,
+    "specialist": 15,
+    "gamer": 34,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Rebecca",
+     "money": 2330,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Jack",
+     "money": 1587,
+     "rank": 14
+    },
+    "gamer": {
+     "name": "Elizabeth",
+     "money": 1781,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Teresa",
+     "money": 2274,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1048,
+   "winner": "Jennifer",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2415,
+   "winning_margin": 269,
+   "rule_totals": {
+    "borrowed": 12420,
+    "wiped": 15275,
+    "expired": 3663,
+    "given": 6929
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 16,
+    "gamer": 36,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Dorothy",
+     "money": 1909,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Julie",
+     "money": 1743,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Raymond",
+     "money": 1433,
+     "rank": 17
+    },
+    "steady": {
+     "name": "Jennifer",
+     "money": 2415,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1049,
+   "winner": "Rachel",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2523,
+   "winning_margin": 94,
+   "rule_totals": {
+    "borrowed": 13240,
+    "wiped": 16284,
+    "expired": 3046,
+    "given": 7422
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 15,
+    "gamer": 40,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Rachel",
+     "money": 2523,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Mary",
+     "money": 1631,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Dorothy",
+     "money": 2029,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Cheryl",
+     "money": 2429,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1050,
+   "winner": "Linda",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2292,
+   "winning_margin": 118,
+   "rule_totals": {
+    "borrowed": 14040,
+    "wiped": 17267,
+    "expired": 1946,
+    "given": 7413
+   },
+   "stance_counts": {
+    "adapter": 34,
+    "specialist": 12,
+    "gamer": 42,
+    "steady": 12
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Linda",
+     "money": 2292,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Teresa",
+     "money": 1648,
+     "rank": 12
+    },
+    "gamer": {
+     "name": "Jennifer",
+     "money": 1713,
+     "rank": 9
+    },
+    "steady": {
+     "name": "Matthew",
+     "money": 1967,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1051,
+   "winner": "Aaron",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2383,
+   "winning_margin": 144,
+   "rule_totals": {
+    "borrowed": 12660,
+    "wiped": 15570,
+    "expired": 2928,
+    "given": 7342
+   },
+   "stance_counts": {
+    "adapter": 36,
+    "specialist": 13,
+    "gamer": 33,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Susan",
+     "money": 2239,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Janice",
+     "money": 1742,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Patrick",
+     "money": 1974,
+     "rank": 5
+    },
+    "steady": {
+     "name": "Aaron",
+     "money": 2383,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1052,
+   "winner": "Sarah",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2062,
+   "winning_margin": 17,
+   "rule_totals": {
+    "borrowed": 11220,
+    "wiped": 13799,
+    "expired": 4324,
+    "given": 6948
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 18,
+    "gamer": 27,
+    "steady": 22
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Sarah",
+     "money": 2062,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Gary",
+     "money": 1710,
+     "rank": 12
+    },
+    "gamer": {
+     "name": "Susan",
+     "money": 1840,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Lawrence",
+     "money": 2044,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1053,
+   "winner": "Jeffrey",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2375,
+   "winning_margin": 239,
+   "rule_totals": {
+    "borrowed": 12680,
+    "wiped": 15595,
+    "expired": 3741,
+    "given": 7316
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 18,
+    "gamer": 38,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Sarah",
+     "money": 2062,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "George",
+     "money": 1565,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Nancy",
+     "money": 1484,
+     "rank": 13
+    },
+    "steady": {
+     "name": "Jeffrey",
+     "money": 2375,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1054,
+   "winner": "Frank",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2305,
+   "winning_margin": 34,
+   "rule_totals": {
+    "borrowed": 12940,
+    "wiped": 15915,
+    "expired": 4013,
+    "given": 7199
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 18,
+    "gamer": 40,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Frank",
+     "money": 2305,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Jonathan",
+     "money": 1768,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Nancy",
+     "money": 1586,
+     "rank": 18
+    },
+    "steady": {
+     "name": "Kelly",
+     "money": 2268,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1055,
+   "winner": "Kenneth",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2532,
+   "winning_margin": 385,
+   "rule_totals": {
+    "borrowed": 11540,
+    "wiped": 14193,
+    "expired": 4566,
+    "given": 7091
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 21,
+    "gamer": 32,
+    "steady": 19
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kenneth",
+     "money": 2532,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Kelly",
+     "money": 1848,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Debra",
+     "money": 1525,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Julie",
+     "money": 2147,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1056,
+   "winner": "Sarah",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2206,
+   "winning_margin": 140,
+   "rule_totals": {
+    "borrowed": 14600,
+    "wiped": 17956,
+    "expired": 3059,
+    "given": 7836
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 13,
+    "gamer": 50,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Mary",
+     "money": 1875,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Jerry",
+     "money": 1492,
+     "rank": 12
+    },
+    "gamer": {
+     "name": "Thomas",
+     "money": 1568,
+     "rank": 9
+    },
+    "steady": {
+     "name": "Sarah",
+     "money": 2206,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1057,
+   "winner": "Justin",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2248,
+   "winning_margin": 31,
+   "rule_totals": {
+    "borrowed": 12660,
+    "wiped": 15570,
+    "expired": 2864,
+    "given": 7093
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 13,
+    "gamer": 36,
+    "steady": 23
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Michael",
+     "money": 1984,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Victoria",
+     "money": 1824,
+     "rank": 5
+    },
+    "gamer": {
+     "name": "Samuel",
+     "money": 1530,
+     "rank": 11
+    },
+    "steady": {
+     "name": "Justin",
+     "money": 2248,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1058,
+   "winner": "Andrew",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2066,
+   "winning_margin": 60,
+   "rule_totals": {
+    "borrowed": 15640,
+    "wiped": 19235,
+    "expired": 1611,
+    "given": 8587
+   },
+   "stance_counts": {
+    "adapter": 34,
+    "specialist": 4,
+    "gamer": 49,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Andrew",
+     "money": 2066,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Patrick",
+     "money": 1715,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Ashley",
+     "money": 1921,
+     "rank": 4
+    },
+    "steady": {
+     "name": "Mark",
+     "money": 1914,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1059,
+   "winner": "Jacob",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2238,
+   "winning_margin": 15,
+   "rule_totals": {
+    "borrowed": 12580,
+    "wiped": 15472,
+    "expired": 5221,
+    "given": 7149
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 20,
+    "gamer": 40,
+    "steady": 17
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Betty",
+     "money": 2223,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "David",
+     "money": 1817,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Brian",
+     "money": 1408,
+     "rank": 27
+    },
+    "steady": {
+     "name": "Jacob",
+     "money": 2238,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1060,
+   "winner": "Gloria",
+   "winner_stance": "steady",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2348,
+   "winning_margin": 83,
+   "rule_totals": {
+    "borrowed": 12960,
+    "wiped": 15939,
+    "expired": 3868,
+    "given": 7433
+   },
+   "stance_counts": {
+    "adapter": 35,
+    "specialist": 15,
+    "gamer": 36,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jacob",
+     "money": 2075,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "William",
+     "money": 1808,
+     "rank": 5
+    },
+    "gamer": {
+     "name": "Timothy",
+     "money": 2265,
+     "rank": 2
+    },
+    "steady": {
+     "name": "Gloria",
+     "money": 2348,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1061,
+   "winner": "Stephen",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2347,
+   "winning_margin": 212,
+   "rule_totals": {
+    "borrowed": 12580,
+    "wiped": 15472,
+    "expired": 2932,
+    "given": 7279
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 12,
+    "gamer": 37,
+    "steady": 28
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Stephen",
+     "money": 2347,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Kelly",
+     "money": 1753,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Janet",
+     "money": 1865,
+     "rank": 4
+    },
+    "steady": {
+     "name": "Maria",
+     "money": 2021,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1062,
+   "winner": "Donald",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2283,
+   "winning_margin": 11,
+   "rule_totals": {
+    "borrowed": 11140,
+    "wiped": 13701,
+    "expired": 4907,
+    "given": 6542
+   },
+   "stance_counts": {
+    "adapter": 31,
+    "specialist": 20,
+    "gamer": 28,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kathryn",
+     "money": 2272,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Jacqueline",
+     "money": 1746,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Tyler",
+     "money": 1827,
+     "rank": 6
+    },
+    "steady": {
+     "name": "Donald",
+     "money": 2283,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1063,
+   "winner": "Sarah",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2393,
+   "winning_margin": 312,
+   "rule_totals": {
+    "borrowed": 12340,
+    "wiped": 15177,
+    "expired": 3817,
+    "given": 6855
+   },
+   "stance_counts": {
+    "adapter": 31,
+    "specialist": 16,
+    "gamer": 34,
+    "steady": 19
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Sarah",
+     "money": 2393,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Samuel",
+     "money": 1798,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Amanda",
+     "money": 1238,
+     "rank": 25
+    },
+    "steady": {
+     "name": "Karen",
+     "money": 2081,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1064,
+   "winner": "Timothy",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2322,
+   "winning_margin": 76,
+   "rule_totals": {
+    "borrowed": 12700,
+    "wiped": 15619,
+    "expired": 3348,
+    "given": 7437
+   },
+   "stance_counts": {
+    "adapter": 26,
+    "specialist": 13,
+    "gamer": 37,
+    "steady": 24
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Patricia",
+     "money": 2245,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Joseph",
+     "money": 1733,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Anthony",
+     "money": 1573,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Timothy",
+     "money": 2322,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1065,
+   "winner": "Kevin",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2515,
+   "winning_margin": 108,
+   "rule_totals": {
+    "borrowed": 13220,
+    "wiped": 16259,
+    "expired": 3508,
+    "given": 7345
+   },
+   "stance_counts": {
+    "adapter": 19,
+    "specialist": 16,
+    "gamer": 44,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Kevin",
+     "money": 2515,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Karen",
+     "money": 1535,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Daniel",
+     "money": 1782,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Stephanie",
+     "money": 2408,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1066,
+   "winner": "Kenneth",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2266,
+   "winning_margin": 94,
+   "rule_totals": {
+    "borrowed": 11560,
+    "wiped": 14217,
+    "expired": 3933,
+    "given": 6239
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 19,
+    "gamer": 31,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Diane",
+     "money": 1981,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Martha",
+     "money": 1511,
+     "rank": 15
+    },
+    "gamer": {
+     "name": "Patrick",
+     "money": 1277,
+     "rank": 20
+    },
+    "steady": {
+     "name": "Kenneth",
+     "money": 2266,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1067,
+   "winner": "Steven",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2208,
+   "winning_margin": 5,
+   "rule_totals": {
+    "borrowed": 13200,
+    "wiped": 16234,
+    "expired": 3077,
+    "given": 6905
+   },
+   "stance_counts": {
+    "adapter": 32,
+    "specialist": 16,
+    "gamer": 39,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Steven",
+     "money": 2208,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Joseph",
+     "money": 1641,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Charles",
+     "money": 1389,
+     "rank": 17
+    },
+    "steady": {
+     "name": "Kenneth",
+     "money": 2157,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1068,
+   "winner": "Steven",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2123,
+   "winning_margin": 42,
+   "rule_totals": {
+    "borrowed": 11960,
+    "wiped": 14709,
+    "expired": 2807,
+    "given": 7290
+   },
+   "stance_counts": {
+    "adapter": 35,
+    "specialist": 13,
+    "gamer": 29,
+    "steady": 23
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Steven",
+     "money": 2123,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Michelle",
+     "money": 1655,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Andrew",
+     "money": 1538,
+     "rank": 17
+    },
+    "steady": {
+     "name": "David",
+     "money": 2066,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1069,
+   "winner": "Scott",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2434,
+   "winning_margin": 264,
+   "rule_totals": {
+    "borrowed": 12400,
+    "wiped": 15250,
+    "expired": 3642,
+    "given": 6991
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 17,
+    "gamer": 34,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Scott",
+     "money": 2434,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Teresa",
+     "money": 1784,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Catherine",
+     "money": 1493,
+     "rank": 14
+    },
+    "steady": {
+     "name": "Diane",
+     "money": 2170,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1070,
+   "winner": "Christine",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2234,
+   "winning_margin": 106,
+   "rule_totals": {
+    "borrowed": 13180,
+    "wiped": 16210,
+    "expired": 3460,
+    "given": 7688
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 15,
+    "gamer": 40,
+    "steady": 17
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Lawrence",
+     "money": 1864,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Deborah",
+     "money": 1696,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Gloria",
+     "money": 1739,
+     "rank": 8
+    },
+    "steady": {
+     "name": "Christine",
+     "money": 2234,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1071,
+   "winner": "Brian",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2385,
+   "winning_margin": 226,
+   "rule_totals": {
+    "borrowed": 12520,
+    "wiped": 15398,
+    "expired": 4659,
+    "given": 6967
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 21,
+    "gamer": 40,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Brian",
+     "money": 2385,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Gloria",
+     "money": 1855,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Melissa",
+     "money": 1461,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Alexander",
+     "money": 2158,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1072,
+   "winner": "Raymond",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2361,
+   "winning_margin": 149,
+   "rule_totals": {
+    "borrowed": 11980,
+    "wiped": 14734,
+    "expired": 2639,
+    "given": 7252
+   },
+   "stance_counts": {
+    "adapter": 34,
+    "specialist": 17,
+    "gamer": 31,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Raymond",
+     "money": 2361,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Ashley",
+     "money": 1775,
+     "rank": 5
+    },
+    "gamer": {
+     "name": "Lauren",
+     "money": 1642,
+     "rank": 12
+    },
+    "steady": {
+     "name": "Robert",
+     "money": 2213,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1073,
+   "winner": "Mary",
+   "winner_stance": "gamer",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2340,
+   "winning_margin": 158,
+   "rule_totals": {
+    "borrowed": 14400,
+    "wiped": 17710,
+    "expired": 2018,
+    "given": 7569
+   },
+   "stance_counts": {
+    "adapter": 24,
+    "specialist": 12,
+    "gamer": 48,
+    "steady": 16
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Patrick",
+     "money": 2182,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Joseph",
+     "money": 1631,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Mary",
+     "money": 2340,
+     "rank": 1
+    },
+    "steady": {
+     "name": "Olivia",
+     "money": 2067,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1074,
+   "winner": "Benjamin",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2096,
+   "winning_margin": 92,
+   "rule_totals": {
+    "borrowed": 13220,
+    "wiped": 16259,
+    "expired": 3922,
+    "given": 6573
+   },
+   "stance_counts": {
+    "adapter": 22,
+    "specialist": 19,
+    "gamer": 44,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Benjamin",
+     "money": 2096,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Olivia",
+     "money": 1820,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Kevin",
+     "money": 1538,
+     "rank": 16
+    },
+    "steady": {
+     "name": "Rebecca",
+     "money": 1879,
+     "rank": 5
+    }
+   }
+  },
+  {
+   "seed": 1075,
+   "winner": "Rachel",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2111,
+   "winning_margin": 91,
+   "rule_totals": {
+    "borrowed": 12960,
+    "wiped": 15939,
+    "expired": 3291,
+    "given": 7377
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 18,
+    "gamer": 39,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Melissa",
+     "money": 1964,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Debra",
+     "money": 1738,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Stephanie",
+     "money": 2020,
+     "rank": 2
+    },
+    "steady": {
+     "name": "Rachel",
+     "money": 2111,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1076,
+   "winner": "Stephanie",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2174,
+   "winning_margin": 58,
+   "rule_totals": {
+    "borrowed": 12540,
+    "wiped": 15423,
+    "expired": 4888,
+    "given": 6242
+   },
+   "stance_counts": {
+    "adapter": 19,
+    "specialist": 22,
+    "gamer": 42,
+    "steady": 17
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Stephanie",
+     "money": 2174,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Jennifer",
+     "money": 1711,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Eric",
+     "money": 1490,
+     "rank": 14
+    },
+    "steady": {
+     "name": "William",
+     "money": 2116,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1077,
+   "winner": "Ann",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2277,
+   "winning_margin": 91,
+   "rule_totals": {
+    "borrowed": 12400,
+    "wiped": 15250,
+    "expired": 4490,
+    "given": 6959
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 20,
+    "gamer": 37,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Ann",
+     "money": 2277,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Heather",
+     "money": 1813,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Amanda",
+     "money": 1080,
+     "rank": 34
+    },
+    "steady": {
+     "name": "Tyler",
+     "money": 2186,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1078,
+   "winner": "Gary",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2389,
+   "winning_margin": 51,
+   "rule_totals": {
+    "borrowed": 11800,
+    "wiped": 14513,
+    "expired": 5034,
+    "given": 6597
+   },
+   "stance_counts": {
+    "adapter": 27,
+    "specialist": 21,
+    "gamer": 34,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jessica",
+     "money": 2317,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Robert",
+     "money": 1709,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Jack",
+     "money": 1674,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Gary",
+     "money": 2389,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1079,
+   "winner": "Cheryl",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 2451,
+   "winning_margin": 430,
+   "rule_totals": {
+    "borrowed": 13220,
+    "wiped": 16259,
+    "expired": 4084,
+    "given": 7490
+   },
+   "stance_counts": {
+    "adapter": 25,
+    "specialist": 22,
+    "gamer": 44,
+    "steady": 9
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Mark",
+     "money": 2021,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Melissa",
+     "money": 1659,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Ronald",
+     "money": 1651,
+     "rank": 9
+    },
+    "steady": {
+     "name": "Cheryl",
+     "money": 2451,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1080,
+   "winner": "Donald",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2333,
+   "winning_margin": 218,
+   "rule_totals": {
+    "borrowed": 12520,
+    "wiped": 15398,
+    "expired": 3122,
+    "given": 7272
+   },
+   "stance_counts": {
+    "adapter": 35,
+    "specialist": 17,
+    "gamer": 34,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jerry",
+     "money": 2115,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Susan",
+     "money": 1605,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Eric",
+     "money": 1379,
+     "rank": 17
+    },
+    "steady": {
+     "name": "Donald",
+     "money": 2333,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1081,
+   "winner": "Ann",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2373,
+   "winning_margin": 118,
+   "rule_totals": {
+    "borrowed": 12420,
+    "wiped": 15275,
+    "expired": 3376,
+    "given": 6765
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 17,
+    "gamer": 36,
+    "steady": 19
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Robert",
+     "money": 1920,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Joshua",
+     "money": 1789,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Charles",
+     "money": 1446,
+     "rank": 14
+    },
+    "steady": {
+     "name": "Ann",
+     "money": 2373,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1082,
+   "winner": "Brian",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2236,
+   "winning_margin": 101,
+   "rule_totals": {
+    "borrowed": 11820,
+    "wiped": 14537,
+    "expired": 4440,
+    "given": 6443
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 20,
+    "gamer": 33,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Brian",
+     "money": 2236,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Aaron",
+     "money": 1846,
+     "rank": 7
+    },
+    "gamer": {
+     "name": "Karen",
+     "money": 1255,
+     "rank": 27
+    },
+    "steady": {
+     "name": "Susan",
+     "money": 2136,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1083,
+   "winner": "Timothy",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "skill",
+   "winner_money": 1993,
+   "winning_margin": 182,
+   "rule_totals": {
+    "borrowed": 14480,
+    "wiped": 17809,
+    "expired": 2446,
+    "given": 7927
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 12,
+    "gamer": 47,
+    "steady": 13
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Timothy",
+     "money": 1993,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Jerry",
+     "money": 1481,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Lisa",
+     "money": 1501,
+     "rank": 7
+    },
+    "steady": {
+     "name": "Donald",
+     "money": 1811,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1084,
+   "winner": "Steven",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2363,
+   "winning_margin": 98,
+   "rule_totals": {
+    "borrowed": 12080,
+    "wiped": 14857,
+    "expired": 2869,
+    "given": 7467
+   },
+   "stance_counts": {
+    "adapter": 38,
+    "specialist": 14,
+    "gamer": 29,
+    "steady": 19
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Steven",
+     "money": 2363,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "David",
+     "money": 1654,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Dorothy",
+     "money": 1677,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Raymond",
+     "money": 2265,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1085,
+   "winner": "Samuel",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2150,
+   "winning_margin": 78,
+   "rule_totals": {
+    "borrowed": 12880,
+    "wiped": 15841,
+    "expired": 3078,
+    "given": 7121
+   },
+   "stance_counts": {
+    "adapter": 23,
+    "specialist": 15,
+    "gamer": 40,
+    "steady": 22
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Mark",
+     "money": 1857,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Elizabeth",
+     "money": 1560,
+     "rank": 11
+    },
+    "gamer": {
+     "name": "Brian",
+     "money": 1469,
+     "rank": 13
+    },
+    "steady": {
+     "name": "Samuel",
+     "money": 2150,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1086,
+   "winner": "Michelle",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2468,
+   "winning_margin": 53,
+   "rule_totals": {
+    "borrowed": 12020,
+    "wiped": 14783,
+    "expired": 3607,
+    "given": 7063
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 18,
+    "gamer": 32,
+    "steady": 17
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Michelle",
+     "money": 2468,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Kathryn",
+     "money": 1802,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Tyler",
+     "money": 1787,
+     "rank": 8
+    },
+    "steady": {
+     "name": "Stephanie",
+     "money": 2415,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1087,
+   "winner": "Elizabeth",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2572,
+   "winning_margin": 567,
+   "rule_totals": {
+    "borrowed": 13440,
+    "wiped": 16530,
+    "expired": 4517,
+    "given": 7507
+   },
+   "stance_counts": {
+    "adapter": 26,
+    "specialist": 14,
+    "gamer": 42,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Karen",
+     "money": 1822,
+     "rank": 4
+    },
+    "specialist": {
+     "name": "Kelly",
+     "money": 1696,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Jacob",
+     "money": 2006,
+     "rank": 2
+    },
+    "steady": {
+     "name": "Elizabeth",
+     "money": 2572,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1088,
+   "winner": "Joshua",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2383,
+   "winning_margin": 181,
+   "rule_totals": {
+    "borrowed": 12420,
+    "wiped": 15275,
+    "expired": 3832,
+    "given": 7302
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 19,
+    "gamer": 36,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Joshua",
+     "money": 2383,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Edward",
+     "money": 1765,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Elizabeth",
+     "money": 1503,
+     "rank": 19
+    },
+    "steady": {
+     "name": "Eric",
+     "money": 2062,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1089,
+   "winner": "Jeffrey",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2319,
+   "winning_margin": 469,
+   "rule_totals": {
+    "borrowed": 14280,
+    "wiped": 17563,
+    "expired": 2729,
+    "given": 7353
+   },
+   "stance_counts": {
+    "adapter": 22,
+    "specialist": 12,
+    "gamer": 48,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Andrew",
+     "money": 1583,
+     "rank": 7
+    },
+    "specialist": {
+     "name": "Jack",
+     "money": 1849,
+     "rank": 2
+    },
+    "gamer": {
+     "name": "Nancy",
+     "money": 1520,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Jeffrey",
+     "money": 2319,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1090,
+   "winner": "Nancy",
+   "winner_stance": "gamer",
+   "winner_strategy": "gambler",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2731,
+   "winning_margin": 305,
+   "rule_totals": {
+    "borrowed": 13840,
+    "wiped": 17021,
+    "expired": 3222,
+    "given": 7117
+   },
+   "stance_counts": {
+    "adapter": 24,
+    "specialist": 16,
+    "gamer": 46,
+    "steady": 14
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Lisa",
+     "money": 2426,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Sarah",
+     "money": 1749,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Nancy",
+     "money": 2731,
+     "rank": 1
+    },
+    "steady": {
+     "name": "Jacqueline",
+     "money": 2027,
+     "rank": 6
+    }
+   }
+  },
+  {
+   "seed": 1091,
+   "winner": "Benjamin",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2360,
+   "winning_margin": 29,
+   "rule_totals": {
+    "borrowed": 12660,
+    "wiped": 15570,
+    "expired": 3199,
+    "given": 6793
+   },
+   "stance_counts": {
+    "adapter": 29,
+    "specialist": 14,
+    "gamer": 36,
+    "steady": 21
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Sandra",
+     "money": 2280,
+     "rank": 3
+    },
+    "specialist": {
+     "name": "Dorothy",
+     "money": 1789,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Martha",
+     "money": 1475,
+     "rank": 11
+    },
+    "steady": {
+     "name": "Benjamin",
+     "money": 2360,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1092,
+   "winner": "David",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2549,
+   "winning_margin": 187,
+   "rule_totals": {
+    "borrowed": 12820,
+    "wiped": 15767,
+    "expired": 2848,
+    "given": 7243
+   },
+   "stance_counts": {
+    "adapter": 30,
+    "specialist": 15,
+    "gamer": 37,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "David",
+     "money": 2549,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Jacob",
+     "money": 1777,
+     "rank": 8
+    },
+    "gamer": {
+     "name": "Stephanie",
+     "money": 1491,
+     "rank": 19
+    },
+    "steady": {
+     "name": "Lawrence",
+     "money": 2016,
+     "rank": 4
+    }
+   }
+  },
+  {
+   "seed": 1093,
+   "winner": "Janet",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2713,
+   "winning_margin": 251,
+   "rule_totals": {
+    "borrowed": 12460,
+    "wiped": 15324,
+    "expired": 4239,
+    "given": 6580
+   },
+   "stance_counts": {
+    "adapter": 22,
+    "specialist": 21,
+    "gamer": 40,
+    "steady": 17
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Janet",
+     "money": 2713,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Jack",
+     "money": 1775,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Margaret",
+     "money": 1626,
+     "rank": 8
+    },
+    "steady": {
+     "name": "Justin",
+     "money": 2292,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1094,
+   "winner": "Karen",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2260,
+   "winning_margin": 178,
+   "rule_totals": {
+    "borrowed": 13140,
+    "wiped": 16161,
+    "expired": 2434,
+    "given": 7571
+   },
+   "stance_counts": {
+    "adapter": 36,
+    "specialist": 13,
+    "gamer": 36,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Charles",
+     "money": 2082,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Maria",
+     "money": 1530,
+     "rank": 10
+    },
+    "gamer": {
+     "name": "Lawrence",
+     "money": 1427,
+     "rank": 15
+    },
+    "steady": {
+     "name": "Karen",
+     "money": 2260,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1095,
+   "winner": "Larry",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2221,
+   "winning_margin": 277,
+   "rule_totals": {
+    "borrowed": 13020,
+    "wiped": 16013,
+    "expired": 3283,
+    "given": 7644
+   },
+   "stance_counts": {
+    "adapter": 28,
+    "specialist": 15,
+    "gamer": 39,
+    "steady": 18
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Mark",
+     "money": 1800,
+     "rank": 5
+    },
+    "specialist": {
+     "name": "Margaret",
+     "money": 1246,
+     "rank": 22
+    },
+    "gamer": {
+     "name": "Paul",
+     "money": 1626,
+     "rank": 11
+    },
+    "steady": {
+     "name": "Larry",
+     "money": 2221,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "seed": 1096,
+   "winner": "Rachel",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2231,
+   "winning_margin": 2,
+   "rule_totals": {
+    "borrowed": 12480,
+    "wiped": 15349,
+    "expired": 4254,
+    "given": 7574
+   },
+   "stance_counts": {
+    "adapter": 36,
+    "specialist": 16,
+    "gamer": 33,
+    "steady": 15
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Rachel",
+     "money": 2231,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Martha",
+     "money": 1853,
+     "rank": 6
+    },
+    "gamer": {
+     "name": "Richard",
+     "money": 1827,
+     "rank": 9
+    },
+    "steady": {
+     "name": "Jeffrey",
+     "money": 2229,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "seed": 1097,
+   "winner": "Catherine",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "honesty",
+   "winner_money": 2151,
+   "winning_margin": 50,
+   "rule_totals": {
+    "borrowed": 13660,
+    "wiped": 16800,
+    "expired": 3061,
+    "given": 7230
+   },
+   "stance_counts": {
+    "adapter": 25,
+    "specialist": 12,
+    "gamer": 43,
+    "steady": 20
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Catherine",
+     "money": 2151,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Betty",
+     "money": 1659,
+     "rank": 9
+    },
+    "gamer": {
+     "name": "Deborah",
+     "money": 1657,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Richard",
+     "money": 1994,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1098,
+   "winner": "Jack",
+   "winner_stance": "adapter",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "luck",
+   "winner_money": 2146,
+   "winning_margin": 125,
+   "rule_totals": {
+    "borrowed": 12900,
+    "wiped": 15865,
+    "expired": 2489,
+    "given": 7384
+   },
+   "stance_counts": {
+    "adapter": 33,
+    "specialist": 14,
+    "gamer": 36,
+    "steady": 17
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Jack",
+     "money": 2146,
+     "rank": 1
+    },
+    "specialist": {
+     "name": "Heather",
+     "money": 1506,
+     "rank": 15
+    },
+    "gamer": {
+     "name": "Amanda",
+     "money": 1536,
+     "rank": 13
+    },
+    "steady": {
+     "name": "Cheryl",
+     "money": 1869,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "seed": 1099,
+   "winner": "Frank",
+   "winner_stance": "steady",
+   "winner_strategy": "grinder",
+   "winner_strongest_trait": "grit",
+   "winner_money": 2193,
+   "winning_margin": 65,
+   "rule_totals": {
+    "borrowed": 13440,
+    "wiped": 16530,
+    "expired": 2583,
+    "given": 7359
+   },
+   "stance_counts": {
+    "adapter": 25,
+    "specialist": 13,
+    "gamer": 42,
+    "steady": 20
+   },
+   "best_by_stance": {
+    "adapter": {
+     "name": "Scott",
+     "money": 2128,
+     "rank": 2
+    },
+    "specialist": {
+     "name": "Deborah",
+     "money": 1426,
+     "rank": 15
+    },
+    "gamer": {
+     "name": "Maria",
+     "money": 1566,
+     "rank": 10
+    },
+    "steady": {
+     "name": "Frank",
+     "money": 2193,
+     "rank": 1
+    }
+   }
+  }
+ ]
+}
